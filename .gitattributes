@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Each dossier is verified byte for byte against its simulator.json index.
+devices/** -text !eol
+devices/*/catalog/** whitespace=-blank-at-eof linguist-generated=true
+devices/*/evidence/** linguist-generated=true
+*.bin binary

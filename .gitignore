@@ -1,0 +1,26 @@
+# Local analysis inputs and working files
+/.atlas-re/
+/.atlas-copy-*/
+/inputs/
+/downloads/
+/private/
+*.bin
+*.img
+*.fw
+# Atlas can archive static data alongside a module's listings.
+!/devices/*/catalog/*_data.bin
+*.iso
+*.cab
+*.enc
+*.fluf
+*.zip
+*.7z
+*.gpr
+*.rep/
+*.log
+*.key
+*.pem
+.env
+.env.*
+__pycache__/
+*.pyc
