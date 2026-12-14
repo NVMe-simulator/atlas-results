@@ -1,6 +1,0 @@
-// module: m016; entry: 0x8418; function: FUN_ram_00008418
-0x8418: 00d8  mov_s r0,0x0
-0x841a: 001e02700010c905  stb r0,[0x100005c9]
-0x8422: 001e027000107605  stb r0,[0x10000576]
-0x842a: 001e027000102a06  stb r0,[0x1000062a]
-0x8432: e07e  j_s [blink]
