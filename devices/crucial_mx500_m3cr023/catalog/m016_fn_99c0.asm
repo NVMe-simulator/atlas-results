@@ -1,0 +1,15 @@
+// module: m016; entry: 0x99c0; function: FUN_ram_000099c0
+0x99c0: fc1cc8b6  st.aw fp,[sp,-0x4]
+0x99c4: 0a230037  mov fp,sp
+0x99c8: aa220102  lr r2,[0x48]
+0x99cc: 1f0a1f00  bbit1 r2,0x0,0x000099ea
+0x99d0: 4620c007  bic r0,r0,0x1f
+0x99d4: 0f090400  brlo r1,r0,0x000099e2
+0x99d8: ab200103  sr r0,[0x4c]
+0x99dc: 20e0  add_s r0,r0,0x20
+0x99de: fd090580  brhs r1,r0,0x000099d8
+0x99e2: aa230102  lr r3,[0x48]
+0x99e6: ff0b1f82  bbit1 r3,0x8,0x000099e2
+0x99ea: 0a24c036  mov sp,fp
+0x99ee: 04141b34  ld.ab fp,[sp,0x4]
+0x99f2: e07e  j_s [blink]

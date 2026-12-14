@@ -1,0 +1,5 @@
+// module: m016; entry: 0x5f44; function: FUN_ram_00005f44
+0x5f44: ab26c17200000100  sr 0x1,[0x4b]
+0x5f4c: aa210102  lr r1,[0x48]
+0x5f50: fd091f82  bbit1 r1,0x8,0x00005f4c
+0x5f54: e07e  j_s [blink]

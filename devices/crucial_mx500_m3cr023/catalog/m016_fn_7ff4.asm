@@ -1,0 +1,10 @@
+// module: m016; entry: 0x7ff4; function: FUN_ram_00007ff4
+0x7ff4: 0016837000106008  ldb r3,[0x10000860]
+0x7ffc: 0016027000104005  ld r2,[0x10000540]
+0x8004: 0d0b9e01  bbit0 r3,0x6,0x00008010
+0x8008: 15d8  mov_s r0,0x15
+0x800a: 081a2200  stb.di r0,[r2,0x8]
+0x800e: 05f0  b_s 0x00008016
+0x8010: 10d9  mov_s r1,0x10
+0x8012: 081a6200  stb.di r1,[r2,0x8]
+0x8016: e07e  j_s [blink]

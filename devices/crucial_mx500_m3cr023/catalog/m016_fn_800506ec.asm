@@ -1,0 +1,17 @@
+// module: m016; entry: 0x800506ec; function: FUN_ram_800506ec
+0x800506ec: fc1cc8b6  st.aw fp,[sp,-0x4]
+0x800506f0: 0a230037  mov fp,sp
+0x800506f4: b870  mov_s r5,r0
+0x800506f6: 4a240000  mov r4,0x0
+0x800506fa: 1f0a5400  brlo r2,0x1,0x80050716
+0x800506fe: 32250381  ldb.di r3,[r5, r4]
+0x80050702: 32210001  ldb r0,[r1, r4]
+0x80050706: 1073  cmp_s r3,r0
+0x80050708: ca202200  mov.ne r0,0x0
+0x8005070c: 06f4  bne_s 0x80050718
+0x8005070e: 40244400  add r4,r4,0x1
+0x80050712: ef0c8480  brlo r4,r2,0x800506fe
+0x80050716: 01d8  mov_s r0,0x1
+0x80050718: 0a24c036  mov sp,fp
+0x8005071c: 04141b34  ld.ab fp,[sp,0x4]
+0x80050720: e07e  j_s [blink]

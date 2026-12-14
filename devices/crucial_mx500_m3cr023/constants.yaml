@@ -1,0 +1,182 @@
+schema_version: 1
+constants:
+- name: units_per_key
+  value: 8
+  unit: исходных единиц на ключ
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8002cae4'
+  evidence:
+  - evidence/m016_fn_8002cae4.c
+  - evidence/m016_fn_8002cae4.asm#L228-L234
+- name: minimum_position_bits
+  value: 16
+  unit: бит
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8002df04'
+  evidence:
+  - evidence/m016_fn_8002df04.c
+  - evidence/m016_fn_8002df04.asm#L41-L44
+- name: small_group_entries
+  value: 512
+  unit: слов карты
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8002e48c'
+  evidence:
+  - evidence/m016_fn_8002e48c.c
+  - evidence/m016_fn_8002e48c.asm#L495-L501
+- name: large_group_entries
+  value: 2048
+  unit: слов карты
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8002e48c'
+  evidence:
+  - evidence/m016_fn_8002e48c.c
+  - evidence/m016_fn_8002e48c.asm#L495-L501
+- name: wear_hold
+  value: 254
+  unit: значение байта E
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8006fc60'
+  evidence:
+  - evidence/m016_fn_8006fc60.c
+  - evidence/m016_fn_8006fc60.asm#L306-L313
+- name: wear_ring_slots
+  value: 8192
+  unit: позиций кольца
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x18128'
+  evidence:
+  - evidence/m016_fn_18128.c
+  - evidence/m016_fn_18128.asm#L62-L71
+- name: wear_min_remaining
+  value: 4
+  unit: ID после выдачи
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0xfa60'
+  evidence:
+  - evidence/m016_fn_fa60.c
+  - evidence/m016_fn_fa60.asm#L75-L78
+- name: wear_first_default
+  value: 100
+  unit: шагов E
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0xae30'
+  evidence:
+  - evidence/m016_fn_ae30.c
+  - evidence/m016_fn_ae30.asm#L71-L76
+- name: wear_second_threshold
+  value: 200
+  unit: шагов E
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0xae30'
+  evidence:
+  - evidence/m016_fn_ae30.c
+  - evidence/m016_fn_ae30.asm#L77-L78
+- name: MARKED_SLOT_MODE
+  value: 128
+  unit: байтовый код режима
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x12798'
+  evidence:
+  - evidence/m016_fn_12798.c
+  - evidence/m016_fn_12798.asm#L113-L116
+- name: EARLY_COUNT_EXCLUSIVE
+  value: 20
+  unit: подходящие обращения после увеличения
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x12798'
+  evidence:
+  - evidence/m016_fn_12798.c
+  - evidence/m016_fn_12798.asm#L64-L73
+- name: EARLY_INCREMENT_STOP
+  value: 100
+  unit: подходящие обращения до увеличения
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x12798'
+  evidence:
+  - evidence/m016_fn_12798.c
+  - evidence/m016_fn_12798.asm#L64-L70
+- name: POOL_LIMIT_SHIFT
+  value: 20
+  unit: битов сдвига байта настройки
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x8002dd18'
+  evidence:
+  - evidence/m016_fn_8002dd18.c
+  - evidence/m016_fn_8002dd18.asm#L60-L64
+- name: PRESSURE_SCORE_LIMIT
+  value: 98
+  unit: единиц оценки
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x11cc'
+  evidence:
+  - evidence/m016_fn_11cc.c
+  - evidence/m016_fn_11cc.asm#L42-L46
+- name: PENDING_RING_COUNT
+  value: 8192
+  unit: позиций кольца ID
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x18128'
+  evidence:
+  - evidence/m016_fn_18128.c
+  - evidence/m016_fn_18128.asm#L59-L76
+- name: deferred_limit
+  value: 16
+  unit: индексов на пару
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x19784'
+  evidence:
+  - evidence/m016_fn_19784.c
+  - evidence/m016_fn_19784.asm#L62-L75
+- name: descriptor_last
+  value: 158
+  unit: индекс
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x9d84'
+  evidence:
+  - evidence/m016_fn_9d84.c
+  - evidence/m016_fn_9d84.asm#L4-L12
+- name: issued_reference
+  value: 32
+  unit: единиц показания порта
+  status: inferred
+  origin: instruction
+  module: m016
+  address: '0x18344'
+  evidence:
+  - evidence/m016_fn_18344.c
+  - evidence/m016_fn_18344.asm#L12-L25

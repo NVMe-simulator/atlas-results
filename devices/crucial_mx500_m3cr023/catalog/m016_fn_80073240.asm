@@ -1,0 +1,11 @@
+// module: m016; entry: 0x80073240; function: FUN_ram_80073240
+0x80073240: 01d9  mov_s r1,0x1
+0x80073242: 001e627000500318  stb.di r1,[0x50001803]
+0x8007324a: 00da  mov_s r2,0x0
+0x8007324c: 0022800f0050fc19  add r0,r2,0x500019fc
+0x80073254: 0418a280  stb.di r2,[r0,-0xfc]
+0x80073258: 01e2  add_s r2,r2,0x1
+0x8007325a: 4f7a  extb_s r2,r2
+0x8007325c: c0e2  cmp_s r2,0x40
+0x8007325e: b8f6  blt_s 0x8007324c
+0x80073260: e07e  j_s [blink]

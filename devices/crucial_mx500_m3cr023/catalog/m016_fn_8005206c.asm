@@ -1,0 +1,10 @@
+// module: m016; entry: 0x8005206c; function: FUN_ram_8005206c
+0x8005206c: fc1cc8b6  st.aw fp,[sp,-0x4]
+0x80052070: 0a230037  mov fp,sp
+0x80052074: 0020820f31804445  add r2,r0,0x80314544
+0x8005207c: 40128100  ldb r1,[r2,0x40]
+0x80052080: 01e1  add_s r1,r1,0x1
+0x80052082: 401a4200  stb r1,[r2,0x40]
+0x80052086: 0a24c036  mov sp,fp
+0x8005208a: 04141b34  ld.ab fp,[sp,0x4]
+0x8005208e: e07e  j_s [blink]

@@ -1,0 +1,28 @@
+{
+  "model": "Crucial MX500 M3CR023",
+  "source_file": "MX500_M3CR023_update.iso",
+  "source_sha256": "98c38c4d9fe8ef7398cf9d71cb8c9199fc7645627d2984a399af72ea92a8ae3c",
+  "member": "opt/firmware/M3CR023/1.bin",
+  "member_sha256": "2f338f09ac69295371dc52d765bc8d3a579da04d86b8121df1bf55038fdd1e72",
+  "program": "mx500",
+  "evidence_sha256": "c32752ca08dfcd724c0a3f7584d0ad05c02af50583260abc02a850bb6afafd80",
+  "requires": "PyGhidra 3.2 / Ghidra 12.2 / ARCompact LE (Atlas Docker image)",
+  "scope": "Mode 36, ordinary list only; helper 0x93c0 returns a supplied bit. End before fallback. Strict unsigned minimum, first equal score retained; GC victim identity not established. Identify writes only, not host transfer.",
+  "effect": "First eligible unsigned minimum in the ordinary linked list. ATA Identify capacity clamp in words 60–61 but not 100–101.",
+  "conditions": "Helper result injected; no execution of alternate list, fallback, erase or DMA.",
+  "example_ru": "Цепочка 0 → 1 → 2 с оценками 0, 5, 5: индекс 0 исключён, выбран 1. Для 2 → 1 → 0 выбран 2. Назначение оценки как числа валидных страниц не установлено. Ёмкость 268435456 записывается как 268435455 в словах 60–61 и без ограничения в 100–101.",
+  "evidence": {
+    "index_scan": {
+      "va": 2147827522,
+      "member_offset": 345954,
+      "size": 174,
+      "hex": "0016117100108e089f09802f0000ffffcf701b8000982a712220800f0000c0930ee8001602700010080d209231094104001600700010b00812e8cf731c8040c41523430460838c23ff8fcc2122a006f27077ca27cd10ca264d1400108320370b1e00330b5f000016822095eacf701c80408414204304001311010016027100103800870983a014204104001111017b0983a0faf1cf701d8040cc1420400400101101b3f10016832001e3001ec220"
+    },
+    "identify": {
+      "va": 2147637848,
+      "member_offset": 156280,
+      "size": 30,
+      "hex": "cf71004000007819a000130e8570ff0fffff7819a00fff0fffffc819a000"
+    }
+  }
+}

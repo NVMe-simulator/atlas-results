@@ -1,0 +1,6 @@
+// module: m016; entry: 0x800881b8; function: caseD_0
+0x800881b8: c60bcffe  bl 0x80085d7c
+0x800881bc: 80e0  cmp_s r0,0x0
+0x800881be: 2e020100  beq 0x800883ea
+0x800881c2: 4a244000  mov r4,0x1
+0x800881c6: d9020000  b 0x8008849c

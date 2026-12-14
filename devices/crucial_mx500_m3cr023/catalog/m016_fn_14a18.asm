@@ -1,0 +1,17 @@
+// module: m016; entry: 0x14a18; function: FUN_ram_00014a18
+0x14a18: 001682700010e908  ldb r2,[0x100008e9]
+0x14a20: 296a  sub_s r1,r2,0x1
+0x14a22: 0016007000107009  ld r0,[0x10000970]
+0x14a2a: 0479  and_s r1,r1,r0
+0x14a2c: 2f7b  extb_s r3,r1
+0x14a2e: 001e42700010d408  stb r1,[0x100008d4]
+0x14a36: 001681700010ea08  ldb r1,[0x100008ea]
+0x14a3e: 3978  lsr_s r0,r0,r1
+0x14a40: 001e00700010340a  st r0,[0x10000a34]
+0x14a48: 001600700010bc05  ld r0,[0x100005bc]
+0x14a50: 1b63  add_s r3,r3,r0
+0x14a52: 7a62  add_s r2,r2,r3
+0x14a54: 61ba  sub_s r2,r2,0x1
+0x14a56: 397a  lsr_s r2,r2,r1
+0x14a58: 001e84700010f80e  sth r2,[0x10000ef8]
+0x14a60: e07e  j_s [blink]

@@ -1,0 +1,17 @@
+// module: m016; entry: 0x8018; function: FUN_ram_00008018
+0x8018: fc1cc8b6  st.aw fp,[sp,-0x4]
+0x801c: 0a230037  mov fp,sp
+0x8020: 0016047000104005  ld r4,[0x10000540]
+0x8028: ffd9  mov_s r1,0xff
+0x802a: 041c6200  stb.di r1,[r4,0x4]
+0x802e: 0016837000105505  ldb r3,[0x10000555]
+0x8036: 0028c200  asl r2,r0,r3
+0x803a: 0016817000107605  ldb r1,[0x10000576]
+0x8042: 5961  add_s r1,r1,r2
+0x8044: 0016837000102d06  ldb r3,[0x1000062d]
+0x804c: 7a79  asr_s r1,r1,r3
+0x804e: 3221810f00106005  ldb r1,[r1, 0x10000560]
+0x8056: 001c6200  stb.di r1,[r4]
+0x805a: 0a24c036  mov sp,fp
+0x805e: 04141b34  ld.ab fp,[sp,0x4]
+0x8062: e07e  j_s [blink]

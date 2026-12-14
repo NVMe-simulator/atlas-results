@@ -1,0 +1,7 @@
+// module: m016; entry: 0x800298f0; function: FUN_ram_800298f0
+0x800298f0: 001600710010740f  ldh r0,[0x10000f74]
+0x800298f8: cf71005000a0  mov_s r1,0x5000a000
+0x800298fe: 94192200  stb.di r0,[r1,0x94]
+0x80029902: 48b8  asr_s r0,r0,0x8
+0x80029904: 8c192200  stb.di r0,[r1,0x8c]
+0x80029908: e07e  j_s [blink]
