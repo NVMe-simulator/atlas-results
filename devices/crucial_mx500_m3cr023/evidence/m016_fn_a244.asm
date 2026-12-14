@@ -1,0 +1,16 @@
+// module: m016; entry: 0xa244; function: FUN_ram_0000a244
+0xa244: 0016817000107705  ldb r1,[0x10000577]
+0xa24c: 05b9  asl_s r1,r1,0x5
+0xa24e: 0016837000107605  ldb r3,[0x10000576]
+0xa256: 7579  add2_s r1,r1,r3
+0xa258: c77100101821  add_s r1,r1,0x10002118
+0xa25e: 4091  ldw_s r2,[r1,0x0]
+0xa260: 0016007100105c09  ldh r0,[0x1000095c]
+0xa268: 150a0100  brne r2,r0,0x0000a27c
+0xa26c: 4191  ldw_s r2,[r1,0x2]
+0xa26e: 0016037100104209  ldh r3,[0x10000942]
+0xa276: 7072  cmp_s r2,r3
+0xa278: 01d8  mov_s r0,0x1
+0xa27a: 03f2  beq_s 0x0000a27e
+0xa27c: 00d8  mov_s r0,0x0
+0xa27e: e07e  j_s [blink]

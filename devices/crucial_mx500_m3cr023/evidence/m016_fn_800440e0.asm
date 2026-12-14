@@ -1,0 +1,15 @@
+// module: m016; entry: 0x800440e0; function: FUN_ram_800440e0
+0x800440e0: f1c0  push_s blink
+0x800440e2: 00d9  mov_s r1,0x0
+0x800440e4: 001600703280040c  ld r0,[0x80320c04]
+0x800440ec: 30b0  stw_s r1,[r0,0x20]
+0x800440ee: 31b0  stw_s r1,[r0,0x22]
+0x800440f0: 24184200  stb r1,[r0,0x24]
+0x800440f4: 25184200  stb r1,[r0,0x25]
+0x800440f8: 33b0  stw_s r1,[r0,0x26]
+0x800440fa: 28184200  stb r1,[r0,0x28]
+0x800440fe: 20d9  mov_s r1,0x20
+0x80044100: 00da  mov_s r2,0x0
+0x80044102: 2220800f0100ec0f  jl 0x00010fec
+0x8004410a: d1c0  pop_s blink
+0x8004410c: e07e  j_s [blink]

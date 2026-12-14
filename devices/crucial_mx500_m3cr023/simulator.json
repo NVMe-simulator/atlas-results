@@ -1,0 +1,3323 @@
+{
+  "schema_version": 3,
+  "mode": "reviewed",
+  "source_sha256": "98c38c4d9fe8ef7398cf9d71cb8c9199fc7645627d2984a399af72ea92a8ae3c",
+  "dossier_status": "PARTIAL",
+  "coverage": {
+    "opaque": [],
+    "mapped": [
+      "m016"
+    ],
+    "unselected": [],
+    "unresolved_packages": [],
+    "unplaced": [
+      {
+        "parent": "m016",
+        "file_offset": 0,
+        "size": 2080
+      }
+    ],
+    "functions": {
+      "recognized_functions": 1379,
+      "archived_functions": 1379,
+      "inspected_functions_with_files": 299,
+      "inventory_only_functions": 1080,
+      "cited_functions": 218,
+      "archived_files": 1678,
+      "cited_files": 436
+    },
+    "decompiled_functions": 299,
+    "static_data": {
+      "objects": 1593,
+      "archived_bytes": 5769,
+      "unbacked_spans": 0
+    },
+    "artifacts": [
+      {
+        "id": "m000",
+        "parent": null,
+        "name": "MX500_M3CR023_update-CVDZaicG.iso",
+        "size": 20971520,
+        "sha256": "98c38c4d9fe8ef7398cf9d71cb8c9199fc7645627d2984a399af72ea92a8ae3c",
+        "method": "input",
+        "role": "unknown",
+        "status": "container",
+        "location": {
+          "kind": "input"
+        },
+        "container": "7z",
+        "entropy": 7.38334,
+        "member_aliases": [
+          {
+            "artifact": "m003",
+            "name": "[BOOT]/2-Boot-NoEmul.img",
+            "method": "iso_file",
+            "location": {
+              "kind": "parent_file_extent",
+              "parent_file_offset": 94208
+            }
+          }
+        ]
+      },
+      {
+        "id": "m001",
+        "parent": "m000",
+        "name": "boot/corepure64.gz",
+        "size": 11019792,
+        "sha256": "0bbab9724bee7b25323ad2d0f65a8083f7d47d153f601ea76a00cca60a33976a",
+        "method": "iso_file",
+        "role": "unknown",
+        "status": "container",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 1568768
+        },
+        "container": "gzip",
+        "entropy": 7.99727
+      },
+      {
+        "id": "m002",
+        "parent": "m000",
+        "name": "EFI/BOOT/BOOTX64.EFI",
+        "size": 607232,
+        "sha256": "bffa0fa0b88ebe0a6eabbaf8003f440a1330bf541f678b7cffa7c35452eb978b",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 17092608
+        },
+        "entropy": 4.15345
+      },
+      {
+        "id": "m003",
+        "parent": "m000",
+        "name": "EFI/BOOT/efiboot.img",
+        "size": 1474560,
+        "sha256": "5e8034078ebdec66133aba9bb7b59394a64ac18e97518196d6ecbed19f539e8b",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 94208
+        },
+        "entropy": 2.02341
+      },
+      {
+        "id": "m004",
+        "parent": "m000",
+        "name": "EFI/BOOT/grub/fonts/unicode.pf2",
+        "size": 2560080,
+        "sha256": "969216e8dfabf75993d6d990a1357211cf84d86b2366c41d0c0ab79a2f702759",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 17700864
+        },
+        "entropy": 6.00621
+      },
+      {
+        "id": "m005",
+        "parent": "m000",
+        "name": "EFI/BOOT/grub/grub.cfg",
+        "size": 217,
+        "sha256": "3e1ee6afbb50c25171c46463eea517f6d53810427121db8f355c75836b58c32f",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 20262912
+        },
+        "entropy": 5.1145
+      },
+      {
+        "id": "m006",
+        "parent": "m000",
+        "name": "[BOOT]/1-Boot-NoEmul.img",
+        "size": 2048,
+        "sha256": "06e2eb946d0fb2995d137126a6a414680a475193d9c9de50d42ff141e7ae4544",
+        "method": "7z",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "extracted_member"
+        },
+        "entropy": 6.57965
+      },
+      {
+        "id": "m007",
+        "parent": "m000",
+        "name": "boot/isolinux/boot.cat",
+        "size": 2048,
+        "sha256": "bc14444aad15a9d5f8f6c14dd3d22256912719431f5f58c2045381ba2ff28cc6",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 67584
+        },
+        "entropy": 0.08719
+      },
+      {
+        "id": "m008",
+        "parent": "m000",
+        "name": "boot/isolinux/boot.msg",
+        "size": 181,
+        "sha256": "ffb6b29ccaac7a17b45ac6844c515ff2fb641a5e0ab956a5d236791b84d00559",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12589056
+        },
+        "entropy": 4.80898
+      },
+      {
+        "id": "m009",
+        "parent": "m000",
+        "name": "boot/isolinux/f2",
+        "size": 871,
+        "sha256": "a748b3552145b50cae17e411dd87dc4e5094eab6a374e7622c91886a1584a51f",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12591104
+        },
+        "entropy": 4.25121
+      },
+      {
+        "id": "m010",
+        "parent": "m000",
+        "name": "boot/isolinux/f3",
+        "size": 1067,
+        "sha256": "71cc6b545d0a5bc0b8c7312e39066d05447e1d12e641c9792ee8ea54a59e0806",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12593152
+        },
+        "entropy": 3.62902
+      },
+      {
+        "id": "m011",
+        "parent": "m000",
+        "name": "boot/isolinux/f4",
+        "size": 937,
+        "sha256": "c07d2da8d64db941971ba79b34ac4b759da2d7b4d0d6d3551a2aaa65fe1bb12c",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12595200
+        },
+        "entropy": 4.0435
+      },
+      {
+        "id": "m012",
+        "parent": "m000",
+        "name": "boot/isolinux/isolinux.bin",
+        "size": 24576,
+        "sha256": "2eeb3a7e14122a31be656cf726aaf4505f944dd3321700e871d236ce5adf8c18",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 69632
+        },
+        "entropy": 7.07747
+      },
+      {
+        "id": "m013",
+        "parent": "m000",
+        "name": "boot/isolinux/isolinux.cfg",
+        "size": 210,
+        "sha256": "6ef77a0537ba41beef5bed7178563dc597d1ae153716cb5fb08792b40d8db961",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12597248
+        },
+        "entropy": 5.21893
+      },
+      {
+        "id": "m014",
+        "parent": "m000",
+        "name": "boot/vmlinuz64",
+        "size": 4491536,
+        "sha256": "37d82b998924d9317fed76433c4ed774a440044c18000458c3d0f9cc641e4af1",
+        "method": "iso_file",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 12599296
+        },
+        "entropy": 7.94758
+      },
+      {
+        "id": "m015",
+        "parent": "m001",
+        "name": "gzip.bin",
+        "size": 22361088,
+        "sha256": "4f358d5c095a931d26a4a6468f434fcd9d5202cb8f5a7353407206d5b6cce8ce",
+        "method": "gzip",
+        "role": "unknown",
+        "status": "container",
+        "location": {
+          "kind": "decoded_stream",
+          "parent_stream_offset": 0
+        },
+        "container": "cpio",
+        "entropy": 5.8767,
+        "encoded_extent": {
+          "size": 11019792,
+          "sha256": "0bbab9724bee7b25323ad2d0f65a8083f7d47d153f601ea76a00cca60a33976a"
+        }
+      },
+      {
+        "id": "m016",
+        "parent": "m015",
+        "name": "opt/firmware/M3CR023/1.bin",
+        "size": 789504,
+        "sha256": "2f338f09ac69295371dc52d765bc8d3a579da04d86b8121df1bf55038fdd1e72",
+        "method": "cpio",
+        "role": "unknown",
+        "status": "mapped",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 18637500
+        },
+        "entropy": 5.45208,
+        "unplaced": [
+          {
+            "offset": 0,
+            "size": 2080
+          }
+        ]
+      },
+      {
+        "id": "m017",
+        "parent": "m015",
+        "name": "opt/firmware/firmware.properties",
+        "size": 85,
+        "sha256": "8c00965c68657ed735cb7c95696a09d8e5d318e95cfd95824f51adbb348afb1f",
+        "method": "cpio",
+        "role": "package_metadata",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 18637140
+        },
+        "firmware_properties": "pkg_ver=2\r\n[M3CR023]\r\ndrive_model=MX500\r\nfirmware_type=CR\r\ncapacity=250,500,1000,2000",
+        "entropy": 4.72517
+      },
+      {
+        "id": "m018",
+        "parent": "m015",
+        "name": "init",
+        "size": 496,
+        "sha256": "70cb4a6a75c3be33d2ae899e641ff2fbecbc75c6cad220e68d5381f23c6c22b4",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 460
+        },
+        "entropy": 4.70042
+      },
+      {
+        "id": "m019",
+        "parent": "m015",
+        "name": "opt/.filetool.lst",
+        "size": 9,
+        "sha256": "b6c9fa2266fb9aca8e61255a30f06fb4c47c1cff24c64b9df6b0d3936c72c29f",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19427288
+        },
+        "entropy": 2.72548
+      },
+      {
+        "id": "m020",
+        "parent": "m015",
+        "name": "opt/.xfiletool.lst",
+        "size": 145,
+        "sha256": "5a1c3ed213ef0aa8b0e1905a7dda05f85571d6f68c93d886762234026d305e9f",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19428576
+        },
+        "entropy": 4.47488
+      },
+      {
+        "id": "m021",
+        "parent": "m015",
+        "name": "opt/bootlocal.sh",
+        "size": 161,
+        "sha256": "24ee2539b48406d0b7a9aa437a446f621c05589b96c9cb455a44267535782fde",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 18636708
+        },
+        "entropy": 4.48923
+      },
+      {
+        "id": "m022",
+        "parent": "m015",
+        "name": "opt/bootsync.sh",
+        "size": 272,
+        "sha256": "85c111d3adddefead955da7e9fe73dc0a54f5169541662d6e88de6aca3cda30a",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19428172
+        },
+        "entropy": 4.36405
+      },
+      {
+        "id": "m023",
+        "parent": "m015",
+        "name": "opt/shutdown.sh",
+        "size": 613,
+        "sha256": "39d133a3fbf998a82e83d6e38e49c608e08488d75289c48feb0e51d1fb55c4e0",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19427428
+        },
+        "entropy": 4.79269
+      },
+      {
+        "id": "m024",
+        "parent": "m015",
+        "name": "opt/tcemirror",
+        "size": 31,
+        "sha256": "93fbe441ac52a1c0a0936f103a9bc4760caa50f041508fb4fa25539a176594b6",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19427128
+        },
+        "entropy": 3.9134
+      },
+      {
+        "id": "m025",
+        "parent": "m015",
+        "name": "root/.Xdefaults",
+        "size": 248,
+        "sha256": "28263b53056b47c90c7e079409b9032c922df58f6ba1713af456d8e084cdb472",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 1436
+        },
+        "entropy": 4.59677
+      },
+      {
+        "id": "m026",
+        "parent": "m015",
+        "name": "root/.profile",
+        "size": 334,
+        "sha256": "a47fd6d78f421399e07e413e577af977487178911ef8fc97e8533202871aa84c",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 1808
+        },
+        "entropy": 5.1707
+      },
+      {
+        "id": "m027",
+        "parent": "m015",
+        "name": "tmp/98-tc.rules",
+        "size": 294,
+        "sha256": "4518f4086ffc90bf0f110dc34a7cb137a856b0320900e43718a6ef71781ad177",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 19428968
+        },
+        "entropy": 5.22982
+      },
+      {
+        "id": "m028",
+        "parent": "m015",
+        "name": "etc/udev/rules.d/50-firmware.rules",
+        "size": 277,
+        "sha256": "049f35e1099cdec1ff02d8c0eccaaadb5421beeeddee8f9190898486ad81124d",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22350576
+        },
+        "entropy": 5.16809
+      },
+      {
+        "id": "m029",
+        "parent": "m015",
+        "name": "lib/modules/4.14.10-tinycore64/kernel/drivers/firmware/dcdbas.ko.gz",
+        "size": 4257,
+        "sha256": "00bd51ba8d426a7e47fbbbf333ad9359fc9881c0ac5d7517551855a0d8f288ed",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 8520744
+        },
+        "entropy": 7.91022
+      },
+      {
+        "id": "m030",
+        "parent": "m015",
+        "name": "lib/udev/firmware.sh",
+        "size": 568,
+        "sha256": "f7a190161db231575b1120ad0326b98b624a620ed1310b7d6e0f83440e0d30a8",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 17211376
+        },
+        "entropy": 5.13742
+      },
+      {
+        "id": "m031",
+        "parent": "m015",
+        "name": "bin/busybox",
+        "size": 548190,
+        "sha256": "84c084802d4918bf67e553a12c264e450aefc49dd3f04ddae2e3dde6cdf6f186",
+        "method": "cpio",
+        "role": "host_program",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 21718280
+        },
+        "entropy": 6.61425
+      },
+      {
+        "id": "m032",
+        "parent": "m015",
+        "name": "bin/busybox.suid",
+        "size": 66970,
+        "sha256": "66eca49ae3b2ec804c9fa3f03b25dc3568861c34226fd8d73b85ac9aa68cd083",
+        "method": "cpio",
+        "role": "host_program",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 21644972
+        },
+        "entropy": 5.78298
+      },
+      {
+        "id": "m033",
+        "parent": "m015",
+        "name": "etc/fstab",
+        "size": 273,
+        "sha256": "7f07ba5ebf0e37a34af7ceb6bfb03e7ef1460f0eea10714b97aa44a1ea3f31e9",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22335152
+        },
+        "entropy": 2.78966
+      },
+      {
+        "id": "m034",
+        "parent": "m015",
+        "name": "etc/group",
+        "size": 49,
+        "sha256": "d9d84e7c28b1e2c2a209a3c868cf7177aa4fb84281afae4f0bdc40de7e0f4286",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22335548
+        },
+        "entropy": 3.84881
+      },
+      {
+        "id": "m035",
+        "parent": "m015",
+        "name": "etc/gshadow",
+        "size": 44,
+        "sha256": "a9403f30c56720222a39e822a7949044dd01082007e58e9b24144829a1c78215",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22336076
+        },
+        "entropy": 3.55832
+      },
+      {
+        "id": "m036",
+        "parent": "m015",
+        "name": "etc/host.conf",
+        "size": 26,
+        "sha256": "83b331f98a128e1721c54be5c07bd38ad0d146e89cdecbe0eb53cbc23ff6b86a",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22336564
+        },
+        "entropy": 3.90217
+      },
+      {
+        "id": "m037",
+        "parent": "m015",
+        "name": "etc/hostname",
+        "size": 4,
+        "sha256": "9d8f48dbb150f0403fe850ddeace30e2844a311d05e9bd232c7a0e99388773d1",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22267224
+        },
+        "entropy": 2.0
+      },
+      {
+        "id": "m038",
+        "parent": "m015",
+        "name": "etc/hosts",
+        "size": 40,
+        "sha256": "442ede9615abb6a0be70d4c5771216f602aa6785feb6951525d57d45c59ad52d",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22279020
+        },
+        "entropy": 3.80869
+      },
+      {
+        "id": "m039",
+        "parent": "m015",
+        "name": "etc/init.d/busybox-aliases",
+        "size": 1115,
+        "sha256": "c9bfe12d8d431e9a17700c78fc96fc69b6f0cb06c1358cd8c83bd24c24a4c5a9",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22329736
+        },
+        "entropy": 4.45344
+      },
+      {
+        "id": "m040",
+        "parent": "m015",
+        "name": "etc/init.d/dhcp.sh",
+        "size": 680,
+        "sha256": "6b94d79b7901de07d3e246329ce43f7ffa930fb1861e971f29d5924486af6c13",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22328740
+        },
+        "entropy": 5.21676
+      },
+      {
+        "id": "m041",
+        "parent": "m015",
+        "name": "etc/init.d/msd-config.sh",
+        "size": 9500,
+        "sha256": "9b566cee0121b902f07089c8107b2d32f2101982e23bebfbdd8d1554fc672d69",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22293100
+        },
+        "entropy": 5.06779
+      },
+      {
+        "id": "m042",
+        "parent": "m015",
+        "name": "etc/init.d/rc.shutdown",
+        "size": 2494,
+        "sha256": "7f15dcabfb9523b4021c2d5220f48a1855db9cc93f01893ff79081cdb94fe866",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22330988
+        },
+        "entropy": 5.45138
+      },
+      {
+        "id": "m043",
+        "parent": "m015",
+        "name": "etc/init.d/rcS",
+        "size": 271,
+        "sha256": "6b201f9dbb7ea65978abff5f3a9f97b6c0f415f5cb82a5da365df5d88be14662",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22292692
+        },
+        "entropy": 4.80341
+      },
+      {
+        "id": "m044",
+        "parent": "m015",
+        "name": "etc/init.d/services/crond",
+        "size": 136,
+        "sha256": "63fdef04ac3a649d397c30d89962bebae6020c0ec9821261c6ebf64cdf46c585",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22291688
+        },
+        "entropy": 4.53003
+      },
+      {
+        "id": "m045",
+        "parent": "m015",
+        "name": "etc/init.d/services/dhcp",
+        "size": 143,
+        "sha256": "d70a6cff44a1ab030bfea21b1f664b93d4a3686a6423dd7027b1d3895a830577",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22291960
+        },
+        "entropy": 4.44477
+      },
+      {
+        "id": "m046",
+        "parent": "m015",
+        "name": "etc/init.d/services/tftpd",
+        "size": 324,
+        "sha256": "4eade6883469b6b288d66c953ac464bf5e703df1afdb6c4ecd120a14eb2eb4d9",
+        "method": "cpio",
+        "role": "linux_rootfs",
+        "status": "ancillary",
+        "location": {
+          "kind": "parent_file_extent",
+          "parent_file_offset": 22292240
+        },
+        "entropy": 4.70482
+      }
+    ],
+    "targets": [],
+    "external_payloads": [],
+    "code_scope": {},
+    "unidentified": [],
+    "extraction_issues": {}
+  },
+  "modules": {
+    "m016": {
+      "sha256": "2f338f09ac69295371dc52d765bc8d3a579da04d86b8121df1bf55038fdd1e72",
+      "file_size": 789504,
+      "mapped_file_bytes": 787424,
+      "language": "ARCompact:LE:32:default",
+      "endian": "little",
+      "base": 0,
+      "load_status": "inferred",
+      "entry_points": [
+        0,
+        2147483648,
+        256,
+        10328,
+        20792,
+        22728,
+        23716,
+        24128,
+        25308,
+        32000,
+        33864,
+        36616,
+        38232,
+        40204,
+        53656,
+        54796,
+        56496,
+        58492,
+        61792,
+        65316,
+        67996,
+        70488,
+        75672,
+        81260,
+        95024,
+        107780,
+        120840,
+        129008,
+        2147630444,
+        2147634132,
+        2147638192,
+        2147653900,
+        2147662732,
+        2147663992,
+        2147668376,
+        2147680008,
+        2147714972,
+        2147722448,
+        2147726068,
+        2147735252,
+        2147745536,
+        2147761744,
+        2147768228,
+        2147784428,
+        2147797624,
+        2147800068,
+        2147811356,
+        2147817656,
+        2147819452,
+        2147822272,
+        2147840292,
+        2147874680,
+        2147910804,
+        2147920552,
+        2147940640,
+        2147943952,
+        2147954640,
+        2147970152,
+        2148003732,
+        2148014596,
+        2148029010,
+        2148030830,
+        2148041144,
+        2148042760,
+        2148046636,
+        2148051036
+      ],
+      "backed": [
+        {
+          "va": 0,
+          "size": 131072,
+          "file_offset": 2080
+        },
+        {
+          "va": 2147483648,
+          "size": 131072,
+          "file_offset": 2080
+        },
+        {
+          "va": 2147614720,
+          "size": 385024,
+          "file_offset": 133152
+        },
+        {
+          "va": 2147999744,
+          "size": 8192,
+          "file_offset": 518176
+        },
+        {
+          "va": 2148007936,
+          "size": 263136,
+          "file_offset": 526368
+        }
+      ],
+      "functions": 1379,
+      "asm_files": 1379,
+      "decompiled_functions": 299
+    }
+  },
+  "sections": [
+    {
+      "id": "ftl_mapping",
+      "status": "inferred",
+      "scope": "Модуль m016 в предоставленной карте адресов ARCompact LE32. Проверены пути от MMIO в m016:0x185e0 через буфер к основной таблице, обновление в m016:0x19bd0 и m016:0x80045128, перенос, инвалидирование, список групп и выдача записей восстановления. Локальные операции подтверждены ASM. Назначение совокупности как FTL выведено из связи ключа запроса, обратного массива, ссылок и адресов передачи. Результат зависит от предоставленных байтов и гипотезы карты с низким алиасом. C использует адреса контроллера как модель памяти с раздельными чтениями и записями LE. Срезы внутри обработчиков предполагают достижение указанной точки и допустимые индексы. Вызовы с внешним эффектом требуют реализации окружения. Выражения M8, M16 и M32 обозначают отдельные обращения к памяти контроллера нужной ширины. Для инструкций .di адаптер симулятора должен поддерживать некэшируемые обращения. Примеры независимы, при отсутствии особого указания остальные массивы не пересекаются и не меняются конкурентно. Для диапазонов раздельно описаны выделение краевых фрагментов, снятие одной ссылки и замена уже выбранного отрезка в m016:0x1e794. Длина этого отрезка является входом модели замены.",
+      "document": "subsystems/ftl_mapping.md",
+      "logic": "#include <stdint.h>\n#define M8(a) (*(volatile uint8_t *)(uintptr_t)(uint32_t)(a))\n#define M16(a) (*(volatile uint16_t *)(uintptr_t)(uint32_t)(a))\n#define M32(a) (*(volatile uint32_t *)(uintptr_t)(uint32_t)(a))\n// Передать индекс и единицу в m016:0x18128 | m016_fn_80045128.asm#L245-L252\nvoid queue_index(uint32_t id, uint32_t set_bit);\n// Передать номер группы в m016:0x99f4 | m016_fn_80045128.asm#L313-L315\nvoid mark_group(uint32_t group);\nstatic uint16_t next_slot(uint16_t i) {\n    return (int32_t)i >= (int32_t)M16(0x1000105c) - 1 ? 0 : (uint16_t)(i + 1u);\n}\nstatic uint32_t marked(uint32_t base, uint32_t id) {\n    uint8_t x = M8(base + (id >> 3));\n    return x & M8(0x800220a0u + (id & 7u));\n}\n\nstatic uint32_t primary_addr(uint32_t key) {\n    return M32(0x10001088) + 4u*key;\n}\nstatic uint32_t secondary_addr(uint32_t i) {\n    return 0x8020af1cu + 4u*i;\n}\nstatic uint32_t packed(uint32_t keep) {\n    uint32_t id = M16(0x10000954);\n    uint32_t pos = M32(0x100008f4);\n    return (id << M8(0x10001085)) | keep | pos;\n}\nstatic void release_old(uint16_t old) {\n    uint32_t a = 0x801cc440u + 4u*old;\n    uint32_t n = M32(a)-1u;\n    M32(a) = n;\n    if (old < M16(0x10000038)) M32(0x10000818)--;\n    if (!n && !marked(0x801b9800u, old)) queue_index(old,1);\n}\nvoid publish_position(uint32_t cursor, uint8_t row, uint8_t col,\n                      uint8_t span, uint8_t skip) {\n    uint32_t key = UINT32_MAX;\n    if (!skip) key = M32(0x801fef1cu + 4u*M16(cursor));\n    uint32_t empty = 1;\n    if (key != UINT32_MAX)\n        empty = (M32(primary_addr(key)) & 0x7fffffffu) == 0x7fffffffu;\n    uint32_t pos, rec;\n    if (key == UINT32_MAX) {\n        pos = M32(0x100008f4);\n        rec = M32(0x1000407c);\n    } else {\n        rec = M32(0x1000407c);\n        span = M8(0x100008ee);\n        pos = M32(0x100008f4);\n    }\n    uint32_t dst = rec + 4u*(span*row + col);\n    if (empty) {\n        M32(dst) = UINT32_MAX;\n    } else {\n        M32(dst) = key;\n        uint32_t lane = M8(0x10000cfa);\n        uint32_t rev = M32(0x10001040u + 4u*lane);\n        M32(rev + 4u*pos) = key;\n        uint32_t id = M16(0x10000954);\n        M32(0x801cc440u + 4u*id)++;\n        if (id < M16(0x10000038)) M32(0x10000818)++;\n        if ((M32(primary_addr(key)) & 0x60000000u) != 0x40000000u) {\n            uint32_t w = M32(primary_addr(key));\n            uint16_t old = (w & 0x3fffffffu) >> M8(0x10001085);\n            uint32_t keep = M32(primary_addr(key)) & 0x80000000u;\n            release_old(old);\n            uint32_t v = packed(keep);\n            M32(primary_addr(key)) = v;\n        } else {\n            uint32_t head = (M32(primary_addr(key)) & 0x3fff0000u) >> 16;\n            uint32_t tail = M16(primary_addr(key));\n            uint32_t selected;\n            if ((M32(secondary_addr(tail)) & 0x7fffffffu) == 0x7fffffffu) {\n                M32(0x100007a8)++;\n                selected = M16(cursor);\n            } else {\n                uint32_t w = M32(secondary_addr(tail));\n                release_old((uint16_t)(w >> M8(0x10001085)));\n                selected = M16(cursor);\n                if (tail != selected) {\n                    M32(secondary_addr(tail)) = packed(0);\n                    selected = M16(cursor);\n                }\n            }\n            if (tail == selected) {\n                if (head == tail) {\n                    uint32_t v = packed(0);\n                    M32(primary_addr(key)) = v;\n                } else {\n                    while ((M32(secondary_addr(head)) >> 16) != tail)\n                        head = M32(secondary_addr(head)) >> 16;\n                    uint32_t a = primary_addr(key);\n                    M32(a) = (M32(a) & 0xffff0000u) | head;\n                    M32(secondary_addr(head)) = packed(0);\n                }\n            }\n        }\n        mark_group(key >> M8(0x10000e06));\n        pos = M32(0x100008f4);\n    }\n    M32(0x100008f4) = pos+1u;\n    if (!skip) M16(cursor) = next_slot(M16(cursor));\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_18128.asm#L14-L38",
+        "evidence/m016_fn_18128.asm#L55-L79",
+        "evidence/m016_fn_1c0e8.asm#L9-L16",
+        "evidence/m016_fn_1cd50.asm#L48-L72",
+        "evidence/m016_fn_5bc4.asm#L5-L14",
+        "evidence/m016_fn_5c20.asm#L4-L14",
+        "evidence/m016_fn_5ca4.asm#L4-L13",
+        "evidence/m016_fn_5cdc.asm#L5-L14",
+        "evidence/m016_fn_5d40.asm#L5-L12",
+        "evidence/m016_fn_5d6c.asm#L5-L10",
+        "evidence/m016_fn_5d8c.asm#L4-L12",
+        "evidence/m016_fn_5db8.asm#L5-L14",
+        "evidence/m016_fn_5de4.asm#L4-L12",
+        "evidence/m016_fn_5e14.asm#L5-L13",
+        "evidence/m016_fn_5e74.asm#L5-L11",
+        "evidence/m016_fn_62dc.asm#L4-L10",
+        "evidence/m016_fn_80045128.asm#L102-L116",
+        "evidence/m016_fn_80045128.asm#L130-L156",
+        "evidence/m016_fn_80045128.asm#L157-L183",
+        "evidence/m016_fn_80045128.asm#L184-L207",
+        "evidence/m016_fn_80045128.asm#L19-L21",
+        "evidence/m016_fn_80045128.asm#L208-L231",
+        "evidence/m016_fn_80045128.asm#L232-L259",
+        "evidence/m016_fn_80045128.asm#L245-L252",
+        "evidence/m016_fn_80045128.asm#L260-L281",
+        "evidence/m016_fn_80045128.asm#L282-L312",
+        "evidence/m016_fn_80045128.asm#L313-L315",
+        "evidence/m016_fn_80045128.asm#L313-L343",
+        "evidence/m016_fn_800457a4.asm#L122-L126",
+        "evidence/m016_fn_800457a4.asm#L139-L176",
+        "evidence/m016_fn_800457a4.asm#L55-L60",
+        "evidence/m016_fn_800457a4.asm#L591-L628",
+        "evidence/m016_fn_93c0.asm#L4-L12",
+        "evidence/m016_fn_99f4.asm#L33-L59",
+        "evidence/m016_fn_99f4.asm#L8-L21",
+        "evidence/m016_fn_9d0c.asm#L4-L14"
+      ],
+      "proofs": [
+        {
+          "claim": "Сравнение обеих компонент с обратными данными и передача адреса курсора в r2 при последующем вызове.",
+          "module": "m016",
+          "address": "0x800457a4",
+          "function": "FUN_ram_800457a4",
+          "asm": [
+            "evidence/m016_fn_800457a4.asm#L55-L60",
+            "evidence/m016_fn_800457a4.asm#L122-L126",
+            "evidence/m016_fn_800457a4.asm#L139-L176",
+            "evidence/m016_fn_800457a4.asm#L591-L628"
+          ]
+        },
+        {
+          "claim": "По байту селектора загружаются u16 индекса и u32 строки, публикация в общие поля.",
+          "module": "m016",
+          "address": "0x1c0e8",
+          "function": "FUN_ram_0001c0e8",
+          "asm": [
+            "evidence/m016_fn_1c0e8.asm#L9-L16"
+          ]
+        },
+        {
+          "claim": "Курсор из r2, запись размером 88, начальная позиция, условие пропуска, фильтр и обратные ключи.",
+          "module": "m016",
+          "address": "0x80045128",
+          "function": "FUN_ram_80045128",
+          "asm": [
+            "evidence/m016_fn_80045128.asm#L19-L21",
+            "evidence/m016_fn_80045128.asm#L102-L116",
+            "evidence/m016_fn_80045128.asm#L130-L156",
+            "evidence/m016_fn_80045128.asm#L157-L183",
+            "evidence/m016_fn_80045128.asm#L184-L207"
+          ]
+        },
+        {
+          "claim": "Инкремент, классификация, вычитание, очередь, повторные чтения курсора и переход по звеньям.",
+          "module": "m016",
+          "address": "0x80045128",
+          "function": "FUN_ram_80045128",
+          "asm": [
+            "evidence/m016_fn_80045128.asm#L208-L231",
+            "evidence/m016_fn_80045128.asm#L232-L259",
+            "evidence/m016_fn_80045128.asm#L260-L281"
+          ]
+        },
+        {
+          "claim": "Прямая ветвь, условный вызов очереди, публикация, отметка группы, шаг позиции, слота и счётчика ряда.",
+          "module": "m016",
+          "address": "0x80045128",
+          "function": "FUN_ram_80045128",
+          "asm": [
+            "evidence/m016_fn_80045128.asm#L282-L312",
+            "evidence/m016_fn_80045128.asm#L313-L343"
+          ]
+        },
+        {
+          "claim": "Сравниваются все младшие 31 бита.",
+          "module": "m016",
+          "address": "0x5c20",
+          "function": "FUN_ram_00005c20",
+          "asm": [
+            "evidence/m016_fn_5c20.asm#L4-L14"
+          ]
+        },
+        {
+          "claim": "Проверка точного класса 10.",
+          "module": "m016",
+          "address": "0x5bc4",
+          "function": "FUN_ram_00005bc4",
+          "asm": [
+            "evidence/m016_fn_5bc4.asm#L5-L14"
+          ]
+        },
+        {
+          "claim": "Прямой индекс с маской до сдвига.",
+          "module": "m016",
+          "address": "0x5cdc",
+          "function": "FUN_ram_00005cdc",
+          "asm": [
+            "evidence/m016_fn_5cdc.asm#L5-L14"
+          ]
+        },
+        {
+          "claim": "Публикация одного слова P через два OR.",
+          "module": "m016",
+          "address": "0x5ca4",
+          "function": "FUN_ram_00005ca4",
+          "asm": [
+            "evidence/m016_fn_5ca4.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "Верхний индекс P.",
+          "module": "m016",
+          "address": "0x5d40",
+          "function": "FUN_ram_00005d40",
+          "asm": [
+            "evidence/m016_fn_5d40.asm#L5-L12"
+          ]
+        },
+        {
+          "claim": "Нижний индекс P загрузкой ldw_s.",
+          "module": "m016",
+          "address": "0x5d6c",
+          "function": "FUN_ram_00005d6c",
+          "asm": [
+            "evidence/m016_fn_5d6c.asm#L5-L10"
+          ]
+        },
+        {
+          "claim": "Проверка пустоты S.",
+          "module": "m016",
+          "address": "0x5db8",
+          "function": "FUN_ram_00005db8",
+          "asm": [
+            "evidence/m016_fn_5db8.asm#L5-L14"
+          ]
+        },
+        {
+          "claim": "Повторная загрузка S, сдвиг и extw.",
+          "module": "m016",
+          "address": "0x5e14",
+          "function": "FUN_ram_00005e14",
+          "asm": [
+            "evidence/m016_fn_5e14.asm#L5-L13"
+          ]
+        },
+        {
+          "claim": "Связь в верхних 16 битах S.",
+          "module": "m016",
+          "address": "0x5e74",
+          "function": "FUN_ram_00005e74",
+          "asm": [
+            "evidence/m016_fn_5e74.asm#L5-L11"
+          ]
+        },
+        {
+          "claim": "Изменение младшего индекса одной записью u32.",
+          "module": "m016",
+          "address": "0x5d8c",
+          "function": "FUN_ram_00005d8c",
+          "asm": [
+            "evidence/m016_fn_5d8c.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Публикация S без флага.",
+          "module": "m016",
+          "address": "0x5de4",
+          "function": "FUN_ram_00005de4",
+          "asm": [
+            "evidence/m016_fn_5de4.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Проверка бита по индексу. Прочитанные через read_memory восемь байтов m016:0x800220a0 дают единицу, сдвинутую на младшие три бита индекса.",
+          "module": "m016",
+          "address": "0x93c0",
+          "function": "FUN_ram_000093c0",
+          "asm": [
+            "evidence/m016_fn_93c0.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Индекс используется для установки бита и записи в одну из двух очередей.",
+          "module": "m016",
+          "address": "0x18128",
+          "function": "FUN_ram_00018128",
+          "asm": [
+            "evidence/m016_fn_18128.asm#L14-L38",
+            "evidence/m016_fn_18128.asm#L55-L79"
+          ]
+        },
+        {
+          "claim": "Сравнение с размером минус один, по signed GE сброс, иначе инкремент с extw.",
+          "module": "m016",
+          "address": "0x9d0c",
+          "function": "FUN_ram_00009d0c",
+          "asm": [
+            "evidence/m016_fn_9d0c.asm#L4-L14"
+          ]
+        },
+        {
+          "claim": "EXT07 с r0 и r1, возвращается AUX literal(0xb3). При результате не меньше r1 переход на саму проверку без повторного LR.",
+          "module": "m016",
+          "address": "0x62dc",
+          "function": "FUN_ram_000062dc",
+          "asm": [
+            "evidence/m016_fn_62dc.asm#L4-L10"
+          ]
+        },
+        {
+          "claim": "Аргумент группы проходит фильтр последнего значения и битового массива перед записью в список.",
+          "module": "m016",
+          "address": "0x99f4",
+          "function": "FUN_ram_000099f4",
+          "asm": [
+            "evidence/m016_fn_99f4.asm#L8-L21",
+            "evidence/m016_fn_99f4.asm#L33-L59"
+          ]
+        },
+        {
+          "claim": "Снятие элемента из того же списка групп.",
+          "module": "m016",
+          "address": "0x1cd50",
+          "function": "FUN_ram_0001cd50",
+          "asm": [
+            "evidence/m016_fn_1cd50.asm#L48-L72"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "ftl_mapping.mechanism.publish_position",
+      "mechanism_ids": [
+        "ftl_mapping.mechanism.mapping_geometry",
+        "ftl_mapping.mechanism.request_key",
+        "ftl_mapping.mechanism.resolve_key",
+        "ftl_mapping.mechanism.link_buffer",
+        "ftl_mapping.mechanism.publish_position",
+        "ftl_mapping.mechanism.drain_buffer",
+        "ftl_mapping.mechanism.filter_reverse",
+        "ftl_mapping.mechanism.relocate_entries",
+        "ftl_mapping.mechanism.invalidate_range",
+        "ftl_mapping.mechanism.drop_reference",
+        "ftl_mapping.mechanism.replace_segment",
+        "ftl_mapping.mechanism.mark_group",
+        "ftl_mapping.mechanism.stage_group",
+        "ftl_mapping.mechanism.issue_group_tags",
+        "ftl_mapping.mechanism.restore_group",
+        "ftl_mapping.mechanism.prepare_bank",
+        "ftl_mapping.mechanism.requeue_bank",
+        "ftl_mapping.mechanism.rotate_bank_index"
+      ]
+    },
+    {
+      "id": "gc",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 проекта M3CR023, ARCompact LE32 с предполагаемой картой адресов, проверены участки входа m016:0x17848, m016:0x19a0c и m016:0x80055254, селектор m016:0x80053e68, перенос от m016:0x80058038 до m016:0x80059b98, закрытие через m016:0x124a4 и m016:0x800545ec, обработка отмеченных ID, очереди возврата m016:0x170ec и пул m016:0xf63c. Локальные решения подтверждены ASM. Назначение цепочки как GC выведено из связи с изменением карты и повторным использованием индексов.",
+      "document": "subsystems/gc.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(uint32_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(uint32_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(uint32_t)(a))\n// Возврат пересечения с маской бита из m016:0x93c0 | m016_fn_80053e68.asm#L59-L62\nuint32_t test_bit(uint32_t,uint32_t);\nuint32_t gc_min_refs(void) {\n    uint32_t phase=B(0x100008b9);\n    if (phase>=3) { B(0x100008b9)=0; phase=0; }\n    uint32_t i, win=65535, best=UINT32_MAX;\n    if ((B(0x10001108)&3)==1 && !phase) {\n        i=H(0x10000888);\n        uint32_t cut=H(0x10000038);\n        while (i<cut) i=H(0x801c8440u+2*i);\n    } else i=H(0x1000088e);\n    while (i!=65535) {\n        if (!test_bit(0x801b9800,i) ||\n            (H(W(0x10000d08))==i && W(0x100008b0)!=0)) {\n            uint32_t v=W(0x801cc440u+4*i);\n            if (v!=UINT32_MAX && i && v<best) { best=v; win=i; }\n        }\n        if ((B(0x10001108)&3)==1 && B(0x100008b9)==0) {\n            i=H(0x801c8440u+2*i);\n            uint32_t cut=H(0x10000038);\n            while (i<cut) i=H(0x801c8440u+2*i);\n        } else i=H(0x801dcc40u+2*i);\n    }\n    B(0x100008b9)++;\n    if (win!=65535) B(0x802f6aae)=0;\n    return win;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_10f10.asm#L11-L23",
+        "evidence/m016_fn_10f10.asm#L28-L50",
+        "evidence/m016_fn_124a4.asm#L111-L150",
+        "evidence/m016_fn_124a4.asm#L170-L174",
+        "evidence/m016_fn_124a4.asm#L50-L54",
+        "evidence/m016_fn_12da4.asm#L105-L119",
+        "evidence/m016_fn_12da4.asm#L133-L146",
+        "evidence/m016_fn_1eb60.asm#L13-L33",
+        "evidence/m016_fn_1eb60.asm#L54-L61",
+        "evidence/m016_fn_8002da98.asm#L29-L52",
+        "evidence/m016_fn_8002da98.asm#L65-L78",
+        "evidence/m016_fn_800348e8.asm#L142-L154",
+        "evidence/m016_fn_800348e8.asm#L21-L44",
+        "evidence/m016_fn_800348e8.asm#L51-L60",
+        "evidence/m016_fn_800348e8.asm#L75-L97",
+        "evidence/m016_fn_80053e68.asm#L124-L126",
+        "evidence/m016_fn_80053e68.asm#L150-L151",
+        "evidence/m016_fn_80053e68.asm#L166-L169",
+        "evidence/m016_fn_80053e68.asm#L17-L19",
+        "evidence/m016_fn_80053e68.asm#L177-L181",
+        "evidence/m016_fn_80053e68.asm#L33-L58",
+        "evidence/m016_fn_80053e68.asm#L59-L62",
+        "evidence/m016_fn_80053e68.asm#L59-L76",
+        "evidence/m016_fn_80053e68.asm#L77-L99",
+        "evidence/m016_fn_800545ec.asm#L112-L114",
+        "evidence/m016_fn_800545ec.asm#L150-L152",
+        "evidence/m016_fn_800545ec.asm#L168-L174",
+        "evidence/m016_fn_800545ec.asm#L78-L85",
+        "evidence/m016_fn_80055254.asm#L175-L215",
+        "evidence/m016_fn_80055254.asm#L235-L241",
+        "evidence/m016_fn_80055254.asm#L321-L331",
+        "evidence/m016_fn_93c0.asm#L4-L12"
+      ],
+      "proofs": [
+        {
+          "claim": "Фаза, выбор головы, первый пропуск, исключение по текущей записи, строгий минимум, повторная развилка на каждом шаге и переходы при успехе и промахе.",
+          "module": "m016",
+          "address": "0x80053e68",
+          "function": "FUN_ram_80053e68",
+          "asm": [
+            "evidence/m016_fn_80053e68.asm#L17-L19",
+            "evidence/m016_fn_80053e68.asm#L33-L58",
+            "evidence/m016_fn_80053e68.asm#L59-L76",
+            "evidence/m016_fn_80053e68.asm#L77-L99",
+            "evidence/m016_fn_80053e68.asm#L124-L126",
+            "evidence/m016_fn_80053e68.asm#L150-L151",
+            "evidence/m016_fn_80053e68.asm#L166-L169",
+            "evidence/m016_fn_80053e68.asm#L177-L181",
+            "evidence/m016_fn_80053e68.asm#L59-L62"
+          ]
+        },
+        {
+          "claim": "Возвращает байт из карты по индексу >> 3, пересечённый с байтом таблицы m016:0x800220a0 по младшим трём битам. По read_memory значения равны степеням двух от 1 до 128.",
+          "module": "m016",
+          "address": "0x93c0",
+          "function": "FUN_ram_000093c0",
+          "asm": [
+            "evidence/m016_fn_93c0.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "r0 селектора становится r17. После проверки sentinel и повторного чтения оценки кандидат проходит ограничитель перед вызовом m016:0x12da4.",
+          "module": "m016",
+          "address": "0x80055254",
+          "function": "FUN_ram_80055254",
+          "asm": [
+            "evidence/m016_fn_80055254.asm#L175-L215",
+            "evidence/m016_fn_80055254.asm#L235-L241",
+            "evidence/m016_fn_80055254.asm#L321-L331"
+          ]
+        },
+        {
+          "claim": "Публикация первого полуслова при нулевом хвосте и перенос текущей оценки в m016 literal(0x100008b0).",
+          "module": "m016",
+          "address": "0x12da4",
+          "function": "FUN_ram_00012da4",
+          "asm": [
+            "evidence/m016_fn_12da4.asm#L105-L119",
+            "evidence/m016_fn_12da4.asm#L133-L146"
+          ]
+        },
+        {
+          "claim": "Хвост получает прямую ссылку 0, обратная ссылка указывает на старый хвост. Головы инициализируются при literal(0xffff).",
+          "module": "m016",
+          "address": "0x124a4",
+          "function": "FUN_ram_000124a4",
+          "asm": [
+            "evidence/m016_fn_124a4.asm#L50-L54",
+            "evidence/m016_fn_124a4.asm#L111-L150",
+            "evidence/m016_fn_124a4.asm#L170-L174"
+          ]
+        },
+        {
+          "claim": "Восстановление различает нулевое звено хвоста и отсутствующее звено literal(0xffff), обе головы находятся по отсутствующей обратной ссылке.",
+          "module": "m016",
+          "address": "0x800348e8",
+          "function": "FUN_ram_800348e8",
+          "asm": [
+            "evidence/m016_fn_800348e8.asm#L21-L44",
+            "evidence/m016_fn_800348e8.asm#L51-L60",
+            "evidence/m016_fn_800348e8.asm#L75-L97",
+            "evidence/m016_fn_800348e8.asm#L142-L154"
+          ]
+        },
+        {
+          "claim": "При инициализации передаются четыре массива и образец из единиц в m016:0x10f10. Сами головы и хвосты получают literal(0xffff).",
+          "module": "m016",
+          "address": "0x8002da98",
+          "function": "FUN_ram_8002da98",
+          "asm": [
+            "evidence/m016_fn_8002da98.asm#L29-L52",
+            "evidence/m016_fn_8002da98.asm#L65-L78"
+          ]
+        },
+        {
+          "claim": "Вызов программирует адрес, длину и обе половины образца через st.di и sth.di. Содержимое после выполнения зависит от устройства.",
+          "module": "m016",
+          "address": "0x10f10",
+          "function": "FUN_ram_00010f10",
+          "asm": [
+            "evidence/m016_fn_10f10.asm#L11-L23",
+            "evidence/m016_fn_10f10.asm#L28-L50"
+          ]
+        },
+        {
+          "claim": "Снятие ссылки уменьшает оценку, а проверка нуля разрешает постановку в очередь.",
+          "module": "m016",
+          "address": "0x1eb60",
+          "function": "FUN_ram_0001eb60",
+          "asm": [
+            "evidence/m016_fn_1eb60.asm#L13-L33",
+            "evidence/m016_fn_1eb60.asm#L54-L61"
+          ]
+        },
+        {
+          "claim": "При изменениях отображения слово увеличивается для нового ID и уменьшается для старого.",
+          "module": "m016",
+          "address": "0x800545ec",
+          "function": "FUN_ram_800545ec",
+          "asm": [
+            "evidence/m016_fn_800545ec.asm#L78-L85",
+            "evidence/m016_fn_800545ec.asm#L112-L114",
+            "evidence/m016_fn_800545ec.asm#L150-L152",
+            "evidence/m016_fn_800545ec.asm#L168-L174"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "gc.mechanism.gc_min_refs",
+      "mechanism_ids": [
+        "gc.mechanism.gc_credit",
+        "gc.mechanism.gc_dispatch",
+        "gc.mechanism.gc_target",
+        "gc.mechanism.gc_min_refs",
+        "gc.mechanism.gc_min_byte",
+        "gc.mechanism.gc_select",
+        "gc.mechanism.gc_pick",
+        "gc.mechanism.gc_admit",
+        "gc.mechanism.gc_publish",
+        "gc.mechanism.gc_budget",
+        "gc.mechanism.gc_stop",
+        "gc.mechanism.gc_match",
+        "gc.mechanism.gc_move",
+        "gc.mechanism.gc_step",
+        "gc.mechanism.gc_finish",
+        "gc.mechanism.gc_append",
+        "gc.mechanism.gc_sweep",
+        "gc.mechanism.gc_pop",
+        "gc.mechanism.gc_unlink",
+        "gc.mechanism.gc_return",
+        "gc.mechanism.gc_deferred"
+      ]
+    },
+    {
+      "id": "wear_leveling",
+      "status": "inferred",
+      "scope": "Предоставленные байты m016 M3CR023, ARCompact LE32. Проверены приоритет в m016:0x19a0c и пути m016:0xfd58 → m016:0x80070194 → m016:0x8006fc60, m016:0xae30, m016:0x18128, m016:0xfa60, m016:0x1e178 и m016:0x80057864 до развилок m016:0x80057afc, передача в m016:0x80055254 и замена в m016:0x1d050. Интерпретация как регулирование износа выведена из связи команд, повторов, приведённых к общей базе байтов и выбора ID. Локальные действия проверены по ASM. Низкие адреса зависят от предполагаемого алиаса первых 128 КиБ. Внешних данных об исполнении нет. C моделирует отдельные участки на карте LE32, B, H, W означают отдельные обращения 8, 16 и 32 бит. Входы аппаратуры и эффекты внешних вызовов задаются окружением.",
+      "document": "subsystems/wear_leveling.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(a))\n#define E(i) B(0x801ba440u+(uint32_t)(i))\n#define C B(0x10000cbc)\n#define DST H(0x1000095e)\n#define SRC H(0x1000095c)\n#define MODE B(0x10000862)\n// Вычисление сдвига и запись источника и класса | m016_fn_80057afc.asm#L62-L63\nextern uint8_t wear_class(void);\n// Снятие бита ID | m016_fn_80057afc.asm#L64-L66\nextern void unmark_dst(uint32_t,uint32_t);\n// Пересчёт и максимум. В r23 сохраняется ответ | m016_fn_80057afc.asm#L67-L70\nextern uint8_t f57864(uint32_t);\n// Передача ID в m016:0xf6fc | m016_fn_80057afc.asm#L83-L86\nextern void recycle(uint32_t,uint32_t,uint32_t);\n// Условная очистка очереди | m016_fn_80057afc.asm#L97-L98\nextern void f542e8(void);\n// Проверки через m016:0x76c4 | m016_fn_80057afc.asm#L99-L111\nextern void verify_route(uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t);\n// Передан номер режима | m016_fn_80057afc.asm#L118-L119\nextern void f55254(uint32_t);\n// Обработчик с парой аргументов | m016_fn_80057afc.asm#L155-L157\nextern void f1df90(uint32_t,uint32_t);\n// Передана пара нулей | m016_fn_80057afc.asm#L172-L174\nextern void f1c7a8(uint32_t,uint32_t);\n// Передан ноль | m016_fn_80057afc.asm#L175-L176\nextern void f1c17c(uint32_t);\n// Передача прежнего ID | m016_fn_80057afc.asm#L177-L180\nextern uint8_t retry_id(uint32_t,uint32_t,uint32_t);\n// Вызов перед новой записью ID | m016_fn_80057afc.asm#L183-L186\nextern void f55f54(void);\n// Передача номера, младшего байта индекса и единицы | m016_fn_80057afc.asm#L199-L203\nextern void f56a44(uint32_t,uint32_t,uint32_t);\n// Передача статистики | m016_fn_80057afc.asm#L248-L256\nextern void f7944_route(uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t,uint32_t);\nvoid wear_route(void) {\n    if(B(0x10000d11)!=255) return;\n    B(0x100009a6)=0;\n    uint8_t n=B(0x10000d91), t;\n    if(n) {\n        B(0x10000d91)=--n;\n        DST=H(0x10000d94+2*n);\n        MODE&=0xdf;\n        t=B(0x100008b6);\n    } else {\n        n=B(0x10000da4);\n        /* Предусловие этой ветви n > 0 */\n        MODE|=32;\n        B(0x10000da4)=--n;\n        DST=H(0x10000da8+2*n);\n        t=B(0x100008b7);\n    }\n    uint8_t delta=wear_class();\n    unmark_dst(0x801b9800u,DST);\n    if(delta) {\n        (void)f57864(delta);\n        uint8_t s=B(0x100008be);\n        if(s) B(0x100008be)=(uint8_t)(s-delta);\n    }\n    uint16_t k=DST;\n    uint8_t x=E(k), c;\n    uint32_t total;\n    if((int)t-1>=x || (c=C)==9) {\n        recycle(k,0,1);\n        c=C;\n        total=W(0x10000c24);\n        if(c!=9) {\n            c=10;\n            C=c;\n        }\n    } else {\n        if(c==4 || c==5) {\n            if(c==5) f542e8();\n            verify_route(W(0x801cc440u+4u*SRC)==UINT32_MAX,0x68,0,0,0,0,0);\n            if(MODE&32) recycle(DST,0,1);\n            f55254(8);\n        } else if(c==1) {\n            uint8_t i=0,last=B(0x10000de0);\n            while(i<=last) {\n                uint16_t a=H(0x10000690+2*i);\n                if(a==SRC) break;\n                ++i;\n            }\n            verify_route(i==last+1,0x69,0,0,0,0,0);\n            H(0x100006d4+2*i)=H(0x10000964);\n            if(i!=B(0x10000de0)) B(0x10001c14+i)=1;\n            f1df90(11,0);\n        } else if(c==6) {\n            f1df90(13,0);\n            recycle(DST,0,1);\n        } else if(c==2) {\n            uint16_t old=H(0x10000ce0);\n            H(0x10000ce0)=k;\n            H(0x10000ce8)=0;\n            f1c7a8(0,0);\n            f1c17c(0);\n            (void)retry_id(old,4,0xd0);\n        } else if(c==0) {\n            (void)H(0x1000079e);\n            f55f54();\n            H(0x1000079e)=DST;\n            for(unsigned i=0;i<2;++i) {\n                uint32_t val=W(0x10000e0c+4*i);\n                if(val && val!=W(0x10000e48+4*i)) {\n                    unsigned sh=12+(B(0x10000e58)==1);\n                    f56a44(i,(uint8_t)((val-1)>>sh),1);\n                }\n            }\n        } else {\n            verify_route(1,0x6a,0,0,0,0,0);\n            recycle(DST,0,1);\n        }\n        total=W(0x10000c24)+1u;\n        W(0x10000c24)=total;\n        c=C;\n    }\n    H(0x80322d08u+2*c)++;\n    C=255;\n    B(0x100009a6)=1;\n    f7944_route(0x22,0x17,4,255,H(0x80322d08u+2*255),total>>16,(uint16_t)total,0);\n    MODE&=0xdf;\n    B(0x1000007f)&=0xfd;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_1e178.asm#L18-L28",
+        "evidence/m016_fn_1e178.asm#L215-L232",
+        "evidence/m016_fn_80053e68.asm#L126-L149",
+        "evidence/m016_fn_80053e68.asm#L17-L18",
+        "evidence/m016_fn_80053e68.asm#L33-L37",
+        "evidence/m016_fn_80053e68.asm#L98-L101",
+        "evidence/m016_fn_80054254.asm#L2-L6",
+        "evidence/m016_fn_800542e8.asm#L18-L46",
+        "evidence/m016_fn_80055254.asm#L109-L111",
+        "evidence/m016_fn_80055254.asm#L124-L150",
+        "evidence/m016_fn_80055254.asm#L183-L202",
+        "evidence/m016_fn_80055254.asm#L19-L31",
+        "evidence/m016_fn_80055254.asm#L68-L69",
+        "evidence/m016_fn_80055254.asm#L84-L98",
+        "evidence/m016_fn_80057864.asm#L146-L156",
+        "evidence/m016_fn_80057864.asm#L19-L34",
+        "evidence/m016_fn_80057864.asm#L45-L73",
+        "evidence/m016_fn_80057afc.asm#L118-L119",
+        "evidence/m016_fn_80057afc.asm#L123-L158",
+        "evidence/m016_fn_80057afc.asm#L15-L19",
+        "evidence/m016_fn_80057afc.asm#L155-L157",
+        "evidence/m016_fn_80057afc.asm#L159-L182",
+        "evidence/m016_fn_80057afc.asm#L172-L174",
+        "evidence/m016_fn_80057afc.asm#L175-L176",
+        "evidence/m016_fn_80057afc.asm#L177-L180",
+        "evidence/m016_fn_80057afc.asm#L183-L186",
+        "evidence/m016_fn_80057afc.asm#L183-L221",
+        "evidence/m016_fn_80057afc.asm#L199-L203",
+        "evidence/m016_fn_80057afc.asm#L222-L263",
+        "evidence/m016_fn_80057afc.asm#L248-L256",
+        "evidence/m016_fn_80057afc.asm#L26-L62",
+        "evidence/m016_fn_80057afc.asm#L62-L63",
+        "evidence/m016_fn_80057afc.asm#L63-L93",
+        "evidence/m016_fn_80057afc.asm#L64-L66",
+        "evidence/m016_fn_80057afc.asm#L67-L70",
+        "evidence/m016_fn_80057afc.asm#L83-L86",
+        "evidence/m016_fn_80057afc.asm#L94-L122",
+        "evidence/m016_fn_80057afc.asm#L97-L98",
+        "evidence/m016_fn_80057afc.asm#L99-L111",
+        "evidence/m016_fn_93c0.asm#L4-L9",
+        "evidence/m016_fn_94a4.asm#L8-L26",
+        "evidence/m016_fn_f6fc.asm#L27-L35",
+        "evidence/m016_fn_f6fc.asm#L51-L63"
+      ],
+      "proofs": [
+        {
+          "claim": "Проверка допуска, порядок извлечения из двух списков, сдвиг, байтовая поправка, сравнение порога и обработчики классов. После возврата через m016:0xf6fc на m016:0x80057c3e класс загружается в r2. При значении 9 переход сразу на m016:0x80057e52. Иначе mov_s на m016:0x80057c4e присваивает r2 значение literal(0xa), которое сохраняется в классе. Переход на m016:0x80057e52 обходит повторную загрузку r2. add1 выбирает полуслово по базе m016 literal(0x80322d08) плюс удвоенный r2. После инкремента класс сбрасывается.",
+          "module": "m016",
+          "address": "0x80057afc",
+          "function": "FUN_ram_80057afc",
+          "asm": [
+            "evidence/m016_fn_80057afc.asm#L15-L19",
+            "evidence/m016_fn_80057afc.asm#L26-L62",
+            "evidence/m016_fn_80057afc.asm#L63-L93",
+            "evidence/m016_fn_80057afc.asm#L94-L122",
+            "evidence/m016_fn_80057afc.asm#L123-L158",
+            "evidence/m016_fn_80057afc.asm#L159-L182",
+            "evidence/m016_fn_80057afc.asm#L183-L221",
+            "evidence/m016_fn_80057afc.asm#L222-L263"
+          ]
+        },
+        {
+          "claim": "Допуск только при literal(0xff).",
+          "module": "m016",
+          "address": "0x80054254",
+          "function": "FUN_ram_80054254",
+          "asm": [
+            "evidence/m016_fn_80054254.asm#L2-L6"
+          ]
+        },
+        {
+          "claim": "После проверки и вызова m016:0x76c4 повторно читает байт и применяет AND с инверсной маской из m016:0x80022148.",
+          "module": "m016",
+          "address": "0x94a4",
+          "function": "FUN_ram_000094a4",
+          "asm": [
+            "evidence/m016_fn_94a4.asm#L8-L26"
+          ]
+        },
+        {
+          "claim": "Проверка байта с индексом ID >> 3 по младшим трём битам ID. Прочитанные байты m016:0x800220a0 по порядку равны степеням двух от 1 до 128.",
+          "module": "m016",
+          "address": "0x93c0",
+          "function": "FUN_ram_000093c0",
+          "asm": [
+            "evidence/m016_fn_93c0.asm#L4-L9"
+          ]
+        },
+        {
+          "claim": "Связь полей с результатом выбора.",
+          "module": "m016",
+          "address": "0x1e178",
+          "function": "FUN_ram_0001e178",
+          "asm": [
+            "evidence/m016_fn_1e178.asm#L18-L28",
+            "evidence/m016_fn_1e178.asm#L215-L232"
+          ]
+        },
+        {
+          "claim": "Пересчёт использует переданный сдвиг и возвращает максимум.",
+          "module": "m016",
+          "address": "0x80057864",
+          "function": "FUN_ram_80057864",
+          "asm": [
+            "evidence/m016_fn_80057864.asm#L19-L34",
+            "evidence/m016_fn_80057864.asm#L45-L73",
+            "evidence/m016_fn_80057864.asm#L146-L156"
+          ]
+        },
+        {
+          "claim": "Снятие битов для элементов очереди с уменьшением длины и вызовом m016:0x119e8.",
+          "module": "m016",
+          "address": "0x800542e8",
+          "function": "FUN_ram_800542e8",
+          "asm": [
+            "evidence/m016_fn_800542e8.asm#L18-L46"
+          ]
+        },
+        {
+          "claim": "Приём ID, установка маски пула, передача в m016:0xf63c.",
+          "module": "m016",
+          "address": "0xf6fc",
+          "function": "FUN_ram_0000f6fc",
+          "asm": [
+            "evidence/m016_fn_f6fc.asm#L27-L35",
+            "evidence/m016_fn_f6fc.asm#L51-L63"
+          ]
+        },
+        {
+          "claim": "Обработчик режима 8 проверяет существующий слот, при свободном слоте и нулевом бите 5 использует m016 literal(0x10000d94) по текущей длине. Путь нового поиска r17 через m016:0x80053e68.",
+          "module": "m016",
+          "address": "0x80055254",
+          "function": "FUN_ram_80055254",
+          "asm": [
+            "evidence/m016_fn_80055254.asm#L19-L31",
+            "evidence/m016_fn_80055254.asm#L68-L69",
+            "evidence/m016_fn_80055254.asm#L84-L98",
+            "evidence/m016_fn_80055254.asm#L109-L111",
+            "evidence/m016_fn_80055254.asm#L124-L150",
+            "evidence/m016_fn_80055254.asm#L183-L202"
+          ]
+        },
+        {
+          "claim": "В режиме 8 есть самостоятельный поиск строгого минимума E среди ID без бита маски.",
+          "module": "m016",
+          "address": "0x80053e68",
+          "function": "FUN_ram_80053e68",
+          "asm": [
+            "evidence/m016_fn_80053e68.asm#L17-L18",
+            "evidence/m016_fn_80053e68.asm#L33-L37",
+            "evidence/m016_fn_80053e68.asm#L98-L101",
+            "evidence/m016_fn_80053e68.asm#L126-L149"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "wear_leveling.mechanism.wear_route",
+      "mechanism_ids": [
+        "wear_leveling.mechanism.erase_tail",
+        "wear_leveling.mechanism.retry_id",
+        "wear_leveling.mechanism.wear_limits",
+        "wear_leveling.mechanism.wear_enqueue",
+        "wear_leveling.mechanism.defer_id",
+        "wear_leveling.mechanism.wear_device",
+        "wear_leveling.mechanism.wear_class",
+        "wear_leveling.mechanism.rebase_wear",
+        "wear_leveling.mechanism.pool_peak",
+        "wear_leveling.mechanism.wear_route",
+        "wear_leveling.mechanism.replace_slot",
+        "wear_leveling.mechanism.inherit_wear",
+        "wear_leveling.mechanism.sample_attempt",
+        "wear_leveling.mechanism.wear_priority"
+      ]
+    },
+    {
+      "id": "slc_cache",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 (ARCompact, LE32, предполагаемый низкий алиас первых 128 КиБ) исследованы участки m016:0x11cc–m016:0x1280, m016:0x84d8–m016:0x876e, m016:0xf63c–m016:0xfefa, m016:0x124a4–m016:0x12b30, m016:0x17848–m016:0x182a0, m016:0x8002dd18–m016:0x8002df00, m016:0x80054560–m016:0x80055ca0, m016:0x80059b98–m016:0x8005a37e и m016:0x8006f95c–m016:0x8007048c, выборочно их вызовы. Статус относится к интерпретации отмеченного пула как кандидата на pSLC. Условия и записи восстановлены локально. Параметры RAM, ответы периферии и сопоставление адресов с конкретным устройством требуют внешней проверки.",
+      "document": "subsystems/slc_cache.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(a))\nvoid select_pool_mode(void) {\n    uint8_t flags = B(0x10001108);\n    uint8_t i = B(0x10000cfa);\n    uint16_t id = H(0x10000e08);\n    int pass = !(flags & 1u) || id < H(0x10000038);\n    if ((pass && !i) || (B(0x1000000a) & 32u)) {\n        B(0x1000068c + i) = 0x80;\n        W(0x10000a3c + 4u*i) = H(0x10000fb0);\n        H(0x10001006) = H(0x100010e8);\n    } else {\n        B(0x1000068c + i) = 0;\n        W(0x10000a3c + 4u*i) = W(0x10000a38);\n        uint32_t k = B(0x802f44e1);\n        H(0x10001006) = k * B(0x100008ee);\n    }\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_12798.asm#L113-L126",
+        "evidence/m016_fn_12798.asm#L157-L170",
+        "evidence/m016_fn_12798.asm#L17-L26",
+        "evidence/m016_fn_12798.asm#L179-L192",
+        "evidence/m016_fn_12798.asm#L74-L112",
+        "evidence/m016_fn_17848.asm#L9-L16",
+        "evidence/m016_fn_62c0.asm#L4-L9",
+        "evidence/m016_fn_62dc.asm#L4-L10",
+        "evidence/m016_fn_8002dd18.asm#L60-L76",
+        "evidence/m016_fn_8002dd18.asm#L77-L110",
+        "evidence/m016_fn_800457a4.asm#L308-L310",
+        "evidence/m016_fn_800457a4.asm#L362-L407",
+        "evidence/m016_fn_800457a4.asm#L55-L56"
+      ],
+      "proofs": [
+        {
+          "claim": "Два пути инициализируют r18 нулём и задают адреса r13, r16, r17. После вызова читаются три поля, затем проверяются запрет, граница, индекс и бит 5.",
+          "module": "m016",
+          "address": "0x12798",
+          "function": "FUN_ram_00012798",
+          "asm": [
+            "evidence/m016_fn_12798.asm#L17-L26",
+            "evidence/m016_fn_12798.asm#L74-L112"
+          ]
+        },
+        {
+          "claim": "Варианты stb, st и sth с различными источниками. После проверок и вызовов режим вновь читается для ветви установки бита.",
+          "module": "m016",
+          "address": "0x12798",
+          "function": "FUN_ram_00012798",
+          "asm": [
+            "evidence/m016_fn_12798.asm#L113-L126",
+            "evidence/m016_fn_12798.asm#L157-L170",
+            "evidence/m016_fn_12798.asm#L179-L192"
+          ]
+        },
+        {
+          "claim": "После обнуления байта условие счётчик >= предел публикует единицу.",
+          "module": "m016",
+          "address": "0x17848",
+          "function": "FUN_ram_00017848",
+          "asm": [
+            "evidence/m016_fn_17848.asm#L9-L16"
+          ]
+        },
+        {
+          "claim": "Источник предела использует D для ограничения утроенного слова, добавления округляющей поправки и итогового вычитания.",
+          "module": "m016",
+          "address": "0x8002dd18",
+          "function": "FUN_ram_8002dd18",
+          "asm": [
+            "evidence/m016_fn_8002dd18.asm#L60-L76",
+            "evidence/m016_fn_8002dd18.asm#L77-L110"
+          ]
+        },
+        {
+          "claim": "Пара входов EXT07 и чтение AUX literal(0xb2).",
+          "module": "m016",
+          "address": "0x62c0",
+          "function": "FUN_ram_000062c0",
+          "asm": [
+            "evidence/m016_fn_62c0.asm#L4-L9"
+          ]
+        },
+        {
+          "claim": "Парное чтение AUX literal(0xb3) контролируется сравнением с r1.",
+          "module": "m016",
+          "address": "0x62dc",
+          "function": "FUN_ram_000062dc",
+          "asm": [
+            "evidence/m016_fn_62dc.asm#L4-L10"
+          ]
+        },
+        {
+          "claim": "Ограничение области применимости. В другом срезе сначала публикуется обычный режим, затем по биту запрета, порогу и индексу возможна замена.",
+          "module": "m016",
+          "address": "0x800457a4",
+          "function": "FUN_ram_800457a4",
+          "asm": [
+            "evidence/m016_fn_800457a4.asm#L55-L56",
+            "evidence/m016_fn_800457a4.asm#L308-L310",
+            "evidence/m016_fn_800457a4.asm#L362-L407"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "slc_cache.mechanism.select_pool_mode",
+      "mechanism_ids": [
+        "slc_cache.mechanism.select_pool_mode",
+        "slc_cache.mechanism.gate_open",
+        "slc_cache.mechanism.publish_mark",
+        "slc_cache.mechanism.build_mark_limit",
+        "slc_cache.mechanism.recount_marked",
+        "slc_cache.mechanism.pool_pressure",
+        "slc_cache.mechanism.low_stock",
+        "slc_cache.mechanism.move_direct",
+        "slc_cache.mechanism.retire_marked",
+        "slc_cache.mechanism.prepare_id_mode",
+        "slc_cache.mechanism.override_id_mode",
+        "slc_cache.mechanism.emit_mode",
+        "slc_cache.mechanism.record_device_flag",
+        "slc_cache.mechanism.retry_id",
+        "slc_cache.mechanism.queue_empty_id",
+        "slc_cache.mechanism.handoff_retired"
+      ]
+    },
+    {
+      "id": "scheduling",
+      "status": "inferred",
+      "scope": "m016, ARCompact LE32. Разобраны выбранные пути в диапазонах m016:0x14f78–m016:0x15c38, m016:0x18c7c–m016:0x19978, m016:0x141c4–m016:0x14850, m016:0x18344–m016:0x184a2 и связанные вызовы. Низкие адреса используют предполагаемый алиас первых 128 КиБ. Совпадение байтов у m016:0x1423e и m016:0x8001423e проверено локально. Статус относится к интерпретации диспетчера. Проверены локальные переходы и обмен с портом. Привязка двух классов к операциям NAND остаётся открытой.",
+      "document": "subsystems/scheduling.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(a))\n// Вызов с проверкой r0 | m016_fn_76c4.asm#L17-L24\nextern void f76c4(unsigned,unsigned,unsigned,unsigned,unsigned,unsigned,unsigned);\nvoid route68(void) {\n    uint8_t i=B(0x10000eb2);\n    while(i!=B(0x10000eb0)) {\n        if(B(0x10000e9b)&1) break;\n        uint32_t p=0x10004084u+68u*i;\n        uint8_t a=B(p+0x38);\n        B(0x1000093c)=a;\n        if(B(p+0x3c)&2) B(p+0x3d)=2;\n        else {\n            uint8_t b=B(p+0x39);\n            B(0x1000093d)=b;\n            uint32_t k=8u*a+b;\n            if(B(0x10001e14+k)==0) {\n                a=B(0x1000093c);\n                uint8_t t=B(0x10000ecc+a);\n                B(0x10001e34+9*a+t)=i;\n                b=B(0x1000093d);\n                B(0x10001e14+8*a+b)=1;\n                a=B(0x1000093c);\n                B(0x10000ecc+a)=t<8?t+1:0;\n                B(p+0x3d)=1;\n                B(0x10000ed4+a)++;\n            } else {\n                B(p+0x3d)=0x15;\n                uint8_t t=B(0x1000207c+k);\n                B(0x10001e7c+16*k+t)=i;\n                a=B(0x1000093c);\n                b=B(0x1000093d);\n                k=8u*a+b;\n                B(0x1000207c+k)=t<15?t+1:0;\n                uint8_t n=B(0x100020bc+k)+1;\n                B(0x100020bc+k)=n;\n                if(n==16) {\n                    f76c4(B(0x10000e9b)&1,0x2f,1,0x24,0,0,0);\n                    B(0x10000e9b)|=1;\n                }\n            }\n        }\n        i=B(0x10000eb2);\n        i=i<79?i+1:0;\n        B(0x10000eb2)=i;\n    }\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_14f78.asm#L14-L27",
+        "evidence/m016_fn_14f78.asm#L28-L36",
+        "evidence/m016_fn_151c4.asm#L16-L29",
+        "evidence/m016_fn_151c4.asm#L30-L35",
+        "evidence/m016_fn_15ba0.asm#L10-L23",
+        "evidence/m016_fn_15ba0.asm#L24-L37",
+        "evidence/m016_fn_15db4.asm#L153-L165",
+        "evidence/m016_fn_15db4.asm#L183-L189",
+        "evidence/m016_fn_15db4.asm#L409-L412",
+        "evidence/m016_fn_15db4.asm#L82-L88",
+        "evidence/m016_fn_18c7c.asm#L18-L31",
+        "evidence/m016_fn_18c7c.asm#L32-L36",
+        "evidence/m016_fn_18f60.asm#L8-L19",
+        "evidence/m016_fn_19784.asm#L10-L22",
+        "evidence/m016_fn_19784.asm#L30-L39",
+        "evidence/m016_fn_19784.asm#L48-L61",
+        "evidence/m016_fn_19784.asm#L62-L75",
+        "evidence/m016_fn_19784.asm#L76-L85",
+        "evidence/m016_fn_19784.asm#L94-L102",
+        "evidence/m016_fn_76c4.asm#L116-L129",
+        "evidence/m016_fn_76c4.asm#L130-L133",
+        "evidence/m016_fn_76c4.asm#L17-L24",
+        "evidence/m016_fn_76c4.asm#L17-L29",
+        "evidence/m016_fn_9cac.asm#L4-L12",
+        "evidence/m016_fn_9ccc.asm#L4-L12",
+        "evidence/m016_fn_9dc4.asm#L4-L12"
+      ],
+      "proofs": [
+        {
+          "claim": "Пример формирования полей записи, счётчика для a и публикации входного индекса.",
+          "module": "m016",
+          "address": "0x15db4",
+          "function": "FUN_ram_00015db4",
+          "asm": [
+            "evidence/m016_fn_15db4.asm#L82-L88",
+            "evidence/m016_fn_15db4.asm#L153-L165",
+            "evidence/m016_fn_15db4.asm#L183-L189",
+            "evidence/m016_fn_15db4.asm#L409-L412"
+          ]
+        },
+        {
+          "claim": "Входной цикл, обновление курсора после вызова, передача границы второму циклу.",
+          "module": "m016",
+          "address": "0x14f78",
+          "function": "FUN_ram_00014f78",
+          "asm": [
+            "evidence/m016_fn_14f78.asm#L14-L27",
+            "evidence/m016_fn_14f78.asm#L28-L36"
+          ]
+        },
+        {
+          "claim": "Сначала a, проверка флага, только потом b и занятость, вызов при нуле.",
+          "module": "m016",
+          "address": "0x19784",
+          "function": "FUN_ram_00019784",
+          "asm": [
+            "evidence/m016_fn_19784.asm#L10-L22",
+            "evidence/m016_fn_19784.asm#L30-L39"
+          ]
+        },
+        {
+          "claim": "Иначе запись i по старому хвосту, перечитывание индексов, счётчик и проверка равенства 16.",
+          "module": "m016",
+          "address": "0x19784",
+          "function": "FUN_ram_00019784",
+          "asm": [
+            "evidence/m016_fn_19784.asm#L48-L61",
+            "evidence/m016_fn_19784.asm#L62-L75",
+            "evidence/m016_fn_19784.asm#L76-L85",
+            "evidence/m016_fn_19784.asm#L94-L102"
+          ]
+        },
+        {
+          "claim": "Индекс в очереди a, состояние пары, хвост, стадия 1, счётчик.",
+          "module": "m016",
+          "address": "0x15ba0",
+          "function": "FUN_ram_00015ba0",
+          "asm": [
+            "evidence/m016_fn_15ba0.asm#L10-L23",
+            "evidence/m016_fn_15ba0.asm#L24-L37"
+          ]
+        },
+        {
+          "claim": "Увеличение байтового индекса при значении ниже 8, иначе 0.",
+          "module": "m016",
+          "address": "0x9cac",
+          "function": "FUN_ram_00009cac",
+          "asm": [
+            "evidence/m016_fn_9cac.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Следующий индекс при значении ниже 15, иначе 0.",
+          "module": "m016",
+          "address": "0x9dc4",
+          "function": "FUN_ram_00009dc4",
+          "asm": [
+            "evidence/m016_fn_9dc4.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Следующий индекс при значении ниже 79, иначе 0.",
+          "module": "m016",
+          "address": "0x9ccc",
+          "function": "FUN_ram_00009ccc",
+          "asm": [
+            "evidence/m016_fn_9ccc.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Потребитель первой очереди.",
+          "module": "m016",
+          "address": "0x151c4",
+          "function": "FUN_ram_000151c4",
+          "asm": [
+            "evidence/m016_fn_151c4.asm#L16-L29",
+            "evidence/m016_fn_151c4.asm#L30-L35"
+          ]
+        },
+        {
+          "claim": "Запуск продвижения при ненулевом количестве.",
+          "module": "m016",
+          "address": "0x18f60",
+          "function": "FUN_ram_00018f60",
+          "asm": [
+            "evidence/m016_fn_18f60.asm#L8-L19"
+          ]
+        },
+        {
+          "claim": "Чтение индекса задержанной заявки.",
+          "module": "m016",
+          "address": "0x18c7c",
+          "function": "FUN_ram_00018c7c",
+          "asm": [
+            "evidence/m016_fn_18c7c.asm#L18-L31",
+            "evidence/m016_fn_18c7c.asm#L32-L36"
+          ]
+        },
+        {
+          "claim": "Нулевой r0 ведёт прямо к эпилогу. Иначе есть ожидания с повторными чтениями.",
+          "module": "m016",
+          "address": "0x76c4",
+          "function": "FUN_ram_000076c4",
+          "asm": [
+            "evidence/m016_fn_76c4.asm#L17-L29",
+            "evidence/m016_fn_76c4.asm#L116-L129",
+            "evidence/m016_fn_76c4.asm#L130-L133"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "scheduling.mechanism.route68",
+      "mechanism_ids": [
+        "scheduling.mechanism.route68",
+        "scheduling.mechanism.admit88",
+        "scheduling.mechanism.budget68",
+        "scheduling.mechanism.scan_ports",
+        "scheduling.mechanism.publish36",
+        "scheduling.mechanism.submit30",
+        "scheduling.mechanism.retire_desc",
+        "scheduling.mechanism.resume_pair",
+        "scheduling.mechanism.phase_one",
+        "scheduling.mechanism.match_pair",
+        "scheduling.mechanism.phase_two",
+        "scheduling.mechanism.follow_desc",
+        "scheduling.mechanism.retire_slots",
+        "scheduling.mechanism.issue88",
+        "scheduling.mechanism.reset_queues"
+      ]
+    },
+    {
+      "id": "host_and_cache",
+      "status": "inferred",
+      "scope": "Для предоставленных байтов m016 и предполагаемого низкого алиаса первых 128 КиБ проверены вызов из m016:0x12c8, диспетчер m016:0x2330, цели таблицы для IDENTIFY и обеих FLUSH, отдельные переходы m016:0x17a98 и m016:0x1f0d4. Статус относится к локальным ветвям и записям ARCompact LE32 при указанном отображении. Исполнение на устройстве, все варианты кэша и доставка данных хосту не проверены.",
+      "document": "subsystems/host_and_cache.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(a))\n// Условный вызов с единицей и считанным байтом | m016_fn_8002b780.asm#L13-L17\nextern void call_80068518(uint32_t, uint32_t);\n// Вызов между двумя записями маркера | m016_fn_8002b780.asm#L18-L25\nextern void call_17a98(uint32_t, uint32_t);\n// Вызов с нулями при снятом бите 4 | m016_fn_8002b780.asm#L69-L73\nextern void call_80038c54(uint32_t, uint32_t);\n// Условный вызов после проверки байта | m016_fn_8002b780.asm#L105-L108\nextern void call_1c7a8(uint32_t, uint32_t);\n// Условный вызов после проверки слова | m016_fn_8002b780.asm#L109-L113\nextern void call_1df90(uint32_t, uint32_t);\n// Общий вызов ветвей сравнения | m016_fn_8002b780.asm#L114-L115\nextern void call_9890(void);\nvoid ata_flush(void) {\n    if (B(0x10000e34) == 1) call_80068518(1, B(0x10000e35));\n    B(0x100010dc) = 2;\n    call_17a98(0, 1);\n    B(0x100010dc) = 0;\n    if (!(B(0x1000110c) & 1) && !B(0x10001024)) {\n        if (!(B(0x10000868) & 16)) call_80038c54(0, 0);\n        uint16_t a = H(0x10000cec);\n        uint16_t b = H(0x10000688);\n        if (a == b) {\n            a = H(0x10000cee);\n            b = H(0x1000068a);\n        }\n        if (a != b) {\n            if (B(0x10000ce4)) call_1c7a8(0x17, 0);\n            if (W(0x10000dcc)) call_1df90(0x17, 0);\n        }\n        call_9890();\n    }\n    W(0x5000a088) = 0x00504034;\n    if ((B(0x10000863) & 4) && B(0x10000cda))\n        B(0x5000a08a) |= 2;\n    W(0x5000a05c) = (W(0x5000a05c) & 0xfff81fefU) | 0x10000u;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_17a98.asm#L176-L188",
+        "evidence/m016_fn_17a98.asm#L19-L34",
+        "evidence/m016_fn_17a98.asm#L274-L290",
+        "evidence/m016_fn_2330.asm#L103-L115",
+        "evidence/m016_fn_2330.asm#L35-L38",
+        "evidence/m016_fn_2330.asm#L76-L94",
+        "evidence/m016_fn_7d40.asm#L2-L16",
+        "evidence/m016_fn_80026f94.asm#L2-L5",
+        "evidence/m016_fn_8002b780.asm#L105-L108",
+        "evidence/m016_fn_8002b780.asm#L105-L125",
+        "evidence/m016_fn_8002b780.asm#L109-L113",
+        "evidence/m016_fn_8002b780.asm#L114-L115",
+        "evidence/m016_fn_8002b780.asm#L12-L25",
+        "evidence/m016_fn_8002b780.asm#L13-L17",
+        "evidence/m016_fn_8002b780.asm#L18-L25",
+        "evidence/m016_fn_8002b780.asm#L26-L37",
+        "evidence/m016_fn_8002b780.asm#L69-L73",
+        "evidence/m016_fn_8002b780.asm#L69-L84",
+        "evidence/m016_fn_8002b978.asm#L2-L7"
+      ],
+      "proofs": [
+        {
+          "claim": "Чтение индекса, фильтр и вызов через адрес LE32. Содержимое таблиц приведено в ata_dispatch.",
+          "module": "m016",
+          "address": "0x2330",
+          "function": "FUN_ram_00002330",
+          "asm": [
+            "evidence/m016_fn_2330.asm#L35-L38",
+            "evidence/m016_fn_2330.asm#L76-L94",
+            "evidence/m016_fn_2330.asm#L103-L115"
+          ]
+        },
+        {
+          "claim": "Обёртка индекса literal(0x1d) вызывает обработчик индекса 3.",
+          "module": "m016",
+          "address": "0x80026f94",
+          "function": "FUN_ram_80026f94",
+          "asm": [
+            "evidence/m016_fn_80026f94.asm#L2-L5"
+          ]
+        },
+        {
+          "claim": "До вызова m016:0x8002b780 r0 обнуляется. Следующий вызов m016:0x7d40 не зависит от результата.",
+          "module": "m016",
+          "address": "0x8002b978",
+          "function": "FUN_ram_8002b978",
+          "asm": [
+            "evidence/m016_fn_8002b978.asm#L2-L7"
+          ]
+        },
+        {
+          "claim": "Сохранение r0 в r14, условный вызов, две записи маркера, вызов m016:0x17a98 и два ранних выхода. Нулевой r14 ведёт к m016:0x8002b88a.",
+          "module": "m016",
+          "address": "0x8002b780",
+          "function": "FUN_ram_8002b780",
+          "asm": [
+            "evidence/m016_fn_8002b780.asm#L12-L25",
+            "evidence/m016_fn_8002b780.asm#L26-L37"
+          ]
+        },
+        {
+          "claim": "При нулевом первом аргументе и нулевом полуслове счётчика есть короткий выход. Внутри обработки проверяется бит 1 маркера.",
+          "module": "m016",
+          "address": "0x17a98",
+          "function": "FUN_ram_00017a98",
+          "asm": [
+            "evidence/m016_fn_17a98.asm#L19-L34",
+            "evidence/m016_fn_17a98.asm#L176-L188",
+            "evidence/m016_fn_17a98.asm#L274-L290"
+          ]
+        },
+        {
+          "claim": "Первое несовпадение или второе несовпадение при нулевом r14 ведут к отдельным проверкам на m016:0x8002b920. При совпадении выполняется общий вызов.",
+          "module": "m016",
+          "address": "0x8002b780",
+          "function": "FUN_ram_8002b780",
+          "asm": [
+            "evidence/m016_fn_8002b780.asm#L69-L84",
+            "evidence/m016_fn_8002b780.asm#L105-L125"
+          ]
+        },
+        {
+          "claim": "Слово записывается до независимого изменения байта по offset(0x8a) и обновления слова по offset(0x5c).",
+          "module": "m016",
+          "address": "0x7d40",
+          "function": "FUN_ram_00007d40",
+          "asm": [
+            "evidence/m016_fn_7d40.asm#L2-L16"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "host_and_cache.mechanism.ata_flush",
+      "mechanism_ids": [
+        "host_and_cache.mechanism.ata_dispatch",
+        "host_and_cache.mechanism.identify_fields",
+        "host_and_cache.mechanism.identify_submit",
+        "host_and_cache.mechanism.ata_flush",
+        "host_and_cache.mechanism.flush_padding",
+        "host_and_cache.mechanism.ata_reject",
+        "host_and_cache.mechanism.range_reply"
+      ]
+    },
+    {
+      "id": "rain",
+      "status": "inferred",
+      "scope": "По предоставленным байтам m016, ARCompact LE32, предполагаемая карта с низким алиасом первых 128 КиБ. Проверены пути настройки, формирования записей, переключения и восстановления от m016:0x80043348 через m016:0x8003ebe4 до статуса. Назначение резервной позиции как паритета выведено из совместного использования предела и обработки ошибок. C моделирует локальные решения в указанных точках. B, H, W означают одиночные доступы к адресному пространству контроллера с учётом MMIO.",
+      "document": "subsystems/rain.md",
+      "logic": "#include <stdint.h>\n#define B(a) (*(volatile uint8_t *)(uintptr_t)(a))\n#define H(a) (*(volatile uint16_t *)(uintptr_t)(a))\n#define W(a) (*(volatile uint32_t *)(uintptr_t)(a))\n// Установка выбранного окна регистров | m016_fn_8003ebe4.asm#L394-L397\nextern void choose_window(uint32_t column);\n// Передача числа участников и аргументов | m016_fn_8003ebe4.asm#L650-L661\nextern void call_e6f8(uint32_t n,uint32_t page,uint32_t mode,uint32_t low,uint32_t arg);\ntypedef struct {\n    uint8_t first_error, unresolved;\n    uint16_t first_mask, target_mask;\n} Sample;\nuint16_t recovery_walk(uint8_t alt,uint16_t page,uint16_t q16,uint16_t saved,\n                       uint32_t arg,const Sample *samples) {\n    uint32_t target=B(0x802f48fd)&3;\n    B(0x1000062a)=target;\n    uint32_t outer=B(0x802f48fc), cols=B(0x10000556);\n    uint8_t rows=B(0x10000636);\n    target+=(cols*outer+B(0x1000093c))*rows;\n    H(0x802f0d20)=target; B(0x802f44ec)=target;\n    B(0x50001c55)=B(0x802f48f8); H(0x50001c56)=target;\n    H(0x50001c58)=H(0x802f491c);\n    uint16_t limit=B(0x802f44e1), n=0;\n    uint8_t mode=0;\n    uint16_t cur=H(0x10000942), id=H(0x802f48f4);\n    if(H(0x10000cec)==id) {\n        mode=0x11;\n        if(cur==q16 && saved<B(0x802f44e1)) { mode=0x13; limit=saved; }\n    } else if(alt && H(0x10000c04)==id) {\n        mode=0x28;\n        if(page==B(0x10000c0e) && limit!=H(0x50001390)) {\n            mode=0x2a; limit=H(0x50001390);\n        }\n    }\n    if(mode&2) { B(0x802f4914)=1; return 0; }\n    H(0x5000138a)=limit;\n    B(0x50001389)=(B(0x50001389)&0x9f)|0x20;\n    uint8_t size=B(0x802f48f9)+1;\n    size+=B(0x802f48f8)&1;\n    B(0x50001389)=(B(0x50001389)&0xe0)|((size>>1)-1);\n    B(0x50001385)|=2;\n    while(!(B(0x50001385)&0x40)) {}\n    B(0x100005c9)=0; B(0x802f2db1)=0;\n    for(uint8_t i=0;i<B(0x10000554);i++) {\n        B(0x10000576)=i; H(0x10000942)=H(0x802f48f6);\n        for(uint8_t j=0;j<B(0x10000556);j++) {\n            uint8_t mask=B(0x100005cc+B(0x10000560+i));\n            if(!(mask&B(0x800220a0+B(0x1000055c+j)))) continue;\n            for(uint8_t k=0;k<B(0x10000636);k++) {\n                choose_window(j);\n                H(W(0x10000544)+0x5c)=n;\n                B(0x1000062a)=k;\n                const Sample *s=samples++;\n                if(s->first_error && s->unresolved) {\n                    uint8_t count=B(0x802f4915)+1;\n                    B(0x802f4915)=count;\n                    if(count>=2) { B(0x802f4917)=1; B(0x802f4914)=1; }\n                } else if(n==B(0x802f44ec)) B(0x802f4916)=1;\n                H(0x802f491a)=s->first_mask;\n                if(n==B(0x802f44ec)) {\n                    H(0x802f4918)=s->target_mask;\n                    if(!(s->target_mask&H(0x802f491c))) B(0x802f4916)=1;\n                }\n                if(++n==limit) B(0x802f4917)=1;\n                if(B(0x802f4917)) goto done;\n            }\n        }\n    }\ndone:\n    if(!B(0x802f4914)) {\n        B(W(0x802d072c)+10)++;\n        call_e6f8(n,page,mode,B(0x802f4913),arg);\n    }\n    return n;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_62c0.asm#L4-L9",
+        "evidence/m016_fn_78f0.asm#L4-L13",
+        "evidence/m016_fn_8003e4f8.asm#L9-L25",
+        "evidence/m016_fn_8003e6f8.asm#L119-L125",
+        "evidence/m016_fn_8003e6f8.asm#L144-L175",
+        "evidence/m016_fn_8003e6f8.asm#L19-L31",
+        "evidence/m016_fn_8003e6f8.asm#L192-L197",
+        "evidence/m016_fn_8003e6f8.asm#L36-L70",
+        "evidence/m016_fn_8003e6f8.asm#L74-L105",
+        "evidence/m016_fn_8003eb24.asm#L2-L20",
+        "evidence/m016_fn_8003ebe4.asm#L124-L135",
+        "evidence/m016_fn_8003ebe4.asm#L148-L173",
+        "evidence/m016_fn_8003ebe4.asm#L19-L37",
+        "evidence/m016_fn_8003ebe4.asm#L191-L223",
+        "evidence/m016_fn_8003ebe4.asm#L233-L255",
+        "evidence/m016_fn_8003ebe4.asm#L265-L280",
+        "evidence/m016_fn_8003ebe4.asm#L305-L349",
+        "evidence/m016_fn_8003ebe4.asm#L350-L397",
+        "evidence/m016_fn_8003ebe4.asm#L394-L397",
+        "evidence/m016_fn_8003ebe4.asm#L403-L425",
+        "evidence/m016_fn_8003ebe4.asm#L435-L462",
+        "evidence/m016_fn_8003ebe4.asm#L48-L49",
+        "evidence/m016_fn_8003ebe4.asm#L491-L519",
+        "evidence/m016_fn_8003ebe4.asm#L535-L551",
+        "evidence/m016_fn_8003ebe4.asm#L562-L570",
+        "evidence/m016_fn_8003ebe4.asm#L583-L585",
+        "evidence/m016_fn_8003ebe4.asm#L595-L602",
+        "evidence/m016_fn_8003ebe4.asm#L609-L635",
+        "evidence/m016_fn_8003ebe4.asm#L636-L661",
+        "evidence/m016_fn_8003ebe4.asm#L650-L661",
+        "evidence/m016_fn_8003ebe4.asm#L680-L691",
+        "evidence/m016_fn_8003ebe4.asm#L74-L76",
+        "evidence/m016_fn_8003ebe4.asm#L99-L109",
+        "evidence/m016_fn_80043348.asm#L109-L112",
+        "evidence/m016_fn_80043348.asm#L128-L130",
+        "evidence/m016_fn_80043348.asm#L153-L168",
+        "evidence/m016_fn_80043348.asm#L36-L37",
+        "evidence/m016_fn_80043348.asm#L360-L394",
+        "evidence/m016_fn_80043348.asm#L395-L407",
+        "evidence/m016_fn_8630.asm#L2-L21",
+        "evidence/m016_fn_993c.asm#L4-L12"
+      ],
+      "proofs": [
+        {
+          "claim": "Базы, индекс записи, двойное условие, аргументы вызова и чтение ответа.",
+          "module": "m016",
+          "address": "0x80043348",
+          "function": "FUN_ram_80043348",
+          "asm": [
+            "evidence/m016_fn_80043348.asm#L36-L37",
+            "evidence/m016_fn_80043348.asm#L109-L112",
+            "evidence/m016_fn_80043348.asm#L128-L130",
+            "evidence/m016_fn_80043348.asm#L153-L168",
+            "evidence/m016_fn_80043348.asm#L360-L394",
+            "evidence/m016_fn_80043348.asm#L395-L407"
+          ]
+        },
+        {
+          "claim": "Сохраняет поля и сбрасывает байты состояния.",
+          "module": "m016",
+          "address": "0x8003eb24",
+          "function": "FUN_ram_8003eb24",
+          "asm": [
+            "evidence/m016_fn_8003eb24.asm#L2-L20"
+          ]
+        },
+        {
+          "claim": "Базы и входные состояния, получение saved, формула номера, два выбора режима, блокировка по биту и подготовка.",
+          "module": "m016",
+          "address": "0x8003ebe4",
+          "function": "FUN_ram_8003ebe4",
+          "asm": [
+            "evidence/m016_fn_8003ebe4.asm#L19-L37",
+            "evidence/m016_fn_8003ebe4.asm#L48-L49",
+            "evidence/m016_fn_8003ebe4.asm#L74-L76",
+            "evidence/m016_fn_8003ebe4.asm#L99-L109",
+            "evidence/m016_fn_8003ebe4.asm#L124-L135",
+            "evidence/m016_fn_8003ebe4.asm#L148-L173",
+            "evidence/m016_fn_8003ebe4.asm#L191-L223",
+            "evidence/m016_fn_8003ebe4.asm#L233-L255",
+            "evidence/m016_fn_8003ebe4.asm#L265-L280",
+            "evidence/m016_fn_8003ebe4.asm#L305-L349"
+          ]
+        },
+        {
+          "claim": "Циклы, позиция в регистре, проверка после операции и повторов, порог, флаг цели, прерывание и передача числа.",
+          "module": "m016",
+          "address": "0x8003ebe4",
+          "function": "FUN_ram_8003ebe4",
+          "asm": [
+            "evidence/m016_fn_8003ebe4.asm#L350-L397",
+            "evidence/m016_fn_8003ebe4.asm#L403-L425",
+            "evidence/m016_fn_8003ebe4.asm#L435-L462",
+            "evidence/m016_fn_8003ebe4.asm#L491-L519",
+            "evidence/m016_fn_8003ebe4.asm#L535-L551",
+            "evidence/m016_fn_8003ebe4.asm#L562-L570",
+            "evidence/m016_fn_8003ebe4.asm#L583-L585",
+            "evidence/m016_fn_8003ebe4.asm#L595-L602",
+            "evidence/m016_fn_8003ebe4.asm#L609-L635",
+            "evidence/m016_fn_8003ebe4.asm#L636-L661",
+            "evidence/m016_fn_8003ebe4.asm#L680-L691"
+          ]
+        },
+        {
+          "claim": "Отбор через две перестановки и пересечение масок. Таблица битов m016:0x800220a0 проверена по восьми байтам.",
+          "module": "m016",
+          "address": "0x993c",
+          "function": "FUN_ram_0000993c",
+          "asm": [
+            "evidence/m016_fn_993c.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "База окна строится из перестановки столбцов, записывается трижды.",
+          "module": "m016",
+          "address": "0x78f0",
+          "function": "FUN_ram_000078f0",
+          "asm": [
+            "evidence/m016_fn_78f0.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "Публикация параметра в выбранном окне и передача в m016:0xdb14.",
+          "module": "m016",
+          "address": "0x8003e4f8",
+          "function": "FUN_ram_8003e4f8",
+          "asm": [
+            "evidence/m016_fn_8003e4f8.asm#L9-L25"
+          ]
+        },
+        {
+          "claim": "Бит 0 выставляется при ненулевых маскированных чтениях регистра по offset(0x11a), маски literal(0x05) и literal(0xc0).",
+          "module": "m016",
+          "address": "0x8630",
+          "function": "FUN_ram_00008630",
+          "asm": [
+            "evidence/m016_fn_8630.asm#L2-L21"
+          ]
+        },
+        {
+          "claim": "Источник q16 через AUX.",
+          "module": "m016",
+          "address": "0x62c0",
+          "function": "FUN_ram_000062c0",
+          "asm": [
+            "evidence/m016_fn_62c0.asm#L4-L9"
+          ]
+        },
+        {
+          "claim": "Итоговый номер, вызов, проверка статуса и возможность установить отказ после повторов.",
+          "module": "m016",
+          "address": "0x8003e6f8",
+          "function": "FUN_ram_8003e6f8",
+          "asm": [
+            "evidence/m016_fn_8003e6f8.asm#L19-L31",
+            "evidence/m016_fn_8003e6f8.asm#L36-L70",
+            "evidence/m016_fn_8003e6f8.asm#L74-L105",
+            "evidence/m016_fn_8003e6f8.asm#L119-L125",
+            "evidence/m016_fn_8003e6f8.asm#L144-L175",
+            "evidence/m016_fn_8003e6f8.asm#L192-L197"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "rain.mechanism.recovery_walk",
+      "mechanism_ids": [
+        "rain.mechanism.stripe_plan",
+        "rain.mechanism.stripe_queue",
+        "rain.mechanism.switch_partial",
+        "rain.mechanism.recovery_walk",
+        "rain.mechanism.recovery_result"
+      ]
+    },
+    {
+      "id": "reliability",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 ARCompact LE32 проверены m016:0x8630, m016:0x800410cc, m016:0x80042d70–m016:0x800431f4, соответствующие ветви m016:0x80046fec, реестр m016:0x800440e0–m016:0x8004452a, m016:0xfc4c и проверка m016:0x8004a8a8 в пути m016:0x8004aa94. Низкий алиас первых 128 КиБ и карта адресов приняты по проекту. Статус отражает интерпретацию цепи как восстановления чтения и допуска замены. Локальные сравнения и записи проверены в ASM.",
+      "document": "subsystems/reliability.md",
+      "logic": "#include <stdint.h>\ntypedef uint8_t u8;\ntypedef uint16_t u16;\ntypedef uint32_t u32;\n#define B(a) (*(volatile u8 *)(uintptr_t)(a))\n#define H(a) (*(volatile u16 *)(uintptr_t)(a))\n#define W(a) (*(volatile u32 *)(uintptr_t)(a))\n// выбор трёх баз по индексу | m016_fn_80042dc8.asm#L79-L81\nstatic void call_78f0(u32 i) {\n    B(0x10000577) = (u8)i;\n    u32 base = 0x50100000u + ((u32)B(0x1000055cu+i) << 16);\n    W(0x10000540) = base;\n    W(0x10000544) = base;\n    W(0x10000548) = base;\n}\n// передача ключа, возвращает 0 после записи DI | m016_fn_80042dc8.asm#L82-L84\nextern u32 call_84d8(u32);\n// использование сохранённого r0 для записи DI | m016_fn_80042dc8.asm#L83-L85\nstatic void call_8018(u32 selector) {\n    u32 base = W(0x10000540);\n    B(base+4) = 0xff;\n    u32 idx = selector << (B(0x10000555) & 31);\n    idx += B(0x10000576);\n    u32 shift = B(0x1000062d) & 31;\n    idx = (u32)((int32_t)idx >> shift);\n    B(base) = B(0x10000560u+idx);\n}\n// передача текущей попытки в r4 | m016_fn_80042dc8.asm#L149-L156\nextern void call_41988(u32,u32,u32,u32,u32,u32,u32);\n// фазы 2 и 5 | m016_fn_80042dc8.asm#L172-L177\nextern void call_42bf0(u32,u32,u32,u32,u32);\n// чтение второго индекса по адресу на стеке | m016_fn_80042dc8.asm#L198-L205\nextern u32 call_4173c(u32,u32,u32,const u16 *,u32,u32);\n\nstatic u8 retry_limit(void) {\n    u8 t = B(0x100009af);\n    if ((t == 0x15 || t == 2) && (B(0x10000862) & 2)) return B(0x100009b3);\n    if (t == 5) {\n        B(0x100009c4) = 0;\n        u16 page = H(0x10000942);\n        if (page == 0xff || (page && !(page & 1))) {\n            B(0x100009c4) = 1;\n            return B(0x100009b5);\n        }\n    }\n    return t == 0x1c ? 16 : B(0x100009b4);\n}\n\nvoid retry_step(u8 i) {\n    u8 saved = B(0x1000093c);\n    u32 c = 0x100055c8u + 22u*i;\n    H(0x1000095c) = H(c);\n    u16 page = H(c+2);\n    H(0x10000942) = page;\n    H(0x100005c6) = page;\n    B(0x10000576) = B(c+8);\n    u8 x = B(c+4);\n    B(0x802f5561) = B(c+15);\n    (void)B(c+16);\n    B(0x1000062a) = B(c+9) & 3;\n    u8 phase = B(c+10);\n    u16 j = B(c+14);\n    u8 k = B(c+17);\n    u16 z = H(c+6);\n    u8 y = B(c+5);\n    B(0x100009b2) = retry_limit();\n    B(0x1000093c) = i;\n    call_78f0(i);\n    u32 selector = call_84d8(H(0x1000095c));\n    B(0x100005c8) = (u8)selector;\n    call_8018(selector);\n    if (B(c+13) && k >= B(0x100009b2)) {\n        ++phase;\n        if (phase == 2 && B(0x802f6f9b) == 1) phase = 6;\n        if (phase == 6) B(0x802f5558u+i) = 0;\n    }\n    B(0x1000111c) = phase;\n    if (B(0x802f5558u+i) != 1) {\n        B(0x1000093c) = saved;\n        return;\n    }\n    u32 b = W(0x10000544);\n    (void)H(b+0x1c0);\n    u8 lim = 0;\n    if (phase == 1) lim = B(0x100009b2);\n    if (phase >= 1 && phase <= 5 && (phase != 1 || k < lim)) {\n        if (phase == 1) {\n            u8 flag = B(0x802f55dd);\n            if (flag && k >= 5) B(0x802f55dd) = flag | 0x80;\n        }\n        u8 cur = B(0x1000093c);\n        u8 ch = B(0x10000576);\n        u32 base = 0x802f5fe0u + 640u*cur + 80u*ch;\n        u32 off = phase == 1 ? 4u*k : phase == 2 ? 36 :\n                  phase == 3 ? 40 + 4u*j : phase == 4 ? 56 : 60;\n        W(base+off)++;\n        if (phase == 1) {\n            if (B(0x802f6f9b) == 1 && k == lim-1) {\n                u32 a = W(0x10000540);\n                B(a+0x5b) |= 1;\n            }\n            call_41988(cur,x,y,z,k,1,1);\n            ++k;\n            B(c+13) = 1;\n        } else if (phase == 3 || phase == 4) {\n            (void)call_4173c(x,y,z,&j,1,phase == 3);\n            if (phase == 3) {\n                ++j;\n                u16 end = H(0x802f6b58);\n                b = W(0x10000544);\n                if (j < end) B(c+13) = 0;\n                else { B(c+13) = 1; j = 0; }\n            } else B(c+13) = 1;\n        } else {\n            if (phase == 5) {\n                u32 a = W(0x10000540);\n                while (B(a+0xe3)) {}\n            }\n            call_42bf0(1,x,y,z,1);\n            B(c+13) = 1;\n            if (phase == 2) j = 0;\n        }\n        if (phase != 3) b = W(0x10000544);\n    }\n    H(c+10) = phase;\n    B(c+17) = k;\n    B(c+14) = (u8)j;\n    B(0x1000093c) = saved;\n    u32 d = 0x802d012cu + 12u*B(c+20);\n    W(0x802d072c) = d;\n    H(d) = H(0x1000095c);\n    H(d+2) = H(0x10000942);\n    B(d+6) = i;\n    B(d+7) = B(0x10000576);\n    B(d+8) = k;\n    B(d+9) = (u8)j;\n    H(d+4) = H(b+0x1c0);\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_62dc.asm#L4-L10",
+        "evidence/m016_fn_78f0.asm#L4-L13",
+        "evidence/m016_fn_800410cc.asm#L20-L37",
+        "evidence/m016_fn_800410cc.asm#L38-L46",
+        "evidence/m016_fn_800410cc.asm#L4-L19",
+        "evidence/m016_fn_8004173c.asm#L105-L137",
+        "evidence/m016_fn_8004173c.asm#L138-L148",
+        "evidence/m016_fn_8004173c.asm#L18-L37",
+        "evidence/m016_fn_8004173c.asm#L38-L76",
+        "evidence/m016_fn_8004173c.asm#L77-L104",
+        "evidence/m016_fn_80041988.asm#L15-L38",
+        "evidence/m016_fn_80042d70.asm#L15-L22",
+        "evidence/m016_fn_80042d70.asm#L4-L14",
+        "evidence/m016_fn_80042dc8.asm#L121-L139",
+        "evidence/m016_fn_80042dc8.asm#L140-L159",
+        "evidence/m016_fn_80042dc8.asm#L149-L156",
+        "evidence/m016_fn_80042dc8.asm#L160-L181",
+        "evidence/m016_fn_80042dc8.asm#L172-L177",
+        "evidence/m016_fn_80042dc8.asm#L182-L218",
+        "evidence/m016_fn_80042dc8.asm#L19-L50",
+        "evidence/m016_fn_80042dc8.asm#L198-L205",
+        "evidence/m016_fn_80042dc8.asm#L219-L241",
+        "evidence/m016_fn_80042dc8.asm#L242-L270",
+        "evidence/m016_fn_80042dc8.asm#L271-L292",
+        "evidence/m016_fn_80042dc8.asm#L51-L69",
+        "evidence/m016_fn_80042dc8.asm#L75-L98",
+        "evidence/m016_fn_80042dc8.asm#L79-L81",
+        "evidence/m016_fn_80042dc8.asm#L82-L84",
+        "evidence/m016_fn_80042dc8.asm#L83-L85",
+        "evidence/m016_fn_80042dc8.asm#L99-L120",
+        "evidence/m016_fn_80046db0.asm#L19-L38",
+        "evidence/m016_fn_80046db0.asm#L61-L87",
+        "evidence/m016_fn_80046fec.asm#L125-L132",
+        "evidence/m016_fn_80046fec.asm#L142-L161",
+        "evidence/m016_fn_80046fec.asm#L170-L198",
+        "evidence/m016_fn_80046fec.asm#L29-L46",
+        "evidence/m016_fn_80046fec.asm#L647-L663",
+        "evidence/m016_fn_80051e50.asm#L4-L11",
+        "evidence/m016_fn_8018.asm#L4-L14",
+        "evidence/m016_fn_84d8.asm#L69-L81",
+        "evidence/m016_fn_84d8.asm#L82-L90"
+      ],
+      "proofs": [
+        {
+          "claim": "Индекс, нулевой r18, умножение на 22 и начальная запись фазы 1 с тремя нулями.",
+          "module": "m016",
+          "address": "0x80046db0",
+          "function": "FUN_ram_80046db0",
+          "asm": [
+            "evidence/m016_fn_80046db0.asm#L19-L38",
+            "evidence/m016_fn_80046db0.asm#L61-L87"
+          ]
+        },
+        {
+          "claim": "Текущий индекс, массивы, подготовка фазы 0, точный вызов, проверка результата и выход.",
+          "module": "m016",
+          "address": "0x80046fec",
+          "function": "FUN_ram_80046fec",
+          "asm": [
+            "evidence/m016_fn_80046fec.asm#L29-L46",
+            "evidence/m016_fn_80046fec.asm#L125-L132",
+            "evidence/m016_fn_80046fec.asm#L142-L161",
+            "evidence/m016_fn_80046fec.asm#L170-L198",
+            "evidence/m016_fn_80046fec.asm#L647-L663"
+          ]
+        },
+        {
+          "claim": "Для r0=0 ветви профиля, специальное значение, чётность, пределы из RAM и фиксированный предел.",
+          "module": "m016",
+          "address": "0x800410cc",
+          "function": "FUN_ram_800410cc",
+          "asm": [
+            "evidence/m016_fn_800410cc.asm#L4-L19",
+            "evidence/m016_fn_800410cc.asm#L20-L37",
+            "evidence/m016_fn_800410cc.asm#L38-L46"
+          ]
+        },
+        {
+          "claim": "Два одинаковых индекса при r2=r3=0, чтения контекста и подготовка общих полей. Вызов с нулём для вычисления предела и вызов селектора.",
+          "module": "m016",
+          "address": "0x80042dc8",
+          "function": "FUN_ram_80042dc8",
+          "asm": [
+            "evidence/m016_fn_80042dc8.asm#L19-L50",
+            "evidence/m016_fn_80042dc8.asm#L51-L69",
+            "evidence/m016_fn_80042dc8.asm#L75-L98"
+          ]
+        },
+        {
+          "claim": "Разрешение и сравнение, обрезка фазы, переход 2→6, сброс и публикация.",
+          "module": "m016",
+          "address": "0x80042d70",
+          "function": "FUN_ram_80042d70",
+          "asm": [
+            "evidence/m016_fn_80042d70.asm#L4-L14",
+            "evidence/m016_fn_80042d70.asm#L15-L22"
+          ]
+        },
+        {
+          "claim": "Ветвление, обработчик фазы 1, счётчик до вызова, проверка последней попытки и инкремент после вызова.",
+          "module": "m016",
+          "address": "0x80042dc8",
+          "function": "FUN_ram_80042dc8",
+          "asm": [
+            "evidence/m016_fn_80042dc8.asm#L99-L120",
+            "evidence/m016_fn_80042dc8.asm#L121-L139",
+            "evidence/m016_fn_80042dc8.asm#L140-L159"
+          ]
+        },
+        {
+          "claim": "Фазы 2–5. В фазе 3 после вызова по адресу m016:0x8004308e вызывающая функция перечитывает j, увеличивает его один раз и сравнивает с пределом. В фазе 4 перечитывает без инкремента. В фазе 5 ожидает DI. Общий выход.",
+          "module": "m016",
+          "address": "0x80042dc8",
+          "function": "FUN_ram_80042dc8",
+          "asm": [
+            "evidence/m016_fn_80042dc8.asm#L160-L181",
+            "evidence/m016_fn_80042dc8.asm#L182-L218",
+            "evidence/m016_fn_80042dc8.asm#L219-L241",
+            "evidence/m016_fn_80042dc8.asm#L242-L270",
+            "evidence/m016_fn_80042dc8.asm#L271-L292"
+          ]
+        },
+        {
+          "claim": "Использование аргумента r4, обращение к пределу и передача результата следующему обработчику.",
+          "module": "m016",
+          "address": "0x80041988",
+          "function": "FUN_ram_80041988",
+          "asm": [
+            "evidence/m016_fn_80041988.asm#L15-L38"
+          ]
+        },
+        {
+          "claim": "Чтение и увеличение 32-битного счётчика по r0.",
+          "module": "m016",
+          "address": "0x80051e50",
+          "function": "FUN_ram_80051e50",
+          "asm": [
+            "evidence/m016_fn_80051e50.asm#L4-L11"
+          ]
+        },
+        {
+          "claim": "Вызов расширения и чтение вспомогательного регистра с проверкой на границе второго аргумента. Смысл операции остаётся открытым.",
+          "module": "m016",
+          "address": "0x62dc",
+          "function": "FUN_ram_000062dc",
+          "asm": [
+            "evidence/m016_fn_62dc.asm#L4-L10"
+          ]
+        },
+        {
+          "claim": "Байт индекса, выбор из таблицы, сдвиг влево на 16 и три отдельные записи одной 32-битной базы.",
+          "module": "m016",
+          "address": "0x78f0",
+          "function": "FUN_ram_000078f0",
+          "asm": [
+            "evidence/m016_fn_78f0.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "Обе ветви после записи полуслова DI устанавливают r0 в ноль и возвращаются с этим значением.",
+          "module": "m016",
+          "address": "0x84d8",
+          "function": "FUN_ram_000084d8",
+          "asm": [
+            "evidence/m016_fn_84d8.asm#L69-L81",
+            "evidence/m016_fn_84d8.asm#L82-L90"
+          ]
+        },
+        {
+          "claim": "Первая запись DI, сдвиг входного r0 и сложение, арифметический сдвиг, поиск байта и вторая запись DI.",
+          "module": "m016",
+          "address": "0x8018",
+          "function": "FUN_ram_00008018",
+          "asm": [
+            "evidence/m016_fn_8018.asm#L4-L14"
+          ]
+        },
+        {
+          "claim": "Аргумент r3 сохраняется в r23 для чтения полуслова и сравнения с пределом. Адрес не передаётся дальше, запись через него отсутствует. Возвращаемый r0 в вызывающей функции сразу замещается.",
+          "module": "m016",
+          "address": "0x8004173c",
+          "function": "FUN_ram_8004173c",
+          "asm": [
+            "evidence/m016_fn_8004173c.asm#L18-L37",
+            "evidence/m016_fn_8004173c.asm#L38-L76",
+            "evidence/m016_fn_8004173c.asm#L77-L104",
+            "evidence/m016_fn_8004173c.asm#L105-L137",
+            "evidence/m016_fn_8004173c.asm#L138-L148"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas",
+      "primary_mechanism": "reliability.mechanism.retry_step",
+      "mechanism_ids": [
+        "reliability.mechanism.sample_read_status",
+        "reliability.mechanism.retry_step",
+        "reliability.mechanism.classify_outcome",
+        "reliability.mechanism.merge_fault",
+        "reliability.mechanism.consume_fault",
+        "reliability.mechanism.allow_replacement"
+      ]
+    },
+    {
+      "id": "other.paired_port_calls",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 исследованы ARCompact LE32, предполагаемый низкий алиас первых 128 КиБ, m016:0x10a90, m016:0x1e54c, m016:0x1e634, m016:0x93c0–m016:0x9502 и отдельные ветви вызывающих функций. Проверены локальные программные операции и их публикация в память и порты при данной адресации.",
+      "document": "other.md",
+      "logic": "#include <stdint.h>\n// Два запуска с ожиданием через issue_parts, aux задаёт среду | m016_fn_6808.asm#L17-L30\nvoid issue_parts(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, volatile uint32_t *);\nvoid paired_port_calls(volatile uint32_t *aux) {\n    uint8_t config = *(volatile uint8_t *)0x1000000c;\n    if (!(config & 8)) return;\n    uint32_t a = 0x80000000u + (1u << (24 + (config & 7)));\n    issue_parts(2, a, 0x40000000, 0x40, 0, 1, aux);\n    issue_parts(4, 0x40000000, 0x10002a22, 0x40, 0, 1, aux);\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_10a90.asm#L108-L118",
+        "evidence/m016_fn_10a90.asm#L119-L134",
+        "evidence/m016_fn_10a90.asm#L135-L150",
+        "evidence/m016_fn_10a90.asm#L15-L35",
+        "evidence/m016_fn_10a90.asm#L151-L166",
+        "evidence/m016_fn_10a90.asm#L167-L182",
+        "evidence/m016_fn_10a90.asm#L183-L195",
+        "evidence/m016_fn_10a90.asm#L196-L206",
+        "evidence/m016_fn_10a90.asm#L207-L213",
+        "evidence/m016_fn_10a90.asm#L223-L226",
+        "evidence/m016_fn_10a90.asm#L36-L48",
+        "evidence/m016_fn_10a90.asm#L49-L68",
+        "evidence/m016_fn_10a90.asm#L69-L86",
+        "evidence/m016_fn_10a90.asm#L87-L107",
+        "evidence/m016_fn_6808.asm#L17-L30",
+        "evidence/m016_fn_6808.asm#L31-L36",
+        "evidence/m016_fn_6808.asm#L7-L16"
+      ],
+      "proofs": [
+        {
+          "claim": "Бит 3 конфигурации m016 literal(0x1000000c) разрешает две выдачи с общим адресом m016 literal(0x40000000), последовательно в режимах 2 и 4.",
+          "module": "m016",
+          "address": "0x6808",
+          "function": "FUN_ram_00006808",
+          "asm": [
+            "evidence/m016_fn_6808.asm#L7-L16",
+            "evidence/m016_fn_6808.asm#L17-L30",
+            "evidence/m016_fn_6808.asm#L31-L36"
+          ]
+        },
+        {
+          "claim": "r0..r5 сохранены. Нулевой остаток сразу идёт к общей проверке r5. Беззнаковые HI/LS ограничивают порцию literal(0x2000000). После ненулевого статуса заголовок записан в порядке байт и три слова, затем вычитание.",
+          "module": "m016",
+          "address": "0x10a90",
+          "function": "FUN_ram_00010a90",
+          "asm": [
+            "evidence/m016_fn_10a90.asm#L15-L35"
+          ]
+        },
+        {
+          "claim": "Проверка unsigned и таблица ветвей ARCompact от m016:0x10b1e с шагом четыре, проверена read_memory. Режимы 0..3, неподвижные проверки, разные адреса SR через вызовы, изменения байта управления и продвижение.",
+          "module": "m016",
+          "address": "0x10a90",
+          "function": "FUN_ram_00010a90",
+          "asm": [
+            "evidence/m016_fn_10a90.asm#L36-L48",
+            "evidence/m016_fn_10a90.asm#L69-L86",
+            "evidence/m016_fn_10a90.asm#L87-L107",
+            "evidence/m016_fn_10a90.asm#L108-L118"
+          ]
+        },
+        {
+          "claim": "Режимы 4..7 проверяют старшие байты, дважды меняют байт в offset(0x1), отдельно меняют m016 literal(0x50000000) с offset(0x1), сохраняют оба адреса.",
+          "module": "m016",
+          "address": "0x10a90",
+          "function": "FUN_ram_00010a90",
+          "asm": [
+            "evidence/m016_fn_10a90.asm#L49-L68",
+            "evidence/m016_fn_10a90.asm#L119-L134",
+            "evidence/m016_fn_10a90.asm#L135-L150",
+            "evidence/m016_fn_10a90.asm#L151-L166",
+            "evidence/m016_fn_10a90.asm#L167-L182"
+          ]
+        },
+        {
+          "claim": "При выходе за таблицу вызов с кодом literal(0x71). Общий путь после возврата меняет бит 6 по r4, выбирает байт offset(0x28) через знаковый BRLT и AUX, выдаёт байт 2 и повторяет цикл. По r5 ждёт ровно 4 и передаёт literal(0x100).",
+          "module": "m016",
+          "address": "0x10a90",
+          "function": "FUN_ram_00010a90",
+          "asm": [
+            "evidence/m016_fn_10a90.asm#L183-L195",
+            "evidence/m016_fn_10a90.asm#L196-L206",
+            "evidence/m016_fn_10a90.asm#L207-L213",
+            "evidence/m016_fn_10a90.asm#L223-L226"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas"
+    },
+    {
+      "id": "other.two_reply_fields",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 исследованы ARCompact LE32, предполагаемый низкий алиас первых 128 КиБ, m016:0x10a90, m016:0x1e54c, m016:0x1e634, m016:0x93c0–m016:0x9502 и отдельные ветви вызывающих функций. Проверены локальные программные операции и их публикация в память и порты при данной адресации.",
+      "document": "other.md",
+      "logic": "#include <stdint.h>\n// Подготовить обе карты | m016_fn_1e178.asm#L189-L191\nvoid prepare_mask(uint32_t);\n// Получить первое поле ответа | m016_fn_1e178.asm#L192-L202\nuint16_t query_port(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, volatile uint32_t *);\n// Передать проверку значения из r13 | m016_fn_1e178.asm#L205-L214\nvoid event76(uint32_t trigger, uint32_t code, uint32_t count, uint32_t a, uint32_t b, uint32_t c, uint32_t d);\n// Вход с r19 = 255, выход в точке сравнения r19\nuint8_t query_byte_path(volatile uint32_t *aux) {\n    prepare_mask(1);\n    *(volatile uint32_t *)0x10000ca4 = 0x801ba440;\n    uint8_t v = query_port(0, 0, 0xfe, 0, 1, 1, 0, aux);\n    if (v == 0xff) return 0xff;\n    event76(0, 0x5c, 0, 0, 0, 0, 0);\n    volatile uint8_t *saved = (volatile uint8_t *)0x100008be;\n    *saved = v;\n    uint16_t i = *(volatile uint16_t *)0x50000268;\n    *(volatile uint16_t *)0x1000095c = i;\n    uint8_t b = ((volatile uint8_t *)0x80171000)[i >> 3];\n    uint8_t mask = ((volatile uint8_t *)0x800220a0)[i & 7];\n    *(volatile uint8_t *)0x10000cbc = (b & mask) && *saved == 0xfe ? 9 : 4;\n    return v;\n}\n// Обновить окно маски | m016_fn_80053e68.asm#L177-L179\nvoid prepare_mask(uint32_t);\n// Запустить запрос и вернуть поле по r4 | m016_fn_80053e68.asm#L181-L191\nuint16_t query_port(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, volatile uint32_t *);\n// Передать индекс и две половины слова | m016_fn_80053e68.asm#L212-L223\nvoid pass7944(uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t, uint32_t);\nuint16_t query_index_path(volatile uint32_t *aux) {\n    volatile uint8_t *flags = (volatile uint8_t *)0x10000862;\n    prepare_mask(0);\n    *(volatile uint32_t *)0x10000ca4 = 0x801cc440;\n    uint16_t i = query_port(0, 8, 0xffffffe, 0, 0, 1, 0, aux);\n    if (i == 0xffff) {\n        uint8_t f = *flags;\n        if (!(f & 0x20)) {\n            *flags = f | 0x20;\n            i = query_port(0, 8, 0xffffffe, 0, 0, 1, 0, aux);\n            *flags &= 0xdf;\n        }\n    }\n    if (i != 0xffff) *(volatile uint8_t *)0x802f6aae = 0;\n    uint32_t w = ((volatile uint32_t *)0x801cc440)[i];\n    pass7944(0x22, 4, 3, i, w >> 16, (uint16_t)w, 0, 0);\n    return i;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_109cc.asm#L4-L13",
+        "evidence/m016_fn_1e178.asm#L15-L28",
+        "evidence/m016_fn_1e178.asm#L189-L191",
+        "evidence/m016_fn_1e178.asm#L189-L205",
+        "evidence/m016_fn_1e178.asm#L192-L202",
+        "evidence/m016_fn_1e178.asm#L205-L214",
+        "evidence/m016_fn_1e178.asm#L205-L218",
+        "evidence/m016_fn_1e178.asm#L219-L230",
+        "evidence/m016_fn_1e54c.asm#L10-L24",
+        "evidence/m016_fn_1e54c.asm#L25-L38",
+        "evidence/m016_fn_1e54c.asm#L39-L51",
+        "evidence/m016_fn_1e634.asm#L15-L34",
+        "evidence/m016_fn_1e634.asm#L34-L48",
+        "evidence/m016_fn_1e634.asm#L49-L63",
+        "evidence/m016_fn_1e634.asm#L64-L69",
+        "evidence/m016_fn_1e634.asm#L70-L81",
+        "evidence/m016_fn_1e634.asm#L82-L95",
+        "evidence/m016_fn_5f44.asm#L2-L5",
+        "evidence/m016_fn_76c4.asm#L119-L133",
+        "evidence/m016_fn_76c4.asm#L17-L39",
+        "evidence/m016_fn_76c4.asm#L50-L73",
+        "evidence/m016_fn_76c4.asm#L92-L119",
+        "evidence/m016_fn_80053e68.asm#L166-L167",
+        "evidence/m016_fn_80053e68.asm#L166-L181",
+        "evidence/m016_fn_80053e68.asm#L177-L179",
+        "evidence/m016_fn_80053e68.asm#L181-L191",
+        "evidence/m016_fn_80053e68.asm#L182-L194",
+        "evidence/m016_fn_80053e68.asm#L191-L205",
+        "evidence/m016_fn_80053e68.asm#L206-L215",
+        "evidence/m016_fn_80053e68.asm#L212-L223",
+        "evidence/m016_fn_80053e68.asm#L216-L225",
+        "evidence/m016_fn_80053e68.asm#L237-L240",
+        "evidence/m016_fn_80053e68.asm#L27-L37",
+        "evidence/m016_fn_93c0.asm#L4-L12"
+      ],
+      "proofs": [
+        {
+          "claim": "При сброшенном бите 5 начальное значение r13 равно нулю, r19 равен literal(0xff). Подготовка с единицей, публикация m016 literal(0x801ba440), запрос с r4 = 1 и проверка младшего байта.",
+          "module": "m016",
+          "address": "0x1e178",
+          "function": "FUN_ram_0001e178",
+          "asm": [
+            "evidence/m016_fn_1e178.asm#L15-L28",
+            "evidence/m016_fn_1e178.asm#L189-L205"
+          ]
+        },
+        {
+          "claim": "Сохранение младшего байта, новое чтение индекса m016 literal(0x50000268) и проверка карты m016 literal(0x80171000) выбирают код 9 либо 4.",
+          "module": "m016",
+          "address": "0x1e178",
+          "function": "FUN_ram_0001e178",
+          "asm": [
+            "evidence/m016_fn_1e178.asm#L205-L218",
+            "evidence/m016_fn_1e178.asm#L219-L230"
+          ]
+        },
+        {
+          "claim": "Байт по индексу, делённому на восемь, AND с байтом из m016:0x800220a0 по трём младшим битам. Возврат самой маски пересечения.",
+          "module": "m016",
+          "address": "0x93c0",
+          "function": "FUN_ram_000093c0",
+          "asm": [
+            "evidence/m016_fn_93c0.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Нулевой r0 ведёт в эпилог. Иначе ожидание нуля и запись единицы в m016 literal(0x1000121f), передача параметров, установка бита по коду в m016 literal(0x80322d20), затем ещё вызовы и ожидание нуля после новой записи единицы.",
+          "module": "m016",
+          "address": "0x76c4",
+          "function": "FUN_ram_000076c4",
+          "asm": [
+            "evidence/m016_fn_76c4.asm#L17-L39",
+            "evidence/m016_fn_76c4.asm#L50-L73",
+            "evidence/m016_fn_76c4.asm#L92-L119",
+            "evidence/m016_fn_76c4.asm#L119-L133"
+          ]
+        },
+        {
+          "claim": "Сохранение семи аргументов и двух начальных значений минус один. После AUX выбор пары по биту 5 с безусловным чтением m016 literal(0x10000038). Указатель из m016 literal(0x10000ca4) читается до опроса.",
+          "module": "m016",
+          "address": "0x1e634",
+          "function": "FUN_ram_0001e634",
+          "asm": [
+            "evidence/m016_fn_1e634.asm#L15-L34"
+          ]
+        },
+        {
+          "claim": "После статуса 4 очистка параметров, запись диапазона и указателя, два раздельных изменения битов 4 и 5 и OR с обоими аргументами.",
+          "module": "m016",
+          "address": "0x1e634",
+          "function": "FUN_ram_0001e634",
+          "asm": [
+            "evidence/m016_fn_1e634.asm#L34-L48",
+            "evidence/m016_fn_1e634.asm#L49-L63",
+            "evidence/m016_fn_1e634.asm#L64-L69"
+          ]
+        },
+        {
+          "claim": "Байт запуска равен 1. Повторный опрос, проверка бита 0 и два чтения результата. Сравнение r17 с единицей выбирает источник EXTW.",
+          "module": "m016",
+          "address": "0x1e634",
+          "function": "FUN_ram_0001e634",
+          "asm": [
+            "evidence/m016_fn_1e634.asm#L70-L81",
+            "evidence/m016_fn_1e634.asm#L82-L95"
+          ]
+        },
+        {
+          "claim": "SR единицы в AUX literal(0x4b), затем опрос бита 8 AUX literal(0x48) до сброса.",
+          "module": "m016",
+          "address": "0x5f44",
+          "function": "FUN_ram_00005f44",
+          "asm": [
+            "evidence/m016_fn_5f44.asm#L2-L5"
+          ]
+        },
+        {
+          "claim": "Чтение полусловного размера и округление вверх на восемь. Рукопожатие через байт offset(0x5d) порта m016 literal(0x50000200) до проверки режима.",
+          "module": "m016",
+          "address": "0x1e54c",
+          "function": "FUN_ram_0001e54c",
+          "asm": [
+            "evidence/m016_fn_1e54c.asm#L10-L24"
+          ]
+        },
+        {
+          "claim": "При нуле копируется одна карта и факультативно устанавливается один бит в m016 literal(0x50004000). В другой ветви побайтный OR двух карт без отдельной установки.",
+          "module": "m016",
+          "address": "0x1e54c",
+          "function": "FUN_ram_0001e54c",
+          "asm": [
+            "evidence/m016_fn_1e54c.asm#L25-L38",
+            "evidence/m016_fn_1e54c.asm#L39-L51"
+          ]
+        },
+        {
+          "claim": "При ненулевом размере копирование по байту от r1 к r0 с STB.DI, в порядке возрастания.",
+          "module": "m016",
+          "address": "0x109cc",
+          "function": "FUN_ram_000109cc",
+          "asm": [
+            "evidence/m016_fn_109cc.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "r21 равен нулю, r23 задаёт m016 literal(0x802f6aae). На участке m016:0x8005415e после подготовки с нулём выставляется m016 literal(0x801cc440). Результат с r4 = 0 сравнивается с literal(0xffff).",
+          "module": "m016",
+          "address": "0x80053e68",
+          "function": "FUN_ram_80053e68",
+          "asm": [
+            "evidence/m016_fn_80053e68.asm#L27-L37",
+            "evidence/m016_fn_80053e68.asm#L166-L181",
+            "evidence/m016_fn_80053e68.asm#L182-L194"
+          ]
+        },
+        {
+          "claim": "Условный повтор при временной установке бита 5, его сброс через новое чтение. Ненулевое отличие от sentinel разрешает обнуление флага. LD по индексу происходит и с sentinel, далее передача индекса и половин слова.",
+          "module": "m016",
+          "address": "0x80053e68",
+          "function": "FUN_ram_80053e68",
+          "asm": [
+            "evidence/m016_fn_80053e68.asm#L191-L205",
+            "evidence/m016_fn_80053e68.asm#L206-L215",
+            "evidence/m016_fn_80053e68.asm#L216-L225",
+            "evidence/m016_fn_80053e68.asm#L166-L167",
+            "evidence/m016_fn_80053e68.asm#L237-L240"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas"
+    },
+    {
+      "id": "other.map_byte_order",
+      "status": "inferred",
+      "scope": "В предоставленных байтах m016 исследованы ARCompact LE32, предполагаемый низкий алиас первых 128 КиБ, m016:0x10a90, m016:0x1e54c, m016:0x1e634, m016:0x93c0–m016:0x9502 и отдельные ветви вызывающих функций. Проверены локальные программные операции и их публикация в память и порты при данной адресации.",
+      "document": "other.md",
+      "logic": "#include <stdint.h>\n// Прямая пара с установкой по старому и снятием по новому индексу | m016_fn_8004aa94.asm#L316-L324\nvoid edit_bit(uint32_t, uint32_t, uint32_t, uint32_t);\n// Участок после записи результата выбора в слот\nvoid move_bit_byte(uint32_t old, volatile uint16_t *slot, volatile uint32_t *saved) {\n    edit_bit(0x80171000, old, 1, 0);\n    uint16_t next = *slot;\n    *saved = next;\n    edit_bit(0x80171000, next, 0, 0);\n    volatile uint8_t *score = (volatile uint8_t *)0x801ba440;\n    uint8_t prior = score[old];\n    score[*saved] = prior;\n    score[old] = 0xfe;\n}",
+      "observed_fragment": null,
+      "asm": [
+        "evidence/m016_fn_76c4.asm#L119-L133",
+        "evidence/m016_fn_76c4.asm#L17-L39",
+        "evidence/m016_fn_76c4.asm#L50-L73",
+        "evidence/m016_fn_76c4.asm#L92-L119",
+        "evidence/m016_fn_8004aa94.asm#L106-L116",
+        "evidence/m016_fn_8004aa94.asm#L19-L22",
+        "evidence/m016_fn_8004aa94.asm#L308-L324",
+        "evidence/m016_fn_8004aa94.asm#L316-L324",
+        "evidence/m016_fn_8004aa94.asm#L325-L331",
+        "evidence/m016_fn_8004aa94.asm#L437-L445",
+        "evidence/m016_fn_8004aa94.asm#L455-L461",
+        "evidence/m016_fn_93c0.asm#L4-L12",
+        "evidence/m016_fn_93ec.asm#L4-L13",
+        "evidence/m016_fn_941c.asm#L4-L13",
+        "evidence/m016_fn_944c.asm#L18-L24",
+        "evidence/m016_fn_944c.asm#L25-L31",
+        "evidence/m016_fn_944c.asm#L8-L17",
+        "evidence/m016_fn_f6fc.asm#L12-L26",
+        "evidence/m016_fn_f6fc.asm#L27-L34",
+        "evidence/m016_fn_fd58.asm#L15-L24",
+        "evidence/m016_fn_fd58.asm#L91-L109"
+      ],
+      "proofs": [
+        {
+          "claim": "r18 и сохранённый адрес его байта, проверка разрешения. При ненулевом разрешении и нулевом r13 после вызова с индексом ставится старый бит m016 literal(0x80171000), затем снимается новый. Копия байта в m016 literal(0x801ba440) предшествует маркеру literal(0xfe). Сохранённый индекс поступает в r0.",
+          "module": "m016",
+          "address": "0x8004aa94",
+          "function": "FUN_ram_8004aa94",
+          "asm": [
+            "evidence/m016_fn_8004aa94.asm#L19-L22",
+            "evidence/m016_fn_8004aa94.asm#L106-L116",
+            "evidence/m016_fn_8004aa94.asm#L308-L324",
+            "evidence/m016_fn_8004aa94.asm#L325-L331",
+            "evidence/m016_fn_8004aa94.asm#L437-L445",
+            "evidence/m016_fn_8004aa94.asm#L455-L461"
+          ]
+        },
+        {
+          "claim": "Прямой OR текущего байта с выбранной маской m016:0x800220a0.",
+          "module": "m016",
+          "address": "0x93ec",
+          "function": "FUN_ram_000093ec",
+          "asm": [
+            "evidence/m016_fn_93ec.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "Прямой AND текущего байта с выбранной маской m016:0x80022148.",
+          "module": "m016",
+          "address": "0x941c",
+          "function": "FUN_ram_0000941c",
+          "asm": [
+            "evidence/m016_fn_941c.asm#L4-L13"
+          ]
+        },
+        {
+          "claim": "r15 из начального вызова передан в m016:0x8004aa94. При последующем нуле m016 literal(0x1000097e) возвращённый r0 уходит в m016:0xf6fc с единицами в r1 и r2.",
+          "module": "m016",
+          "address": "0xfd58",
+          "function": "FUN_ram_0000fd58",
+          "asm": [
+            "evidence/m016_fn_fd58.asm#L15-L24",
+            "evidence/m016_fn_fd58.asm#L91-L109"
+          ]
+        },
+        {
+          "claim": "По младшим 15 битам входа проверяется m016 literal(0x80171000), маска передаётся с кодом literal(0x50), после возвратов установка в m016 literal(0x801b9400).",
+          "module": "m016",
+          "address": "0xf6fc",
+          "function": "FUN_ram_0000f6fc",
+          "asm": [
+            "evidence/m016_fn_f6fc.asm#L12-L26",
+            "evidence/m016_fn_f6fc.asm#L27-L34"
+          ]
+        },
+        {
+          "claim": "Байт по индексу, делённому на восемь, AND с байтом из m016:0x800220a0 по трём младшим битам. Возврат самой маски пересечения.",
+          "module": "m016",
+          "address": "0x93c0",
+          "function": "FUN_ram_000093c0",
+          "asm": [
+            "evidence/m016_fn_93c0.asm#L4-L12"
+          ]
+        },
+        {
+          "claim": "Результат теста поступает в r0 без нормализации, код literal(0x75) и четыре полуслова переданы в m016:0x76c4. По возврате новое чтение, OR и запись.",
+          "module": "m016",
+          "address": "0x944c",
+          "function": "FUN_ram_0000944c",
+          "asm": [
+            "evidence/m016_fn_944c.asm#L8-L17",
+            "evidence/m016_fn_944c.asm#L18-L24",
+            "evidence/m016_fn_944c.asm#L25-L31"
+          ]
+        },
+        {
+          "claim": "Нулевой r0 ведёт в эпилог. Иначе ожидание нуля и запись единицы в m016 literal(0x1000121f), передача параметров, установка бита по коду в m016 literal(0x80322d20), затем ещё вызовы и ожидание нуля после новой записи единицы.",
+          "module": "m016",
+          "address": "0x76c4",
+          "function": "FUN_ram_000076c4",
+          "asm": [
+            "evidence/m016_fn_76c4.asm#L17-L39",
+            "evidence/m016_fn_76c4.asm#L50-L73",
+            "evidence/m016_fn_76c4.asm#L92-L119",
+            "evidence/m016_fn_76c4.asm#L119-L133"
+          ]
+        }
+      ],
+      "behavioral_test": "not_run_by_atlas"
+    }
+  ],
+  "observations": [
+    {
+      "kind": "firmware_properties",
+      "status": "observed",
+      "scope": "updater_declaration",
+      "artifact": "m017",
+      "artifact_sha256": "8c00965c68657ed735cb7c95696a09d8e5d318e95cfd95824f51adbb348afb1f",
+      "size": 85,
+      "pkg_ver": 2,
+      "profiles": [
+        {
+          "section": "M3CR023",
+          "drive_model": "MX500",
+          "firmware_type": "CR",
+          "capacity": [
+            250,
+            500,
+            1000,
+            2000
+          ]
+        }
+      ]
+    }
+  ],
+  "constants": "constants.yaml",
+  "structs": "structs.h",
+  "unknowns": "unknowns.md",
+  "sha256": {
+    "README.md": "25e1e40a039cf5202642682da519e0f29dd87239f40d0cf2122f1dd897794cfc",
+    "catalog/listings.json.gz": "7c4a9a8c0943bfb9b67b384055b7a964cf417f7e2d97e572b186d680624ff6ef",
+    "catalog/m016_data.bin": "4ce9fc43606df64623cddefe8d5fc104958f9ca502faf1313526acab3d07e79c",
+    "constants.yaml": "477283c262d6b3b16a19ba4c871e5ba449bd39a9903e7379d9fb903f51a58fcc",
+    "evidence/m016_fn_1099c.asm": "d2d519074ca687e989a82fd109f48f41ac72bd9b6fec2628cf6e760f848124e4",
+    "evidence/m016_fn_1099c.c": "667b37de3612467598a0fd742f922802f0f199e6b909f760470b6e6bca16b6db",
+    "evidence/m016_fn_109cc.asm": "d94c904cdc0732322544ff814ffb4c66485feae7ce4ff8060a296a34342cbc8f",
+    "evidence/m016_fn_109cc.c": "e95f1ec4e6260040d1ec2c56829d916c5ea36b8352dbbe145654e482d2b11c62",
+    "evidence/m016_fn_10a90.asm": "c61701b5965e1c3fd23889ae8612b57c4f5fa806c1bb9c5f1f577cfa818a839f",
+    "evidence/m016_fn_10a90.c": "a52ebacaca7266834d83beec9a09da2e456be8fb00588cea49d6ee5ad2c3b1af",
+    "evidence/m016_fn_10f10.asm": "31d1d936364fbe75d13499a2bc84c81dd46b458c85e12d1160e7efca5327fcc1",
+    "evidence/m016_fn_10f10.c": "fe4be03a6a0290dc26a61a098dadae70ef95b597f43a3df9d38dabfe9c5874e3",
+    "evidence/m016_fn_10fec.asm": "00e85063533592466d144a20c7925ff004df97610fe626c095e966ff6e8f7b76",
+    "evidence/m016_fn_10fec.c": "655378fb9b6c6019119a0a96a099ad623e2c2f82e6a024684ab82204ffd00dca",
+    "evidence/m016_fn_116c.asm": "348fb5c8c2417df4f99a43b0453754a16ae961968d14da7966b6f93a69100bc0",
+    "evidence/m016_fn_116c.c": "b0355d0b8c7750c1b5e2054b2848d16c3f16a1cbe5f05800c1d90eac94b3b3fb",
+    "evidence/m016_fn_119e8.asm": "f96d8c424eb99860a6e64ca64ec1e84eecedc77ab5f6cef2bf4c6804acf9b6db",
+    "evidence/m016_fn_119e8.c": "d2a02098fd83553e9be8ca7b85bfd8a738c430b52e55e8009ddd8dfff40742d0",
+    "evidence/m016_fn_11cc.asm": "461dc05dbe795b6890a211411e57ca727274e4b90d7c74b8f96d403796785017",
+    "evidence/m016_fn_11cc.c": "cc111e425cfe9aa48d97fd751ec8b70132e796cdcb872b0cf0c660655ddb90cc",
+    "evidence/m016_fn_124a4.asm": "1d8b62c9671ea3f6b7e725fdc18a2f17931eb3eabca730bbdb7ba630b7cad044",
+    "evidence/m016_fn_124a4.c": "a6bbebc9c0f6380b3a5efbc94456f964eeeb2111d9aa7bb0d07b58d4980dd3e1",
+    "evidence/m016_fn_12798.asm": "f80e78b71f7162160a957ffbf676f9e3af0f0c975591fc1473986f2466bcdcb5",
+    "evidence/m016_fn_12798.c": "10c634f96ff620b75005dea0901fa9d2693ea021d2f25ebe12188cd5aaaab145",
+    "evidence/m016_fn_12ab8.asm": "6e82bedfd05ab46e36504ac9536ce339bfd2a3263f7892f0c398e88552c67bb4",
+    "evidence/m016_fn_12ab8.c": "367acc58a22861851976da4aa0a86d949a25d6422ba33edc915fdf20c13b3a04",
+    "evidence/m016_fn_12c8.asm": "06ee79b22b7fcdbb389f3acb08d1eddae306451259f8eab06cf86cff4ad6d099",
+    "evidence/m016_fn_12c8.c": "7df6f1019942bc105666b8aa38a452e26926c26ab58c922d3747fc7edf65e81e",
+    "evidence/m016_fn_12da4.asm": "f60c53e2c2fcabff5d771f1bf995eff9c000b58a45c0200daad1f0b527d93115",
+    "evidence/m016_fn_12da4.c": "68433523d20f17858d1b8ac1d72b1c95d7ca90d2c0d2648dbda481c9aa853e79",
+    "evidence/m016_fn_13b0c.asm": "bd0488c5d633b6d3d0fbd184ca30803098356a6aec55e8e1090c92dae6e5aaca",
+    "evidence/m016_fn_13b0c.c": "d5932a7aeca17fc26bac621fb5a5695dbb3b1f872e2b544e8af929b20181212b",
+    "evidence/m016_fn_13df4.asm": "73d85ad23d1353c6ea85b847f2698eb99f23dc02f67ce877bf6b8e967445a762",
+    "evidence/m016_fn_13df4.c": "8554f68d5498e2d953c9989da4faa802210c31f671ad76527c85b60f062ac946",
+    "evidence/m016_fn_141c4.asm": "3f67e16690fd54b22a30245c484a7d572c093513d369fef317a37c17947639df",
+    "evidence/m016_fn_141c4.c": "4f3f00f92ffeb7bc8381bb8f3df558efb3509f22f0f4381945535a274dd21c75",
+    "evidence/m016_fn_14f78.asm": "36382cddb5f3fc5ea574764ce53e42781a2e45df2a17bece904941bb9d0c514d",
+    "evidence/m016_fn_14f78.c": "becdc5273473280b6d58ba93b365542c8299820417365ff258742a61ea3aeb32",
+    "evidence/m016_fn_151c4.asm": "655be1ceb790a281df859292604980b9cb8183591ffce82e768e2e8a6336b4e5",
+    "evidence/m016_fn_151c4.c": "16854722f9a66aa8a1c39daab8c0b82299d305bbcb6878b4cd76b93d3b5a6036",
+    "evidence/m016_fn_15444.asm": "e48d12beebe9dc3f8dc58697bead92134e20f04e02f0dead21e946f18affeec7",
+    "evidence/m016_fn_15444.c": "220e63a96dff009deaf14006d5a912a526b00b6810fbb01f03c68a5fe7cffe34",
+    "evidence/m016_fn_154f0.asm": "80ecc80c0ceea64d9dd6f2545270f19f8136516a142604b89af0207873928c0e",
+    "evidence/m016_fn_154f0.c": "ab30c71102ac04dc8b35f1f2f1f48880e23c8a550a2244850e3cc2c374c5d0eb",
+    "evidence/m016_fn_157f0.asm": "637e312c406f896adf325643dff3f1cc7f681748035ee8faa812bffdb7f3f852",
+    "evidence/m016_fn_157f0.c": "94e7c40dc67c88a50c238895e8cd72f23ad7e3e0883bc05b192bdeb6fc90fc38",
+    "evidence/m016_fn_15a2c.asm": "d947e73896d3803db78af4548b390d2784dace41d41ab8077de2360ca4b10a1a",
+    "evidence/m016_fn_15a2c.c": "6c1db8bfd9fe225a3921475deeb66fa0c9cdbe255e60473c2434a11089981588",
+    "evidence/m016_fn_15ba0.asm": "bcf83be5f9fb0812a6f5c34e7ca4af284cfb0917cfe6e6ee26efe8426f0514eb",
+    "evidence/m016_fn_15ba0.c": "446477faaa413fe0e08588fb74b12f1a93f43255d7f66e236075a981c718b333",
+    "evidence/m016_fn_15db4.asm": "ca95d4f3e7f40e0ca5b6650e64810866be4b067183c8d7bf25521141eb294b86",
+    "evidence/m016_fn_15db4.c": "c482f04415a074e7bb8ee4e96756e03497f9cff251da880b8ea9f012606697a0",
+    "evidence/m016_fn_16fcc.asm": "85897f437d0172a3b487ea441f51b870e11b570c890a9b39aa6c5644733e8a2b",
+    "evidence/m016_fn_16fcc.c": "15cfc094e8d2d04bbc1150a095f62707b09325a1617498e27008ec7c8ed01880",
+    "evidence/m016_fn_170ec.asm": "3ff6dcf997046ec93d36f3a9cfd13f0484c124dcfcd4e4bc73bac55271262183",
+    "evidence/m016_fn_170ec.c": "cade6f813d936fc3d3886e7118cf4102c6d2e53d045b5ef4ce93a2824a173449",
+    "evidence/m016_fn_17288.asm": "ec213e5ec54c19ac8dbf3368a5b15754f338e59f70a8ca46aba05c1c37e67431",
+    "evidence/m016_fn_17288.c": "81ba385338156653d9a02fcccc2716770217161b93e891dcfc08ae93a1925d10",
+    "evidence/m016_fn_17308.asm": "93eb5ec1fadf6ac885f57c87067f6755288a7741a82bd9e8dc098591da288297",
+    "evidence/m016_fn_17308.c": "637b546bc22bfa7b19cba536030f4a9bca59ad3ec200e84329aff11fbc677d00",
+    "evidence/m016_fn_17330.asm": "a54fe2b6a22634449a3a31a683b03982354fd3190f95d2ef8b4749f964f1aaf0",
+    "evidence/m016_fn_17330.c": "27325392e64a5b5107d17f72535baae5f3cadcf9d61816a292655e53a3245fdc",
+    "evidence/m016_fn_1759c.asm": "a33d08fc1a7fa69059c321df2af737ab19771a34ead9bef7e2c885584d661bb9",
+    "evidence/m016_fn_1759c.c": "d81bc806ed10fc85de5e8a486129ca0d40b02acd756b6046763ea718b696a9d2",
+    "evidence/m016_fn_17848.asm": "104a95de51420ba1e5bc615699a993112da4a9a2d3eacba23c63e1a8c166f61b",
+    "evidence/m016_fn_17848.c": "33db9887debdc474f64a7f8fe5aab66dd38837321aed8a5be51f782290569dee",
+    "evidence/m016_fn_179f8.asm": "25d4efba750e5e57e189df7ee7752b7809253601b2d12f1bc17208c04b824f5b",
+    "evidence/m016_fn_179f8.c": "e091aa374c9b9a0885a8bab3c337cbe1ba53aae622eceecfcea883bc0f4160a8",
+    "evidence/m016_fn_17a98.asm": "53a4d7b28092f7424125e3158f19730970d00bfd041d4b8f593480ad31adbdc8",
+    "evidence/m016_fn_17a98.c": "fa07ae9a884aeffbfed43105fb99fbab9dd4f50f317ff61d2f28f99825f8941f",
+    "evidence/m016_fn_1807c.asm": "e1e3c6958bd4622bb6f70b20798ad2ac8551ec0bbcd5be79f3e106957215be43",
+    "evidence/m016_fn_1807c.c": "c6c3b9876869f5c3a806baac710c7fa460953dc3d98d2f67d3d8aa0a163b8074",
+    "evidence/m016_fn_18128.asm": "2174f7e863e89fc31506611904ca160a53184bfd0da5c11fbd618ae6316f0e94",
+    "evidence/m016_fn_18128.c": "e0f9b246f9834688d8562798c70bd2339eb4da247bb22c522c315dc84ced0d25",
+    "evidence/m016_fn_182c8.asm": "390a0d4ec2b41189c3c62cbe2a0214abd50c8a6867e09e192bdb260b5a62a6d7",
+    "evidence/m016_fn_182c8.c": "11c0e862c1d9eb5293a2bb2730c0689baf7b0f19e91447f7e3e9e468428cca7a",
+    "evidence/m016_fn_182e8.asm": "72f7081d39c7c1d441fce703748189a9ce5f5b0596103f6b9b441bb1d9e95b11",
+    "evidence/m016_fn_182e8.c": "dfb408c99a15058ff9220fb9b684e5cb17f979e4e4c523370ce9f1be19a1d68b",
+    "evidence/m016_fn_18344.asm": "8047a9be060ce81169c73fdaab6aaadf1d03be4bd5d07e85fdf5dc3fd27e1ef6",
+    "evidence/m016_fn_18344.c": "b42488f83f44d5c3ee9906e952dbcb2dcb59232f0e763829b2444c1097c300ef",
+    "evidence/m016_fn_185e0.asm": "44348329118fbe703f47a70abfc8c61382eec80efa79ba4e4ef073c561f269ae",
+    "evidence/m016_fn_185e0.c": "ae2709c6cfad5d94da2ac6d51e75ba50e6abf8083718cd0ab0cc61af0d46fde3",
+    "evidence/m016_fn_18c7c.asm": "9e380790246f35aa8bf7ac671190bc3fd6b861755e5c580470f8d9564efeb228",
+    "evidence/m016_fn_18c7c.c": "9630cf335f0c85339a3b6e1819b8737ce15ac8ed5f5afcb4bfc25ec960eb08e9",
+    "evidence/m016_fn_18f60.asm": "45d4a71d89c132b06b40f308af8dbfff06f001d1a2c15a3c23e3fe25c27275a0",
+    "evidence/m016_fn_18f60.c": "180d91c92e7f7d6fe6c08f21d7b6971380332f7b4dc394ccab071eb626437606",
+    "evidence/m016_fn_1912c.asm": "85ac0724d5864888dd0146012f4ea79e385ed3f7863ec9de870f5cce703b6ca3",
+    "evidence/m016_fn_1912c.c": "7c6815602be498bccdd7feae7bd4e1ef24542ad4afc49ab92943db61bfbc8c9a",
+    "evidence/m016_fn_19480.asm": "cdab943287dacb3d5cc2bdda1a04055812d02d8c330e214a4bd1dff21c2fe66f",
+    "evidence/m016_fn_19480.c": "e63f82a10faa2d6ccdcc80d966704c429d7709e4d013f08d3a1c7e453209332f",
+    "evidence/m016_fn_194d8.asm": "ff4644df1ee456005104c6f69e451a397ea613dd9ace25a3c1e7e16a2aad3f24",
+    "evidence/m016_fn_194d8.c": "f8a469b7e336d862a2734021375d87726c59fcfc5e73a60979fb0b50ab5ccbf8",
+    "evidence/m016_fn_19784.asm": "ad9c8488cee6fe8693796081383eb3f2b272e86f7ed22a0cbed23e282559d6a9",
+    "evidence/m016_fn_19784.c": "45e9aff3694c38b86ca42a4943349fc11e75d43398ab3f4120466929180238b8",
+    "evidence/m016_fn_198c4.asm": "f8c56c95285efcea6776be3b4f116a75ac36e9fa2b452587b298fa24fcef59b3",
+    "evidence/m016_fn_198c4.c": "bbd2066d760cecfe41b8c533d22904ff96d28182cb4b1cb47bc209829cd6016f",
+    "evidence/m016_fn_1997c.asm": "c091fd498e0bc093ddb0d3a6afe377283eeff805ea44f57e604cd909f156d72b",
+    "evidence/m016_fn_1997c.c": "d212f7ec64d51cccf91380c1ee917100f576cbb16b4a4dbd6955fd092e2de332",
+    "evidence/m016_fn_19a0c.asm": "9a5ccc3733600abc6f9c6124c7e5f5ddd63ef079602bb79db939a72997354ec1",
+    "evidence/m016_fn_19a0c.c": "02d7943049b85e934e5c87d8ecd16137d94bf7b531c5e463a259f4c54326aa53",
+    "evidence/m016_fn_19af0.asm": "94e63153e00cf1d38a2a8b71aa0f15706895ad5d31a3c9dd038b5207cc99ef43",
+    "evidence/m016_fn_19af0.c": "ba6f9e584c463ea6d83ec140562773cae5b94a6e94033b862b3cbebd3a279f41",
+    "evidence/m016_fn_19bd0.asm": "d341a1ad126428f979522757162c42f46dd308bfb8934e9e1aa0b1b4ce251af4",
+    "evidence/m016_fn_19bd0.c": "6f4fe9cf7036a47b2193715ce55074724fd29f4291dc0cd4ae2fa03af4e89c59",
+    "evidence/m016_fn_1a504.asm": "93cea82cfcb9f011b7ca69c49f6702da9e0102c206a726bf128f31fdb4c8698c",
+    "evidence/m016_fn_1a504.c": "36ed305a4ac3dd270cd48dbf6fd92f00a1e1a440f71e057022089c06a88592a0",
+    "evidence/m016_fn_1a7f0.asm": "9b343e0d1670dccab9953b83a6ad0ad91fa33490ff568c0cc627955f1b9213c0",
+    "evidence/m016_fn_1a7f0.c": "d28b513e4bd8f1b5da3fcf2ef69b1fc997facb9be4c0f4c3c410bb838c52afd1",
+    "evidence/m016_fn_1b01c.asm": "7fa1f9dabe633f83a7191f38d577405928ddbf65351696652a95178234ba68d4",
+    "evidence/m016_fn_1b01c.c": "1c42c2d3e32a12f56572ccb3916e527aa167c098039bc0352f1636ee2823ff23",
+    "evidence/m016_fn_1ba50.asm": "332090f87dc6754c86b251afcc6abe749170a5b7b041e3ca9cc17fa875484834",
+    "evidence/m016_fn_1ba50.c": "cd508ad4f5b24a4a3601c9bbdd587cdc09773f260fbd608d3cd12025d5b2c154",
+    "evidence/m016_fn_1bf2c.asm": "8c5fdb4a495f1ca7094ee005ac94addc14decddca2711a7de65a7498bf6f263b",
+    "evidence/m016_fn_1bf2c.c": "c99c5a68774064d313e089fc6806b8426a91e88b9f6689b021839e22d383425d",
+    "evidence/m016_fn_1c0e8.asm": "3a26cfc0177564e1a0ca08e2b569c90dc233d76f4454fe8966c89c3eca8f5cbe",
+    "evidence/m016_fn_1c0e8.c": "c3a85431b15a00667d1de70fd97f0f2ba4ecce9058d74810af4facbf3d0977d8",
+    "evidence/m016_fn_1cb64.asm": "d889972d82ccee428faa711e6fc3d2812a2670054b1eec1de86ced3b76a7dc3f",
+    "evidence/m016_fn_1cb64.c": "a386bf4b8c2e4c35472cdd950951971a25a78b603a3492fa49c0775b5bf46859",
+    "evidence/m016_fn_1cc08.asm": "3a7e5598a1bc50d695dce5dd00fd3886e35f980a6f71a3a35f6ce6a4c8169a41",
+    "evidence/m016_fn_1cc08.c": "5f3eb819f54f9140cb3f842df385e733d93c76f4a089f4239b4186d4bdb8086b",
+    "evidence/m016_fn_1cd50.asm": "60599625ea2251f53cab7184ad60ac2f5e3b0b72c5195cb6fed947604324442f",
+    "evidence/m016_fn_1cd50.c": "c79d707ae19d13e3bd03a19b0fbdabb693632cf5d9fd00a7c8f54f5a88b7d80d",
+    "evidence/m016_fn_1d050.asm": "34ea2e4517164d481b99a2c5deeee903e13e2f252c0cfdc7344021a93b357376",
+    "evidence/m016_fn_1d050.c": "1f228b015dd9f52f62d3dbc9bb2951b393c518d4a6f55dada571ae4b72288ac7",
+    "evidence/m016_fn_1d758.asm": "465f1b9f46330395615c7e00cb3f5163cc882b1d6b281968f01027b10b43d313",
+    "evidence/m016_fn_1d758.c": "3f63acea4d304b4951a9b173bf99d82e7acc84bc85e493ad3af3c3797f238bfd",
+    "evidence/m016_fn_1d808.asm": "f4a1481240e7e5d8e205392698786bbc12ed29a98490e62bc8abab1a5b7ff4d6",
+    "evidence/m016_fn_1d808.c": "ae0788e49661642ba8c9370f39980b950d2564fdf3e0ac4710b83372dff7df5e",
+    "evidence/m016_fn_1d8d4.asm": "ca6bd715d880d16973ae2642e5ac3adc7885014af9e0b964ad8d32068ca32a89",
+    "evidence/m016_fn_1d8d4.c": "b9ed070cfb7f1fc033156c36acb0b0527fa27cc94e7779dae24b169884a5cb88",
+    "evidence/m016_fn_1de00.asm": "84c904756ec53a59b6f11fef1d80590a261940fb9eec3a77ed8ad08b5fac9c2f",
+    "evidence/m016_fn_1de00.c": "cf178f11fb918cd7c6764f4467bcfe22c71353e32b2879ed115c6e6fdce61292",
+    "evidence/m016_fn_1deec.asm": "44cd5d992e48cf5efa84c01fa3711cf8b854ccb427688a284bbc92b3f8f7c878",
+    "evidence/m016_fn_1deec.c": "0303cdee157965756f8cb2bb0b6e6845ad90764aa05807df7a2a80ff724fa845",
+    "evidence/m016_fn_1df90.asm": "e8d94ee5c881bfdd3c9a0ca88fcf13871756c5d731e7428503417e0458490acc",
+    "evidence/m016_fn_1df90.c": "121b0a7c9329eb5abdc67c2878304c6e320f0b13e653fbbf66e1653f78f101c6",
+    "evidence/m016_fn_1e178.asm": "df53a89a10271466a48565ab7d6c170cbe738b70bc988ad14f9861037ff0d262",
+    "evidence/m016_fn_1e178.c": "6ec0d245b31283cc070c12a93683b261e0a86db70e13cb553a462ac1bd26f28b",
+    "evidence/m016_fn_1e54c.asm": "7ec29d22165a7863b2f94543182eeb4e75365fc7cd1d165e0143a9d9e4bef671",
+    "evidence/m016_fn_1e54c.c": "63c49e79dcd1a1e4fc3be868ada1bb03d553ddc372a3d4c388f173ad1c319a67",
+    "evidence/m016_fn_1e634.asm": "0ea1469b119a2d36ceefe76a45635a22fe217b00136b0183fddf61d8dc48d611",
+    "evidence/m016_fn_1e634.c": "eff2b5f348d79ab327fa6ea73df59a987710283ad7f8cc2f3c6f4a15d9cd1af7",
+    "evidence/m016_fn_1e794.asm": "ffdbd86b38653e447de0a5b4031c6c78c532bf62999731f8f916dca8bd092ad6",
+    "evidence/m016_fn_1e794.c": "15be11fbe7a03c2de9c90f198a3faf98464c3e2b16eec5eb11eede402ed0beed",
+    "evidence/m016_fn_1eb60.asm": "b3fee135c07873c2c0f44227dc6069b353d3e4e05d235eee17e2b616aa77c960",
+    "evidence/m016_fn_1eb60.c": "ae6756cbec2cf9199e923cec0b600e3ad4addc7407faa0523cf8f3a4a2881acf",
+    "evidence/m016_fn_1ee20.asm": "a967a7c76ab01b64ff15c51a3b12c2fa63a75b7e88874c5d3714544c09433122",
+    "evidence/m016_fn_1ee20.c": "576ec26d8147f5880c11142088deee3e43bb85e5fb34a45b3cd4605fddb45fd6",
+    "evidence/m016_fn_1ef34.asm": "ffa8e34ccf3b149255f71081f766cfa18d889baf737e47b073f28f0af3e4c6a3",
+    "evidence/m016_fn_1ef34.c": "ca2c455a943ec8dbef317ecb0820d0c208545fb95ff8a94e524257ebf7b0c2e0",
+    "evidence/m016_fn_1f0d4.asm": "c6d7e2232779de01dae9c64a188b112c3580c8f0f104ffbc80d96b99a5be6932",
+    "evidence/m016_fn_1f0d4.c": "4b414e52d11a79fa196d174e0a3f3dd4e9f4170951fe25c357d0d1d265875135",
+    "evidence/m016_fn_2330.asm": "731eb4f1fa6a7bfc883c7eb1080f9c7ec0f906641486ef024efd6e8f6debeba0",
+    "evidence/m016_fn_2330.c": "e0c26f3132f0058cc437839dd36c928bcfa41f181545ca5367b50f5a68fa7d25",
+    "evidence/m016_fn_5bc4.asm": "ae0163e9d61818afe7df975992672beac5fdcd8b416d7379091a6fc28565267e",
+    "evidence/m016_fn_5bc4.c": "5557fffb63dd837b0e3102f25c484eaffebdf04bba6b51603035527807ac4e42",
+    "evidence/m016_fn_5bf8.asm": "bd711f0e6efdf6f6890269d5e533c71c969d0f3ce1938d188e9d6e3de75ff61f",
+    "evidence/m016_fn_5bf8.c": "6da7e75ce0e78d0839d6c9a76fef07d209f53eb9e58ea93bc92f8551b6a779ad",
+    "evidence/m016_fn_5c20.asm": "31cba347014db172526ec9ff2b83c575594769311c3affb2cfdfc24bba1378d0",
+    "evidence/m016_fn_5c20.c": "a55c60208814721ad758da4b6ecfa7cf041d117d86c1bba2b04cadeb3ecaa783",
+    "evidence/m016_fn_5c4c.asm": "895c95120c238c6a9794b5edf5ebc9b66cfa6277cd16306e8b6a3e4ede9b46c6",
+    "evidence/m016_fn_5c4c.c": "5e0c4b094102c2bd7ebb95db8815cfef1e288b2007a4287f6928cb972790a559",
+    "evidence/m016_fn_5ca4.asm": "afbbe470a7f07f817073da8abfa1e263146b683e265db4f49efd14ecb22698cd",
+    "evidence/m016_fn_5ca4.c": "9fd0da39400b398da5f6f224cd29d1aa0596c9bda68002c6a4edc232a5d2d3a5",
+    "evidence/m016_fn_5cdc.asm": "f2c6065b71a1e19ed88f33707561988f34dc16de4491eb20a5f49070ed787112",
+    "evidence/m016_fn_5cdc.c": "3a10ccf90201545d1e4ce2a07c3c1f5960017f1da9594c8e94740dff1799202b",
+    "evidence/m016_fn_5d0c.asm": "d30b0dba81467a58507e7ea5c140bc9f8fdb49be4b4ee6f36246c0f108186bcc",
+    "evidence/m016_fn_5d0c.c": "962ff7c493fa453604e969f57da439e5fb4ff92f05bf12cee2e2f4f1be7a368e",
+    "evidence/m016_fn_5d40.asm": "4dc22ee127981d89591d645153778ec29dc6e3879dcbfb96f54880f555b66ecc",
+    "evidence/m016_fn_5d40.c": "db672d90645f922ebe20edb47e1ee28c0646fc9da6649729152ac1439319c983",
+    "evidence/m016_fn_5d6c.asm": "d29cf9b02194da7015a1cec97b4137cb205857fcb2b2ffaaaf55dfdb2d772fc6",
+    "evidence/m016_fn_5d6c.c": "233e0389bdf1fe1ba7acc2a22f0f258d5bd1def93973a298ebe740b0b78f595d",
+    "evidence/m016_fn_5d8c.asm": "f79f39c5102441efac0352916d8716f3d7bf470e5341c8f16042e7676023550b",
+    "evidence/m016_fn_5d8c.c": "05ae7bfeb641c9ac72207a481689d398329f0d4bf98870ae67fd095745e13c88",
+    "evidence/m016_fn_5db8.asm": "d81493b6882508fd9b3daa7a58cf576204bb9baf6ad2d36e25cfd422afb27275",
+    "evidence/m016_fn_5db8.c": "51575d7c232dfabb5bdca3fb7eac4fdc1dcce30358ead8dd994467565b358a0b",
+    "evidence/m016_fn_5de4.asm": "71cb671b3a3ca54cc29142dfc5e41c039f3542a32578d62b4a39e7bb39fe883e",
+    "evidence/m016_fn_5de4.c": "ee352a4bb65d56add2b875d07a23231738c18d6beec2885b0397a7100a19639c",
+    "evidence/m016_fn_5e14.asm": "c849753a7fc3005dae8e1bd1a21f6ef546192b39ec22bb4ca9160d8100d85d63",
+    "evidence/m016_fn_5e14.c": "aa2ee429c624a11ba3783d40405f2c7c4ee4bf56cb5d2805cecc169764abeff8",
+    "evidence/m016_fn_5e74.asm": "3281c5a0b03e0c057495c3917dc2003333250913835fc8f80fdf30186917743c",
+    "evidence/m016_fn_5e74.c": "81f4c7e197f3fc0271b9de111f8b1996bc22204bdb52e68cc7e623115a5edbd6",
+    "evidence/m016_fn_5f44.asm": "266f7dee4bda6b01bbdf7ad24cd4625af023f7d069ea5c1ad91b6c04de6fd035",
+    "evidence/m016_fn_5f44.c": "b4e87a7fa352aeb20632d00234744a00cbf9bf1f0d4050ff8c9a2da8e6cc9b90",
+    "evidence/m016_fn_5f58.asm": "8a82388c4cd34500fbb50cb6fbc74ed022f0f3ab1f15e25dd09a6afd9ad8c8ac",
+    "evidence/m016_fn_5f58.c": "1ee6ef328c4a02604bf7de7350f55610663d836ecd06c7257a025907dbf452cf",
+    "evidence/m016_fn_62c0.asm": "3a06bb55bcc3ece13c722c95dc10d629c38a5864069277304f410e938cbfb3e8",
+    "evidence/m016_fn_62c0.c": "9833277eb6549b54870caffe98768f558da030be38c1dcae2dd8a4bb4edb15f9",
+    "evidence/m016_fn_62dc.asm": "a2e4934e7f71dd876cf6273038cc3e0964bd368e7898f104b971cb4a61b2e557",
+    "evidence/m016_fn_62dc.c": "84c78895282984bc79698dfba108dfe62cf84f88b158670941ec21169a3cb46e",
+    "evidence/m016_fn_62fc.asm": "181b9b3c77bf68b55e695e54ec648971b95aea3fbe1d1c522625d6bfb0adeee4",
+    "evidence/m016_fn_62fc.c": "7ebc099dc195f92a37947e27ad37b64917382fc203138f2828b517a68715df4e",
+    "evidence/m016_fn_6808.asm": "b8d3acf2710b55773cae1849b8d287fee0e3b51f8405880a220897cd254c18de",
+    "evidence/m016_fn_6808.c": "f2c94862bfaacca67cc22a13e28bf912a1d8a8ba3e4c1ebe83c76a9a16bd1a32",
+    "evidence/m016_fn_76c4.asm": "e7fdc01e48b19d2b98e5e27aa5051b550f058e199363c672b6988dd2c35918a6",
+    "evidence/m016_fn_76c4.c": "a11742a3605076521c10f0b267814b68aa6572a080694b4062440a662e68e26c",
+    "evidence/m016_fn_78f0.asm": "537ffcdb2792457b1bf06ff75957e89ccf88fa90eb1aaace3637cd326fde1caf",
+    "evidence/m016_fn_78f0.c": "f89d93cde814c065c95c5dd8f6fbbbda3fd4da8c60937c649340fe9cb920261d",
+    "evidence/m016_fn_7b00.asm": "5a1728e21bfeeb5233c8c6fc617bf5a46e7b7c3bc9cf6a0a9ae44113380ea4bb",
+    "evidence/m016_fn_7b00.c": "d2ee72538ed6c27153be6c825dd193189f42ca84d5346c6e71938d1951d14ba0",
+    "evidence/m016_fn_7c48.asm": "2771d63c7374f3103168f5530d2d1086526da3923d0b8b022531bf352693821c",
+    "evidence/m016_fn_7c48.c": "10f324c3da234311326f57deb36e4acfdb237a7fe5eca232d66bac5b261f2fe7",
+    "evidence/m016_fn_7d00.asm": "2c30009d391abc0d8958257c8d91ae627137fd15dbbb30e4f97b05027d997219",
+    "evidence/m016_fn_7d00.c": "599f1f599dda5758e2436b7170bd5ad7d8f4f3dba6f2f80d7e1ba85f21781ccd",
+    "evidence/m016_fn_7d40.asm": "0e7495b658af9e2abd6c88011ef8c17e32df17cfa72d8b13d669b1e7e47ad3c2",
+    "evidence/m016_fn_7d40.c": "a69e2d5055b7e17bcbb42a413ac37eafc3a5272fb3aa7e0b8291f640870c9860",
+    "evidence/m016_fn_80023c70.asm": "a98ff666ac165e0333fbc8d20abd655e4b06b7ac6cb633425fd2934cb1f0c73b",
+    "evidence/m016_fn_80023c70.c": "18bad604751341e595af4ff3d143f9cedb5e84fcf0b9aa8effcfdfe62d23bdc0",
+    "evidence/m016_fn_80023f00.asm": "4198196f6fccfbe1788393ee9bc5448f1e1774328ac903b474ae1dbf1c793cd6",
+    "evidence/m016_fn_80023f00.c": "8dcf2ca47ae2ae3688445e5999618acc4c3180029fdfa759411340741660d4e2",
+    "evidence/m016_fn_80023f5c.asm": "579dde2b156d59641c64b843fceb1538c362db355f7e0b9673bbd73b7f768849",
+    "evidence/m016_fn_80023f5c.c": "fb4c809927e174472bf95f4aa4330b39825a6d0a8f15721bd732018dfc507fa1",
+    "evidence/m016_fn_80024ca4.asm": "aa2010c5ca1eb90fdb91d37362e14425f5eab4c7cd69da408d5fcf60c5141377",
+    "evidence/m016_fn_80024ca4.c": "93d1586c856a5825e0748596520e7fff1889de7bcab8842b9343b5618b91b421",
+    "evidence/m016_fn_80024f74.asm": "fd89a6c0dd64009663246115a44759ed2779d244b1d547dc60ea5c5feb658f9b",
+    "evidence/m016_fn_80024f74.c": "e577b5d0fec82a36716b3ed029aa0e80e3a823057c74a49dbc6b07be1ac54e4d",
+    "evidence/m016_fn_800259ac.asm": "62f843a148393da9fbffede093c321c2270e95567f45a0c84e1592780bd014f7",
+    "evidence/m016_fn_800259ac.c": "625e640331bdad6dd6d508ca72421240235baabff9035b79bccb46811f8d4b22",
+    "evidence/m016_fn_80025bb0.asm": "4b0c13b8336d913075e8e02245a27660806a1d9105e827ebc57a30be61cbe9d3",
+    "evidence/m016_fn_80025bb0.c": "ab0abb920fdc2123f6fc627e75053389f8d3cc6c663b6d229d1306a6b8fa5275",
+    "evidence/m016_fn_80026264.asm": "19ec64f1c76c6fe048627c2acc7537dbe35a3e7b6f3ca37ae4409e51ee9f40ef",
+    "evidence/m016_fn_80026264.c": "a2517c08cbaf11b5b5d52f9935724dbf38d7c851ca216f569c03993bd7170ab9",
+    "evidence/m016_fn_80026f94.asm": "cfbd356b7bb237a0d5d2ef506fae70b27ba8a1a9be56d0d0b7d74697b87e5820",
+    "evidence/m016_fn_80026f94.c": "adca818572c5326640b6dc6503ab085a32e0e5c7fe41c5a030e4c2f39597ad1c",
+    "evidence/m016_fn_8002b780.asm": "203f1674da876a67b45d0bbeb39bb9222d86288a687cd966a101d6208cfd61f2",
+    "evidence/m016_fn_8002b780.c": "b81dd949983736a2d9d6fb6931a34e7f5c0ec894149ec915800543de5fdeab1a",
+    "evidence/m016_fn_8002b978.asm": "be19afbf585281918c41dd6a44d67a7839df7b1859cdf8a208e621691605ce1a",
+    "evidence/m016_fn_8002b978.c": "73062b9626c5984459ae8b3c9592d4b7d60caecb2a6e00cd6fefb1964d416605",
+    "evidence/m016_fn_8002cae4.asm": "f4b773f5567af75787b93708d870ffc6d314e5339bbfeffe3dff8e43cf64d065",
+    "evidence/m016_fn_8002cae4.c": "1523b28aba70301d549448bb97ab4601fd92c23cc11a9ebc35dfabc9c53ea97a",
+    "evidence/m016_fn_8002da98.asm": "57a2e76015853f6dd0422121a761414a46b2e546743a329900bfb111dfc20674",
+    "evidence/m016_fn_8002da98.c": "d65d10a00507567a91086742348dd2c9b7be031276d67d6309e61b709d784210",
+    "evidence/m016_fn_8002dd18.asm": "c6c0582e28eb50b7be69fe078385866f34c72d9995a2b7bddd5f55ab3d4cc1d0",
+    "evidence/m016_fn_8002dd18.c": "2300d9c0f67c0fc74e6554b796e4d5d66a5b31edefc7f294996e7c9879211e90",
+    "evidence/m016_fn_8002df04.asm": "6bf48aa9739c7e1be3db0bf0b21e5ef459d4d8e27b6897cdd941ba665089e4f8",
+    "evidence/m016_fn_8002df04.c": "f57e4488fdb3dd8e70d7e1c5cafe1994641524a72eba7e29fdd27507bc8c96a2",
+    "evidence/m016_fn_8002e48c.asm": "674552d9a70da1024439304820a83c50058e6a361ffc9b069c753fd02ae91d9c",
+    "evidence/m016_fn_8002e48c.c": "006a518d4fd3a2b0d5a1ac272d957480ff66e5b202df683216232d02556e38c2",
+    "evidence/m016_fn_800319f4.asm": "492af2ba081060313608731a6b5fdc0959d850fd18f7f6b8519eb5b2349f42a4",
+    "evidence/m016_fn_800319f4.c": "36f70d737bfb4930ca990a3a629cd4de42e73332caf8c2c3efa8ea28612ef5b2",
+    "evidence/m016_fn_8003333c.asm": "1e07cc88f439fed45fb7b2af936b9ca4150edd53b5ff7fb3e3be8120b06a9fb9",
+    "evidence/m016_fn_8003333c.c": "d7e7c26018d78a7b68f1328485eb02ac84186f0c463a2b64f0829a6cd3890c69",
+    "evidence/m016_fn_800348e8.asm": "ae2dfb92dacb9307952bf97bdd82a7b6759d5c685aa30e8a689a39a2b36ab98b",
+    "evidence/m016_fn_800348e8.c": "12ed22f560ff2fd893898cb90f3f05d84c94cae8b56584942ba4a01e35a0c5ab",
+    "evidence/m016_fn_800375fc.asm": "cf20864f119eb8839dd0c4d440731e835db87d2124c7715b74acb36ed27f03a8",
+    "evidence/m016_fn_800375fc.c": "6190de281746c2c45cef3ec6efc0eab5adecd4c9cfa86e3851e63ce86cadcc2c",
+    "evidence/m016_fn_80037838.asm": "7a47da9b05b6bdd6c3b46ff8328791cd8e77d4c50559eb81ed99f3100c2c4c0a",
+    "evidence/m016_fn_80037838.c": "2a8b735f05c7842c8e3ffe747fdf7afc34c142be3de3658dc4707a7aa55fe583",
+    "evidence/m016_fn_800399a8.asm": "2e5255a68a2bf5299bdb0ab26ca3185134f35fa6621b289851755dd515ba11a6",
+    "evidence/m016_fn_800399a8.c": "59d95ab6890a074943d2ca1a6ec78a1035f34dea586ed22f6285224b2dab94cc",
+    "evidence/m016_fn_8003a1ac.asm": "21b5b1c010b79416ebf9233e9a6ffec364fc08b6fc75fc8b143bca668c5d5579",
+    "evidence/m016_fn_8003a1ac.c": "fe35de909e06ad6ab390b3952fad85f783580dbfba668c45be7628741097f3bf",
+    "evidence/m016_fn_8003cbc4.asm": "95cc262aa21b9ee9ba2df5a22cd4efadc1a6277358ec052f37d65dfbf18d8daa",
+    "evidence/m016_fn_8003cbc4.c": "bb09597dc12fe0192dd3b1f24c7c2a7e94ef9f6ffc2bc44174be8b36f7adfef0",
+    "evidence/m016_fn_8003d6d4.asm": "8d9e425db6c63afee18b7c12ec6115d18e2945fb2b47515d5d7fd6dcf4c159b3",
+    "evidence/m016_fn_8003d6d4.c": "b2c19121f73b78f3fd8f7ac7b23b065f65cc818808bb5d6d0d152f60946b688c",
+    "evidence/m016_fn_8003d874.asm": "8dc3ca678da390fd17fc44f6259937483d5f987583b50dc05d136431c7ca0b67",
+    "evidence/m016_fn_8003d874.c": "45736a701296382f4868d89bd9ae161d83db394427f370c238b50cbfb19c3ec9",
+    "evidence/m016_fn_8003d968.asm": "1e14fd1d2180ba39d7817e87a878b1c23c90a3bf14678317955c92df223ad5ad",
+    "evidence/m016_fn_8003d968.c": "e5904d274a42168cbc8195eb472ccc7827c4569f9272fa84765bcbbb5b68b62a",
+    "evidence/m016_fn_8003d9d4.asm": "1019fbe4c789a305edc8ab52687c32c4ddf3586473837defe97580c3c014401b",
+    "evidence/m016_fn_8003d9d4.c": "ed863bc07fe3f00db507185449af8ddb5ff5770888273184c3d4045851dd6e08",
+    "evidence/m016_fn_8003db74.asm": "6b1f0ec3e5339cee8b09289f37b1938ddea10e9d4532e3dc0eba255f4e6c9a50",
+    "evidence/m016_fn_8003db74.c": "ef6422380256fff5dd50c98df8c15df73d134b6625a66009be1068fb9cec9214",
+    "evidence/m016_fn_8003dc3c.asm": "3cabe26f332785e757fb8cfbaa4090c5965db7acaecd966516d06e2736650563",
+    "evidence/m016_fn_8003dc3c.c": "9f02716a3ea2c25de4ae26ba6e6f93e36c480f8f88dcd4637dd69e888c9f91b0",
+    "evidence/m016_fn_8003dd10.asm": "2ef83f5bcc798b6c8b68437a3228299644c3ad4ed30b3acea781013b80db0d32",
+    "evidence/m016_fn_8003dd10.c": "6b19a570c6bd086a52f5c16ba4ac6caff80b15cbf3f5a37b6dd0292753bd912a",
+    "evidence/m016_fn_8003e4f8.asm": "23026c9ad43107ae85cab3fc1b89d05bf8a94b4106967d31e0e60dcb417e58a1",
+    "evidence/m016_fn_8003e4f8.c": "e3404827399d8ff6c16b147a5c6c4adfb6980c8bf58ca3eba199ea37d6f1f7b1",
+    "evidence/m016_fn_8003e6f8.asm": "eb74d2be219d317fdf5b1f4067ae6d1fe1d81fd55c3d15255a3f5427c31cf3e3",
+    "evidence/m016_fn_8003e6f8.c": "ac2b496804768c4fe9c01918c64e85c5d09349a881623bd0fee0cda4935028e3",
+    "evidence/m016_fn_8003eb24.asm": "a1f174ab1a8092a273935e286552cea66b8ff75559153f41efd3aab30435fb2b",
+    "evidence/m016_fn_8003eb24.c": "79211d37b8033982c0a009feb1aacbd93f7ef51a1999fb3f5f6972f71e468594",
+    "evidence/m016_fn_8003ebe4.asm": "7fc9328903aab95cd88c515ce3e85f92b79f7c90670943f12a02e02131a56a03",
+    "evidence/m016_fn_8003ebe4.c": "39e575c964baa18eb2ec9ea8d9743e03db58903479f97b288ff885818b78a32e",
+    "evidence/m016_fn_800410cc.asm": "28e8cd220ca1c50548bf88415142cc6d00a76c86183869c5095577bf99d637fb",
+    "evidence/m016_fn_800410cc.c": "2b9600afd421a7dea1e5bad0537f21869be3f8e3fc6f3557a12837c42271be3b",
+    "evidence/m016_fn_8004173c.asm": "3e90b22602f6ab9a5d121eb8a20e428c146edb3dd42ec8290c710a086903f79a",
+    "evidence/m016_fn_8004173c.c": "68791ea934952e4d88976b3ceac086db619a7601534279750fae27f23043071e",
+    "evidence/m016_fn_80041988.asm": "0fb74eeabeb2c86ccc6715931ebce16bb5bfaaf6f136e9e89f88897050772579",
+    "evidence/m016_fn_80041988.c": "62637e009b498629a4bdce4357ab5237aecc3e4e400f443d83f339949adebf9f",
+    "evidence/m016_fn_80042d70.asm": "c2654cad4c829f2b39f7b8431e45d86f9116a10f8aeed5974025ea0f69e1ec68",
+    "evidence/m016_fn_80042d70.c": "01db6388935e42af0603fa8de99c4da18c482152866a152a75c42fb32d94dfa7",
+    "evidence/m016_fn_80042dc8.asm": "7d73b288560cb0dc543a69f6118cb65240d1e9bb4bf1e539622508ca87554352",
+    "evidence/m016_fn_80042dc8.c": "6309fe9f3bf9eaf2a44238eed2f6fd88434d365a246f88aaeae577fee9124e8e",
+    "evidence/m016_fn_80043348.asm": "00c90b304255bfad53d60b81027708909e68995dd5f72e98c8dad1ed92303191",
+    "evidence/m016_fn_80043348.c": "3c6b2e853bb8ccffffabae01a29f10ff5be1b86f714789c1875af53247efcdad",
+    "evidence/m016_fn_800440e0.asm": "5ba033905b4b58571412b767c496554a736e41afb72ec32d9002556697da8faf",
+    "evidence/m016_fn_800440e0.c": "2d20732ecd398410f9597be70e050b30ee6a5b7b52f35fdca14d5da9f32b74ea",
+    "evidence/m016_fn_80044110.asm": "70c660803b8ee5bc9e8e4a4b7c040fdba897eab14e7b80d61fd73485f7c3c272",
+    "evidence/m016_fn_80044110.c": "d836a3a8feb7aacef641e02854f31903c600069dd054ac308812607d175f217c",
+    "evidence/m016_fn_800441ac.asm": "764c60f992e05034833857296d9b398d124e1b15e7441e6e02f0788278ad0467",
+    "evidence/m016_fn_800441ac.c": "e6c5688391229232c293cf169b763a4fa015f0a57c48bbe54f8917af7fa27796",
+    "evidence/m016_fn_80044494.asm": "604121a8543b7041281b72c898cfd979a60ec264634d3b9917429573ad42ba93",
+    "evidence/m016_fn_80044494.c": "cab99ed3ee4bc64faa1f9675344bf166110c9095ec195caa8f8a314dbbeb82b9",
+    "evidence/m016_fn_80045128.asm": "7739242dace94f7dad95c942010148e6517c184730ef5f53ba32537d28cdd46e",
+    "evidence/m016_fn_80045128.c": "affb799104fecedcc5b56e93d811966c5ca1c8d16fcbb1bb4d3e7dc26e54aa1d",
+    "evidence/m016_fn_800457a4.asm": "00f00430adbcefa846600ab489703d50c14fc171d6c72d9d5d45d96a5408d9dc",
+    "evidence/m016_fn_800457a4.c": "a8e83def51121feb39f80746bd4d2dac532a193688341da2c05f6b71c681fe30",
+    "evidence/m016_fn_80046d64.asm": "be1d5d263c6a946fc001842dd2f0c88afeb2a4bddbfa89225728c2cdff07c258",
+    "evidence/m016_fn_80046d64.c": "0763d20ff39f0bbd1b4deca3254ec182b54a6473c4bc9ed1d47227b0536f3ca6",
+    "evidence/m016_fn_80046db0.asm": "69ca5d6fccd593ec3d4be8c2d50f9e52d44ce47670926912b82564d54e7de700",
+    "evidence/m016_fn_80046db0.c": "680df71b3513f93bd5b5bf3aa5788e83b605a9133fdb067a0d3799746854f4e3",
+    "evidence/m016_fn_80046fec.asm": "411f4f8f20f173a841e75c1a8b0da91ae9deebf92348c75f91bcc727c01f6f82",
+    "evidence/m016_fn_80046fec.c": "5b25c2a76e80c9658647cab6564fc972cdad75767778c29ab95d31fcecb81ab7",
+    "evidence/m016_fn_8004a7d0.asm": "c6bb21b7c26a609898bfbdc3f9b14f5c625fd978a37015c35c165c804d843c8d",
+    "evidence/m016_fn_8004a7d0.c": "82ccc0d7e2e6e8abb56187b150c3d9b82dd8e601a6e10f130cda4b35c67d657f",
+    "evidence/m016_fn_8004a8a8.asm": "30d4576fcdb250b6f95eca838f7419ffcc0efe5f250ebb2946dd6bbb510f4ceb",
+    "evidence/m016_fn_8004a8a8.c": "23d63e987355abc3cb8d59a19470b0579921c6d0e15b762bd6c4bf26e0cc5416",
+    "evidence/m016_fn_8004aa94.asm": "9477e837691189cf92eb3701bb5b351a378ba05b8cb9a17a0ee4db6d9d1dcb7f",
+    "evidence/m016_fn_8004aa94.c": "f0f7b98d72a3ad30743f3ac0b886b519ce09b8303621e5735774a7ef84720d2b",
+    "evidence/m016_fn_80051e50.asm": "2a3883c98781b70fd8994d65af976eed7dda0ffe0c4729ae58f623e282b7a23f",
+    "evidence/m016_fn_80051e50.c": "dd97fb5f2ddd5ab883039df12c47ab31c4d9ea89e40bc3821f36e5051304db2e",
+    "evidence/m016_fn_80051f90.asm": "91806629e96c2cd57fe5a05679ce1ac3ac73ab27a737b0600278cd2f52e6306e",
+    "evidence/m016_fn_80051f90.c": "4295cfad39dba27f4cb9a53d757440623b4312daf7e1c11255bc362de4ee12cd",
+    "evidence/m016_fn_80052ccc.asm": "8c6609ea137884282297330b58f2932c61068f7f648748c6b09cb2633cf8ae8d",
+    "evidence/m016_fn_80052ccc.c": "8fcaeaf6b4dc0b2704150d5d7882bacf4853846f1d8debe013cf396ecff2b4a9",
+    "evidence/m016_fn_800539dc.asm": "3377b56790947b4a04771e88fd2c37be529dea1de4b18acc2b441cfb72cce4e7",
+    "evidence/m016_fn_800539dc.c": "dff1642687eec1542209f9bbc706165f84bfa98dc5b6395a28af0a0d832f1e79",
+    "evidence/m016_fn_80053e68.asm": "e42d692b30575b529e4ca565f6b3279067c3bf1c98ca279116939c40d69c3263",
+    "evidence/m016_fn_80053e68.c": "b497f6395452202bb357aae85843b9e73caaae1031b281308da89e8bd14c2df4",
+    "evidence/m016_fn_80054254.asm": "1530f5d03a2333544b84f398f56851c342f5906d9cf2049299814fcae9dfd686",
+    "evidence/m016_fn_80054254.c": "629af1c978a96e099c8ed007c4fa771f7dcf2122a377df5044796fe4f870e8e0",
+    "evidence/m016_fn_80054268.asm": "bada6def6b4c483bead2fc5797cd290e8228a8dbcbc486c82fa43232924a0ac8",
+    "evidence/m016_fn_80054268.c": "f5eaa9596d8df85e8074d0f0706f74f7f220bdccdcfa0152a3a2b61bbdc149fc",
+    "evidence/m016_fn_800542e8.asm": "8fcb5e4909d30aa018ccedf717e448099576fbe4736e9d9a68bd1c6e86bca7f8",
+    "evidence/m016_fn_800542e8.c": "f67919f13c299821a8ca180c5038829df48d7f7a01c1d7edecb71f9219649d25",
+    "evidence/m016_fn_8005442c.asm": "6b0242611607217787754f5ee4c9cd38ee298ac546223aaacbbf07cca035901d",
+    "evidence/m016_fn_8005442c.c": "d1f9974e5866cda133914be59fc85f5d8b822860cd492af378d3b75e36d48047",
+    "evidence/m016_fn_80054560.asm": "5c018bf89fa5027aeceb3194a7aedda0fd4c2222c39301678d6944538a4eea39",
+    "evidence/m016_fn_80054560.c": "26cadb2fbf6a01bfb4075904d5b47e1100a98513f1f3c2772b479dbe2de80448",
+    "evidence/m016_fn_800545ec.asm": "e3b3718f2b6b4ebd2a952c5112136a4659521525ecd8e6e1234eb70904b24050",
+    "evidence/m016_fn_800545ec.c": "0e20e82d2813c125923a5960c590c308fd017d5f1828b4ee701bd2ab7c557418",
+    "evidence/m016_fn_80054d28.asm": "988df696358d9a6e6febd3fd1619245468210f2639b49c84bb5507c5e4148039",
+    "evidence/m016_fn_80054d28.c": "2793b08d0bf0f82fdf91154cbbcd875fc047d54114bfc8b2291dd8b9d34c1a92",
+    "evidence/m016_fn_80054d80.asm": "9ce9ed2b561b4f220e90b271f9193d4599c91ead74dac5f3f98f89ad759d7240",
+    "evidence/m016_fn_80054d80.c": "d3434f52824b18e9d561499f80319782b798c3a995778beca5f4f98b03bd3a50",
+    "evidence/m016_fn_80054ec4.asm": "de2adf9faddbf045163aeaa180c586e5705b0441cfb7700236bdbb7076e48906",
+    "evidence/m016_fn_80054ec4.c": "16b9b10c36109a52c45deb317d7d9e5d6261dc0b707609f2744974b6e861eda1",
+    "evidence/m016_fn_80055254.asm": "9befc5e07456ec0c15b7d8d96c134d7693a2c73f57f97a88fc88a8e3a828ce68",
+    "evidence/m016_fn_80055254.c": "75ce79bbf0d0523b4c4ace5223c3a7aaf7772cc2078ff25b53f5f42865a60637",
+    "evidence/m016_fn_80055d1c.asm": "383fb5c8d4a82924fb15a2fed3c14ca3d6c6802d875bc05a7be727fb05cb507a",
+    "evidence/m016_fn_80055d1c.c": "55e731091d03e140b91e5233a44d323cb2d23dc8951c3ac86176fce38b3906b7",
+    "evidence/m016_fn_80057864.asm": "779e532acf092a0c7189ca3c0c3284efe476a6b2c005d46462edc4d06cfa1bfc",
+    "evidence/m016_fn_80057864.c": "ec5714ebed30ea080a8a3022a72aecfc57e3c58e0accabdc224d3f729e8682f6",
+    "evidence/m016_fn_80057afc.asm": "9106c8b75dde873a075395516c51abb2b77a6d3af707f9e5132361f4c9a83d46",
+    "evidence/m016_fn_80057afc.c": "6aadaabb59310a07fb32f1298a31add82554d42bcc8a46ac8282d5017e0d0b8b",
+    "evidence/m016_fn_80058038.asm": "00de852ecd906a63a5db999e6211cfce20303c2eb766e1ffeee34c85d4db7156",
+    "evidence/m016_fn_80058038.c": "bdff75424c97e946b53518cac658912c303753fd6690f1aaa599ca4acb45fb17",
+    "evidence/m016_fn_80058e9c.asm": "cdc0ba4ae14b4499a1cf4a928baa6828d4eb074c7b26da14aafbce29bb9a3dce",
+    "evidence/m016_fn_80058e9c.c": "1808f56996823f3479332b5cb2b9a13a79755911e1b83882569e7589dc19ca70",
+    "evidence/m016_fn_80059b98.asm": "e83131fbe48382f7a4bed7e23203588e70f5ee6648e950a508e20c4d66897f0d",
+    "evidence/m016_fn_80059b98.c": "4411c7f9753927703e3ad6b2df21aba89686cc741cda3b1715859c795b52c418",
+    "evidence/m016_fn_8005b770.asm": "f58fcf7b3b41a7098c1e019d967ac4b3af623e49a542204ef5eb14cd06da97b7",
+    "evidence/m016_fn_8005b770.c": "c5ec4dccefd87b7f79d51ff3590d38aa1809fa33d64ab27b52774de48a694f3b",
+    "evidence/m016_fn_80069954.asm": "77d7145b35ae49d2cdb8bf9546002ad30cbe995527590e45ead53988ca21e82b",
+    "evidence/m016_fn_80069954.c": "f8a8f3573a41e604c728bc408c41dc8a56be91cf3f4c3b50e596afd63f4e5b9c",
+    "evidence/m016_fn_8006f95c.asm": "09321ac607e394f8ab0047bf629f3a6bc55aca5f8d087d3f8c2b5f491eccd8f1",
+    "evidence/m016_fn_8006f95c.c": "a275bcaf791e3c8a2f3fbfd734dfb3d602fd25a545afa9e50a2c569b8be945e8",
+    "evidence/m016_fn_8006fb44.asm": "8dd61c8747f3983849df50aaeb145eba921964cc094579d0459fe893fac9ad17",
+    "evidence/m016_fn_8006fb44.c": "7fef6bc9e0c678bf5a699e5547cb4ccb20729f9b98d7abd5a078141a474594de",
+    "evidence/m016_fn_8006fc60.asm": "f535bc8f69ed3a61316296921b588f4b7020cd683b8d63308916a576caf43ce6",
+    "evidence/m016_fn_8006fc60.c": "9548ed7db9f03c53bb1246edc91c0e8a34675914afcfc3ea16b060fa3ffe0712",
+    "evidence/m016_fn_80070194.asm": "c65c1e0201ce04efaa70449f8e739a4ca5a8fa68e185ec7195b3f47a5fcd25b0",
+    "evidence/m016_fn_80070194.c": "119ac38a9f99f8646d5056263bbce427cdf3fe17482775a884537b49e87766cc",
+    "evidence/m016_fn_8018.asm": "bba03b1a65d518fd8f8da72a2e996f14659886252b37b0be304e7c83b431f395",
+    "evidence/m016_fn_8018.c": "afdccf4b58c8471332cc0a33c299957d418d9a3aac98b7aa2976cdf9eea1513d",
+    "evidence/m016_fn_81a4.asm": "45fe7e72304198ab4540f872940b5f9539f4aaba17a4138bdd82e931359085cc",
+    "evidence/m016_fn_81a4.c": "4f5cd3eeba02b82cce447b4092b8ad511412f40bd163a37f14e57d66d68e2e88",
+    "evidence/m016_fn_8448.asm": "d6141cc34700d6451541d95052be6b36e5ecea48d6d818e8552db029463e7a40",
+    "evidence/m016_fn_8448.c": "1ab90034d7f430050b6a7c53eed6d2410ec4d5020aad9c571a05dfb2da22779d",
+    "evidence/m016_fn_84d8.asm": "9065b5264a4e907a07e26f7013c78b831c0bd487b81d58b7ef4c923ff8e40f01",
+    "evidence/m016_fn_84d8.c": "c10eb036e1e57ac4c2b08bfcbdd20bbc3a0fdb2b71bfb32d060be3da213fe5be",
+    "evidence/m016_fn_8630.asm": "6300a89db185d72d5420bd234468c6eb20085e71c26e79c8aacd3e3c5fb40f6b",
+    "evidence/m016_fn_8630.c": "c3b1907c127227092cf64954aa45547f299da626c894554b6e515a27e63157b7",
+    "evidence/m016_fn_8714.asm": "306ebadbad79bb69e82f1b391aabad322252553d0dcfbe7dadfd54868faced3c",
+    "evidence/m016_fn_8714.c": "774064fa70fa0274ae5f3f121935de6033af6fe50899fc14021502dab669421f",
+    "evidence/m016_fn_93c0.asm": "65ddb8744350ad3739ee0b93e106c558a6d4cb930a5eb250ba6609ac2e6ea823",
+    "evidence/m016_fn_93c0.c": "0b663beabd90e7c811561df9acc80a57fab29b486df3ace5e5abd7c5e7d8f1ea",
+    "evidence/m016_fn_93ec.asm": "7de3567cb95ba4ad8ed6145db728bebfb562b7ec9a89d3f517b9681d8abd1a75",
+    "evidence/m016_fn_93ec.c": "1f0f0cacfcfddec96e049a0b730e1c30a4433f67cdf22efa0459610d0424017b",
+    "evidence/m016_fn_941c.asm": "6e7c2fc9955ce465f019ec8044bf35c4383e7e21cc9784d9057037ff2b49aa69",
+    "evidence/m016_fn_941c.c": "8fdcf7b75441ee37569f529a17e064989b11413184eacccbd783199a42bb1225",
+    "evidence/m016_fn_944c.asm": "77447f5d18cb041b0c53b39c2badfd61a9c3fecacbc9a6c5afe9d1fa63eff3e6",
+    "evidence/m016_fn_944c.c": "b3cb612a82a6f3e70c65de5e24df0f1170a04ee899233da5e7b81f5596bca0bf",
+    "evidence/m016_fn_94a4.asm": "b75193b6ec5b911d713e03ff9195abb01361d7ab64e9a36f5663127bba6b0d3e",
+    "evidence/m016_fn_94a4.c": "db887b597cc7b3ccffa0c9708842024b1a19d8be664ef2601e13ad6d331a9d9b",
+    "evidence/m016_fn_993c.asm": "1db0d18f92c5abd65bacfb0c078a891b97a425797aca5bf84ed592016b41212e",
+    "evidence/m016_fn_993c.c": "3723f25adaefce28380642cd852bacb5b066953842544281eefe781477c1b6b1",
+    "evidence/m016_fn_99f4.asm": "309ae47f2d32c3f25abb9e9def26ad9e14dee8166b8411283d0dc608ecc4a713",
+    "evidence/m016_fn_99f4.c": "8ad86a13a72ee9a24aaae132a4b82dd489e45bdbc7d2c563298f1ea565c06186",
+    "evidence/m016_fn_9ac4.asm": "e006cca89f73efaf491b8158690a261d6d9655f002390a1ad464cf6b4b49e9c5",
+    "evidence/m016_fn_9ac4.c": "b518c456f0332bcbb4767339168c74f33549e15d0d48a6df8d67178fc3aa73f1",
+    "evidence/m016_fn_9cac.asm": "e5945e60777ac3ee07624907b9505fcefa580e35850d003d2757ebf13d3c5640",
+    "evidence/m016_fn_9cac.c": "267dbaca1f968f3cec0b5e7918c96f5a13baba43ab0664fc46ccca986630985a",
+    "evidence/m016_fn_9ccc.asm": "e362f625ef34a7863639ed9cdf0697ad215e8c7c67f99096836a4c5de5ca6f6f",
+    "evidence/m016_fn_9ccc.c": "8f8cb5d6d21b763722b721f23dea39efc06e1bbc07c01c82d928fdc423ca10a5",
+    "evidence/m016_fn_9cec.asm": "4488b24f26830cd425865c50ba9eadc823f0a0ce360d29114dd76b634c4803ae",
+    "evidence/m016_fn_9cec.c": "257da1195d168d06cef1f9700162b565874b4895b5cb2d00b7a95d1367131dbb",
+    "evidence/m016_fn_9d0c.asm": "6ad24ff6dd5c3462df8db7b46c27ff2aa6d0ffe6a70c058a3047d5e9e1f83244",
+    "evidence/m016_fn_9d0c.c": "6197850afa1881eb9180c4c8ee9fe2c793e91d156e87bd76b2b278950447029d",
+    "evidence/m016_fn_9d34.asm": "c24fec122e52b5466246e7fd1bfa1fd772d08c4e809fda8ef9ed2ecf890853ae",
+    "evidence/m016_fn_9d34.c": "2932342f0f4bc2d75157ff15c3c896db7b90dc8e4d7fe69e6d33144d1c28ccc6",
+    "evidence/m016_fn_9d84.asm": "1897fba5fa33df76c84f0b09560372853c024bd6d42d020b71ea116c6ca652be",
+    "evidence/m016_fn_9d84.c": "04c4320ba8a41106577f23e5386b18ae578b000292f08480de9586d75a5868ab",
+    "evidence/m016_fn_9dc4.asm": "8bb140b77ff4e4f87aa20f38ad41c40c04cee2ad8194575a261fed36f857339c",
+    "evidence/m016_fn_9dc4.c": "8b7eeb4bda1ee54b3e005e7b1bca65eeab0e30f38e4e87a17c1a662bb07e50f5",
+    "evidence/m016_fn_9de4.asm": "2aca9b21d973390c1c4540708ee0f3a59961c9568f0c5051091b3c85e953c699",
+    "evidence/m016_fn_9de4.c": "19ffa63934e67cb244d47a9abd29d46464f22dc869a16381d50d9d7a2e71855b",
+    "evidence/m016_fn_a244.asm": "bade3ca74708acee0d2c4faf6725d8ef0416ff4f2973ab6d3c2cd645a911d1d2",
+    "evidence/m016_fn_a244.c": "2f4d7a1cca610a8e987890f110dc75907633c8d2ab3921d79a7f9ee037e9ffa0",
+    "evidence/m016_fn_a280.asm": "84b665871287e859b35beae7418262aba7ab9dbb5a500014e9383e6af9a24038",
+    "evidence/m016_fn_a280.c": "86b5db8d06c77a67900a1b9456133bf6085a0e265786432a314e3623b84137bc",
+    "evidence/m016_fn_ae30.asm": "1f3bd510bdbc6478a517568129f4ea83f936de4b56fc7ed5bfe21d4d02ad6b80",
+    "evidence/m016_fn_ae30.c": "50ce49e3af4f5c6ca54e3ef3e8082cb316971f7cc86148feb28e1456ef39389a",
+    "evidence/m016_fn_bfd4.asm": "65311dfd3eef8a7e81fd294239bf9e0aee227a4586dcb4de7fa90ef3afdb69bf",
+    "evidence/m016_fn_bfd4.c": "aa6ace29cfd4652b6b1221f9d1f6ffbdd8389572902ec34caf223d79f64229c4",
+    "evidence/m016_fn_da38.asm": "16cad33f4742f7088c8bdad4b8ca294b9462feb87b396de0c870898c328cf3a7",
+    "evidence/m016_fn_da38.c": "6ade2a06efa6cfbcc5779e5533526c02b54c3ea52f6d004e8c5908aef8de0a34",
+    "evidence/m016_fn_db14.asm": "abbfaa8348083672e3a2000b22b11286f0ec64bc4fbbc9f78f8f7529ff5ecd82",
+    "evidence/m016_fn_db14.c": "6391d7f03e553a1cfcf14a1f433dfce8d4a7f1aacc772b1b928fb5b30cf4c003",
+    "evidence/m016_fn_e454.asm": "0a2747afa85c8921694d8e37395b288512231495da33e580e223e60adc044ffd",
+    "evidence/m016_fn_e454.c": "0af0daa94f97e5a6ba132fc23898bef5b7b031e35e1414bcbb6f3263cd90784f",
+    "evidence/m016_fn_f63c.asm": "d6e939cc2ed84cb2c5a27c559b549ab7e2ebec2d984628a3788c8225ac08078e",
+    "evidence/m016_fn_f63c.c": "327d6d7fdf15b0a0a336efd7c94d2bbb0f9eff0159b89aef2e1ef60c6790ef0d",
+    "evidence/m016_fn_f6f8.asm": "bf5683a8c77d0db8cab68f0b5bd74bd03f393af91a1b9fdfb46082c4cc61b036",
+    "evidence/m016_fn_f6f8.c": "98b72ddbc8e6cff58b0a22768037330a194cbf8123ab53d84cb0177872a8bf5d",
+    "evidence/m016_fn_f6fc.asm": "ea2c5792546bbb7afec89c51e498ba45b07b0cf854e8ebfb9f2034bf773bdbc1",
+    "evidence/m016_fn_f6fc.c": "3d5147701a9210533ef4c90d75717354baf3081df2f40d62583865e0357ab2c0",
+    "evidence/m016_fn_f800.asm": "167fb41b1588d92032992bdad8480311120797295d143467f873f01eff9ebc95",
+    "evidence/m016_fn_f800.c": "45766f965b815be9a7f4d469c68707a267b0f0baf3e991f631e1ffac11dfd115",
+    "evidence/m016_fn_fa60.asm": "41c868a8aecf8b4fb8feaa4b63ff1286dbdd156f57ea0da9d05fe60b3fcb96d8",
+    "evidence/m016_fn_fa60.c": "091a655dfdce49d2300bf7ad2c3d66a774893140ad924ede4da453e9e799043f",
+    "evidence/m016_fn_fc30.asm": "70252e697aed7c33a55ec9be6ad7cde2713ac5b4604e4b6a7d6ac5147fd981eb",
+    "evidence/m016_fn_fc30.c": "cd0302f802a644501f5d449b05dc38a3f1dd2c3e18e203518e58854c3ec5ff1e",
+    "evidence/m016_fn_fc4c.asm": "2b7acd7b290680d2083219518406521c7096346d5727d7c228efeb2275cd3249",
+    "evidence/m016_fn_fc4c.c": "4605c930af4ce6b35539efbe4c35ff9c3061700909747f389922d7649f7090b4",
+    "evidence/m016_fn_fd58.asm": "560b6facbbc29a1ae34953ee5616bca8931e3cf5f2f2d7286c443f25679f173f",
+    "evidence/m016_fn_fd58.c": "aa68abd7f2da42a0fc5c2907c08a9c08b1db255c11e78a426b659ccc38f131d6",
+    "experiments.json": "ee5dd83802fe6bb39c2eea5d1059a009478da64b7f85121f2aeda0657a4ea308",
+    "mechanisms.json": "7e2544552aa9299773993d2a16c1fd55b1b776b42ddfc032dd10dd5da2c505a8",
+    "other.md": "16891b4239f5018f0bff083bd8865afa139c2fc08fb06e0b62ae47e38fe3c085",
+    "provenance.json": "76aa211ac6768c8ce1b130dd40a3d0bd528b2fe7603e794fb4d56d7672ac0890",
+    "reading.json": "16453cc19f357e616c3a0fea96597e41b915028fd27d6a3e9f305b72ab826ce3",
+    "replay/evidence.json": "fffc8cef4ed1d71439f0829a35893989431a1636a23640d5c8359fbceb1a4f57",
+    "replay/run.py": "507b77cc892bef43fdd77ef7163ca212178028bd880e75d28b779c4684aeaf60",
+    "structs.h": "8fb2a3b7c114b2f49d5f758663e779e9b81115cda92735f9ab1bafbe9a159b6f",
+    "subsystems/ftl_mapping.md": "1f6d3697b20d798d34d87c28d81b958ee7030b3ea3ecc69c2d11aa746fabcaf5",
+    "subsystems/gc.md": "4dd67dce0ebb69bc7b476af874b69ee9c140795201f5afec88eb933b60884826",
+    "subsystems/host_and_cache.md": "20b9774cbdf8917ccc9e381a39f6ae82812ade95583fc608f08f454ed58ed4fb",
+    "subsystems/rain.md": "4c1311145465789f920ea29cbc81e00be55778d2d13cbc09ec07434f6ef4e61b",
+    "subsystems/reliability.md": "fba7b28aa5fc321b9ec5bcdf7144a4418afaf0eeaa82f8eaae3909f62bc81291",
+    "subsystems/scheduling.md": "8509251d084eea3d5a970ec3f2c6e0d094df91175fa3452a33b0047fae5a1395",
+    "subsystems/slc_cache.md": "93520b63db3e8ffcbefdaba8289bddd4702ce2b9f7c82ebb0cc1754b0e1c2e27",
+    "subsystems/wear_leveling.md": "8c80a6239626f1d4f5c25a2217a90d03d13c8d96772c0bd5c9da05e31f7e198b",
+    "traces.json": "c1923abde92ee037247c7b98c1267ae821fdfece3bfb73f582efefaef7de252d",
+    "unknowns.md": "bc6a9c1911dbdb1c933b6f4dfdd308a9153615b77f9a944214bbc274db297224"
+  },
+  "provenance": "provenance.json",
+  "mechanisms": "mechanisms.json",
+  "mechanism_ids": [
+    "ftl_mapping.mechanism.mapping_geometry",
+    "ftl_mapping.mechanism.request_key",
+    "ftl_mapping.mechanism.resolve_key",
+    "ftl_mapping.mechanism.link_buffer",
+    "ftl_mapping.mechanism.publish_position",
+    "ftl_mapping.mechanism.drain_buffer",
+    "ftl_mapping.mechanism.filter_reverse",
+    "ftl_mapping.mechanism.relocate_entries",
+    "ftl_mapping.mechanism.invalidate_range",
+    "ftl_mapping.mechanism.drop_reference",
+    "ftl_mapping.mechanism.replace_segment",
+    "ftl_mapping.mechanism.mark_group",
+    "ftl_mapping.mechanism.stage_group",
+    "ftl_mapping.mechanism.issue_group_tags",
+    "ftl_mapping.mechanism.restore_group",
+    "ftl_mapping.mechanism.prepare_bank",
+    "ftl_mapping.mechanism.requeue_bank",
+    "ftl_mapping.mechanism.rotate_bank_index",
+    "gc.mechanism.gc_credit",
+    "gc.mechanism.gc_dispatch",
+    "gc.mechanism.gc_target",
+    "gc.mechanism.gc_min_refs",
+    "gc.mechanism.gc_min_byte",
+    "gc.mechanism.gc_select",
+    "gc.mechanism.gc_pick",
+    "gc.mechanism.gc_admit",
+    "gc.mechanism.gc_publish",
+    "gc.mechanism.gc_budget",
+    "gc.mechanism.gc_stop",
+    "gc.mechanism.gc_match",
+    "gc.mechanism.gc_move",
+    "gc.mechanism.gc_step",
+    "gc.mechanism.gc_finish",
+    "gc.mechanism.gc_append",
+    "gc.mechanism.gc_sweep",
+    "gc.mechanism.gc_pop",
+    "gc.mechanism.gc_unlink",
+    "gc.mechanism.gc_return",
+    "gc.mechanism.gc_deferred",
+    "wear_leveling.mechanism.erase_tail",
+    "wear_leveling.mechanism.retry_id",
+    "wear_leveling.mechanism.wear_limits",
+    "wear_leveling.mechanism.wear_enqueue",
+    "wear_leveling.mechanism.defer_id",
+    "wear_leveling.mechanism.wear_device",
+    "wear_leveling.mechanism.wear_class",
+    "wear_leveling.mechanism.rebase_wear",
+    "wear_leveling.mechanism.pool_peak",
+    "wear_leveling.mechanism.wear_route",
+    "wear_leveling.mechanism.replace_slot",
+    "wear_leveling.mechanism.inherit_wear",
+    "wear_leveling.mechanism.sample_attempt",
+    "wear_leveling.mechanism.wear_priority",
+    "slc_cache.mechanism.select_pool_mode",
+    "slc_cache.mechanism.gate_open",
+    "slc_cache.mechanism.publish_mark",
+    "slc_cache.mechanism.build_mark_limit",
+    "slc_cache.mechanism.recount_marked",
+    "slc_cache.mechanism.pool_pressure",
+    "slc_cache.mechanism.low_stock",
+    "slc_cache.mechanism.move_direct",
+    "slc_cache.mechanism.retire_marked",
+    "slc_cache.mechanism.prepare_id_mode",
+    "slc_cache.mechanism.override_id_mode",
+    "slc_cache.mechanism.emit_mode",
+    "slc_cache.mechanism.record_device_flag",
+    "slc_cache.mechanism.retry_id",
+    "slc_cache.mechanism.queue_empty_id",
+    "slc_cache.mechanism.handoff_retired",
+    "scheduling.mechanism.route68",
+    "scheduling.mechanism.admit88",
+    "scheduling.mechanism.budget68",
+    "scheduling.mechanism.scan_ports",
+    "scheduling.mechanism.publish36",
+    "scheduling.mechanism.submit30",
+    "scheduling.mechanism.retire_desc",
+    "scheduling.mechanism.resume_pair",
+    "scheduling.mechanism.phase_one",
+    "scheduling.mechanism.match_pair",
+    "scheduling.mechanism.phase_two",
+    "scheduling.mechanism.follow_desc",
+    "scheduling.mechanism.retire_slots",
+    "scheduling.mechanism.issue88",
+    "scheduling.mechanism.reset_queues",
+    "host_and_cache.mechanism.ata_dispatch",
+    "host_and_cache.mechanism.identify_fields",
+    "host_and_cache.mechanism.identify_submit",
+    "host_and_cache.mechanism.ata_flush",
+    "host_and_cache.mechanism.flush_padding",
+    "host_and_cache.mechanism.ata_reject",
+    "host_and_cache.mechanism.range_reply",
+    "rain.mechanism.stripe_plan",
+    "rain.mechanism.stripe_queue",
+    "rain.mechanism.switch_partial",
+    "rain.mechanism.recovery_walk",
+    "rain.mechanism.recovery_result",
+    "reliability.mechanism.sample_read_status",
+    "reliability.mechanism.retry_step",
+    "reliability.mechanism.classify_outcome",
+    "reliability.mechanism.merge_fault",
+    "reliability.mechanism.consume_fault",
+    "reliability.mechanism.allow_replacement",
+    "other.mechanism.issue_parts",
+    "other.mechanism.prepare_mask",
+    "other.mechanism.query_port",
+    "other.mechanism.query_index_path",
+    "other.mechanism.query_byte_path",
+    "other.mechanism.edit_bit",
+    "other.mechanism.move_bit_byte"
+  ],
+  "local_replay": {
+    "evidence": "replay/evidence.json",
+    "program": "replay/run.py",
+    "verification": "pinned_release_regression",
+    "requires": "PyGhidra 3.2 / Ghidra 12.2 / ARCompact LE (Atlas Docker image)"
+  },
+  "experiments": {
+    "path": "experiments.json",
+    "ranges": 6,
+    "cases": 72,
+    "scope": "archived_instruction_ranges",
+    "recording": {
+      "path": "traces.json",
+      "status": "PASSED",
+      "scope": "recorded_instruction_ranges",
+      "steps": 2967,
+      "events": 855,
+      "barriers": 0
+    }
+  }
+}
